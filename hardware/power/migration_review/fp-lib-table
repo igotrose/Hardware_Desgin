@@ -1,0 +1,4 @@
+(fp_lib_table
+  (lib (name "split_power-import-fps") (type "KiCad") (uri "${KIPRJMOD}/split_power-import-fps.pretty") (options "") (descr "Migration review"))
+  (lib (name "split_powe-easyedapro") (type "KiCad") (uri "${KIPRJMOD}/split_power-import-fps.pretty") (options "") (descr "Migration review"))
+)

@@ -4,12 +4,15 @@
 
 ## 当前状态
 
-**当前仅建立项目骨架，尚未迁移电路或布线，不可用于生产。**
+**已建立两板转换审核草稿；尚未完成核对，不可用于生产。**
 
 - 扩展板入口：`hardware/expansion/expansion.kicad_pro`
 - 供电管理板入口：`hardware/power/power.kicad_pro`
-- 工程模板使用 KiCad 8 文件格式，建议使用 KiCad 8 或更新版本打开。
-- 本机未发现 KiCad CLI，因此尚未通过 KiCad 实际打开及 ERC/DRC 验证。
+- 扩展板审核草稿：`hardware/expansion/migration_review/expansion-v3.kicad_pro`
+- 供电板审核草稿：`hardware/power/migration_review/power-v3.kicad_pro`
+- 审核草稿已通过 KiCad 10 命令行读取；原理图、封装、PCB 和规则仍需复核。
+- 导入图中有临时标签及批注问题；DRC 检查分别报告扩展板 907 项和供电板 97 项，扩展板另有 1 项未连接，尚未完成审核。
+- 两板源网表快照与草稿网表的已连接引脚分组已作比对；扩展板快照早于当前源文件。供电板新增的 15 个候选封装须逐项核验尺寸、引脚、阻焊和钢网。
 
 ## 器件资料
 
