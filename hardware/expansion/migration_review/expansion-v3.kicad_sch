@@ -20294,7 +20294,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/FRC0603F4992TS/3267042.html"
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200720/C705709_E07F21DF8F9FF0DA91B80C64F5D9F5A3.pdf"
 			(at 334.01 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -20316,7 +20316,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "FRC0603F4992TS"
+		(property "Manufacturer Part" "RT0603BRB074K99L"
 			(at 516.89 448.31 0)
 			(hide yes)
 			(show_name no)
@@ -20327,7 +20327,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN(富捷)"
+		(property "Manufacturer" "YAGEO(国巨)"
 			(at 516.89 448.31 0)
 			(hide yes)
 			(show_name no)
@@ -20338,7 +20338,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C2930109"
+		(property "Supplier Part" "C705709"
 			(at 516.89 448.31 0)
 			(hide yes)
 			(show_name no)
@@ -23653,7 +23653,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/0603WAF4323T5E/23898.html"
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/RT0603BRE0742K2L/922235.html"
 			(at 325.12 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -23675,7 +23675,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0603WAF4323T5E"
+		(property "Manufacturer Part" "RT0603BRE0742K2L"
 			(at 2.54 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -23686,7 +23686,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "YAGEO(国巨)"
 			(at 2.54 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -23697,7 +23697,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C23171"
+		(property "Supplier Part" "C849753"
 			(at 2.54 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -28312,7 +28312,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/CC0603CRNPO9BN5R0/307297.html"
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/CC0603JRNPO9BN560/108269.html"
 			(at 325.12 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -28334,7 +28334,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CC0603CRNPO9BN5R0"
+		(property "Manufacturer Part" "CC0603JRNPO9BN560"
 			(at 647.7 -63.5 0)
 			(hide yes)
 			(show_name no)
@@ -28356,7 +28356,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C327203"
+		(property "Supplier Part" "C107053"
 			(at 647.7 -63.5 0)
 			(hide yes)
 			(show_name no)
