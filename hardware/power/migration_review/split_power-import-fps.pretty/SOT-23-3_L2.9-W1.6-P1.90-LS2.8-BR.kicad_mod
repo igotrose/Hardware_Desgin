@@ -257,19 +257,19 @@
 		(size 1.07 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "c4a68496-4ba9-494d-ba01-161d75214582")
-	)
+	 (solder_mask_margin 0.0508))
 	(pad "2" smd rect
 		(at 1.235 -0.95)
 		(size 1.07 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "97fb6ead-67e5-4625-a4c0-0bd8c8481d86")
-	)
+	 (solder_mask_margin 0.0508))
 	(pad "3" smd rect
 		(at -1.235 0)
 		(size 1.07 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "e329beeb-a401-4f73-ab8d-8ed2cd0936a2")
-	)
+	 (solder_mask_margin 0.0508))
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/EASYEDA_MODELS/SOT-23-3L_L2.9-W1.6-H1.1-LS2.8-P0.95.step"
 		(offset

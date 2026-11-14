@@ -627,7 +627,7 @@
 			(net "/VCC_3V3")
 			(thermal_bridge_angle 90)
 			(uuid "c68fedca-2b2a-4b1a-a96d-a2218e5e6d35")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "2" thru_hole circle
 			(at -1.27 0 180)
 			(size 1.5 1.5)
@@ -637,7 +637,7 @@
 			(net "GND")
 			(thermal_bridge_angle 90)
 			(uuid "8a4a30cc-0402-40ee-a130-3c4a3cb4d6d4")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "3" thru_hole circle
 			(at 1.27 0 180)
 			(size 1.5 1.5)
@@ -647,7 +647,7 @@
 			(net "/UART2_RX")
 			(thermal_bridge_angle 90)
 			(uuid "6fe6e80d-5850-46a4-887f-a8756cb9384d")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "4" thru_hole circle
 			(at 3.81 0 180)
 			(size 1.5 1.5)
@@ -657,7 +657,7 @@
 			(net "/UART2_TX")
 			(thermal_bridge_angle 90)
 			(uuid "95f14928-0e85-4d9e-ab76-8770df64e0cf")
-		)
+		 (solder_mask_margin 0.05))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-TH_4P-P2.54_6173868.step"
 			(offset
@@ -1000,14 +1000,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "918a4612-80b6-4d02-b37e-ffe16a91527a")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0 180)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask")
 			(net "/SYS_EN")
 			(uuid "255c9aff-7d9b-4b90-9666-1b1038afa473")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -1501,7 +1501,7 @@
 			(net "/KEY_RGB")
 			(thermal_bridge_angle 90)
 			(uuid "fef81685-442e-49f5-86cb-84211cad6763")
-		)
+		 (solder_mask_margin 0.050013))
 		(pad "2" thru_hole circle
 			(at -3.75 0)
 			(size 1.65 1.65)
@@ -1511,7 +1511,7 @@
 			(net "GND")
 			(thermal_bridge_angle 90)
 			(uuid "b085ac27-e1bd-4b65-b3e2-3ea256955de8")
-		)
+		 (solder_mask_margin 0.050013))
 		(pad "3" thru_hole circle
 			(at -1.25 0)
 			(size 1.65 1.65)
@@ -1521,7 +1521,7 @@
 			(net "VCC_5V")
 			(thermal_bridge_angle 90)
 			(uuid "4c16edad-c285-4bb0-9074-aa2925a77a8a")
-		)
+		 (solder_mask_margin 0.050013))
 		(pad "4" thru_hole circle
 			(at 1.25 0)
 			(size 1.65 1.65)
@@ -1531,7 +1531,7 @@
 			(net "/RGB_R")
 			(thermal_bridge_angle 90)
 			(uuid "997bd85e-806d-4249-806b-cd6141c03051")
-		)
+		 (solder_mask_margin 0.050013))
 		(pad "5" thru_hole circle
 			(at 3.75 0)
 			(size 1.65 1.65)
@@ -1541,7 +1541,7 @@
 			(net "/RGB_G")
 			(thermal_bridge_angle 90)
 			(uuid "72e68ebe-79b6-44b1-8b59-6117b9ad6ad7")
-		)
+		 (solder_mask_margin 0.050013))
 		(pad "6" thru_hole circle
 			(at 6.25 0)
 			(size 1.65 1.65)
@@ -1551,7 +1551,7 @@
 			(net "/RGB_B")
 			(thermal_bridge_angle 90)
 			(uuid "7225de30-b3e5-421e-b0e0-782a678a2220")
-		)
+		 (solder_mask_margin 0.050013))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-TH_XH2.54-6P.step"
 			(offset
@@ -1939,14 +1939,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "/VIN_SYS")
 			(uuid "02f60cec-03ee-4999-8ae9-0c7739904f8a")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 1.5175 0)
 			(size 1.635 2.7)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "9c4d06b6-3f2a-423e-b204-1b0730ea530b")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/C1210_L3.2-W2.5-H2.5.step"
 			(offset
@@ -2852,7 +2852,7 @@
 			(net "/KEY_3")
 			(thermal_bridge_angle 90)
 			(uuid "ade2a44c-a4ec-43a5-97c7-bbbfae9cf6e9")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "2" thru_hole circle
 			(at -1.27 0)
 			(size 1.5 1.5)
@@ -2862,7 +2862,7 @@
 			(net "GND")
 			(thermal_bridge_angle 90)
 			(uuid "74b149f4-360a-4d7a-a7bf-231935d8e817")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "3" thru_hole circle
 			(at 1.27 0)
 			(size 1.5 1.5)
@@ -2872,7 +2872,7 @@
 			(net "/KEY3_BLUE_A")
 			(thermal_bridge_angle 90)
 			(uuid "8b5e551d-3580-4688-8594-0b1f21fec0d2")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "4" thru_hole circle
 			(at 3.81 0)
 			(size 1.5 1.5)
@@ -2882,7 +2882,7 @@
 			(net "GND")
 			(thermal_bridge_angle 90)
 			(uuid "d2fa533d-00a7-4c16-9d4d-07c5114d8525")
-		)
+		 (solder_mask_margin 0.05))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-TH_4P-P2.54_6173868.step"
 			(offset
@@ -3432,7 +3432,7 @@
 			(net "/KEY_2")
 			(thermal_bridge_angle 90)
 			(uuid "d3b4000b-14d1-44c2-8960-ffed7d8fc682")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "2" thru_hole circle
 			(at -1.27 0)
 			(size 1.5 1.5)
@@ -3442,7 +3442,7 @@
 			(net "GND")
 			(thermal_bridge_angle 90)
 			(uuid "6d2d402b-2080-4d48-9a30-1aba41779f0c")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "3" thru_hole circle
 			(at 1.27 0)
 			(size 1.5 1.5)
@@ -3452,7 +3452,7 @@
 			(net "/KEY2_LED_A")
 			(thermal_bridge_angle 90)
 			(uuid "2073ec2f-3ae6-4c47-9b4a-8ce4481fc4ab")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "4" thru_hole circle
 			(at 3.81 0)
 			(size 1.5 1.5)
@@ -3462,7 +3462,7 @@
 			(net "GND")
 			(thermal_bridge_angle 90)
 			(uuid "2fe12295-f32e-4d27-a474-bfc8f9dc4fde")
-		)
+		 (solder_mask_margin 0.05))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-TH_4P-P2.54_6173868.step"
 			(offset
@@ -3804,14 +3804,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "/VIN_SYS")
 			(uuid "e49d3624-9ba1-465e-957d-918ad91e537b")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0 90)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask")
 			(net "/EN")
 			(uuid "039d1e19-7370-473a-b3c3-5ba6df00e99f")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -4144,14 +4144,14 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U10-SW)")
 			(uuid "c521736d-66a2-4347-98ee-572d733ddc49")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.42 0 180)
 			(size 0.5 0.54)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U10-VBST)")
 			(uuid "1e41fd7a-8c46-4d3c-b639-9f4aa50993c9")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/C0402_L1.0-W0.5-H0.5.step"
 			(offset
@@ -4493,14 +4493,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "7f1f7869-d9e7-4795-9c13-aa7c47e43eb8")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(U5-OVLO/OVCSEL)")
 			(uuid "c2b55865-0ea8-4f66-9e5c-f58876d79d96")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -5209,14 +5209,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "/SYS_EN")
 			(uuid "7649111d-f8c3-4e1f-ade7-0ac068a85bed")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask")
 			(net "/VIN")
 			(uuid "11e253b6-c1ed-4fe5-b24d-8d5c9b1c21d1")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -6656,7 +6656,7 @@
 			(remove_unused_layers no)
 			(net "GND")
 			(uuid "8af5af41-938a-4f21-bc77-c1164d95ce06")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "2" thru_hole circle
 			(at 0 0 90)
 			(size 1.6 1.6)
@@ -6666,7 +6666,7 @@
 			(net "/SERVO_CTRL_SEL")
 			(thermal_bridge_angle 90)
 			(uuid "632de54b-4f4c-4113-b8dc-3524cbb27ea7")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "3" thru_hole circle
 			(at 2.54 0 90)
 			(size 1.6 1.6)
@@ -6676,7 +6676,7 @@
 			(net "/VCC_3V3")
 			(thermal_bridge_angle 90)
 			(uuid "f7084a20-c15c-4e8d-a526-86492cc0e7c4")
-		)
+		 (solder_mask_margin 0.05))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/HDR-M-2.54_1x3.step"
 			(offset
@@ -7226,7 +7226,7 @@
 			(net "/VCC_3V3")
 			(thermal_bridge_angle 90)
 			(uuid "661a3cb2-dab9-4cc7-b1d6-9bac59037caa")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "2" thru_hole circle
 			(at -1.27 0 180)
 			(size 1.5 1.5)
@@ -7236,7 +7236,7 @@
 			(net "GND")
 			(thermal_bridge_angle 90)
 			(uuid "62e151c0-b4c0-4ef3-844e-bf8a6338b88c")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "3" thru_hole circle
 			(at 1.27 0 180)
 			(size 1.5 1.5)
@@ -7246,7 +7246,7 @@
 			(net "/UART7_RX")
 			(thermal_bridge_angle 90)
 			(uuid "705e6867-1bb8-4877-b709-8bca9f901e98")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "4" thru_hole circle
 			(at 3.81 0 180)
 			(size 1.5 1.5)
@@ -7256,7 +7256,7 @@
 			(net "/UART7_TX")
 			(thermal_bridge_angle 90)
 			(uuid "2bda7f9d-5d77-4fa0-bf00-19f77dcb711c")
-		)
+		 (solder_mask_margin 0.05))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-TH_4P-P2.54_6173868.step"
 			(offset
@@ -7644,14 +7644,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "c7853726-4af0-43eb-b049-f8245eebb70c")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 1.5175 0 90)
 			(size 1.635 2.7)
 			(layers "F.Cu" "F.Mask")
 			(net "VCC_5V")
 			(uuid "becc7337-f11a-4f08-af1d-8068773ee14e")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/C1210_L3.2-W2.5-H2.5.step"
 			(offset
@@ -8039,14 +8039,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "/SERVO_HV")
 			(uuid "625640b2-88a7-44bb-8e43-11b71acce4a1")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 1.5175 0)
 			(size 1.635 2.7)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "00c11b3f-406b-4a5b-ab0c-9f6c41de3d2a")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/C1210_L3.2-W2.5-H2.5.step"
 			(offset
@@ -8952,14 +8952,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "SERVO_6V")
 			(uuid "41bd07aa-5bd3-4987-afd4-b3312ebfd834")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(U10-VFB)")
 			(uuid "00f5005e-f336-48bb-aecc-680b5acee08c")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -9302,14 +9302,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "6285101b-39fa-4a6d-bcb0-8cce971957f9")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0 180)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(U1-VFB)")
 			(uuid "4a649370-ab61-4ab6-a76e-b698050d266c")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -10431,14 +10431,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "56f1cd33-01cd-4e1a-8b86-577c853d57ed")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 1 0)
 			(size 1.41 1.35)
 			(layers "F.Cu" "F.Mask")
 			(net "/VIN")
 			(uuid "a12c195e-c224-4d77-9754-0d1d004646bd")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/C0805_L2.0-W1.3-H1.3.step"
 			(offset
@@ -11791,7 +11791,7 @@
 			(net "/USB_DP")
 			(thermal_bridge_angle 90)
 			(uuid "d2d8b108-80e4-485e-a86b-79ebac8bb8b1")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "2" thru_hole circle
 			(at -1.27 0)
 			(size 1.5 1.5)
@@ -11801,7 +11801,7 @@
 			(net "/USB_DM")
 			(thermal_bridge_angle 90)
 			(uuid "72850ce8-9ce1-4a58-a7f0-bfa77526b26d")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "3" thru_hole circle
 			(at 1.27 0)
 			(size 1.5 1.5)
@@ -11811,7 +11811,7 @@
 			(net "GND")
 			(thermal_bridge_angle 90)
 			(uuid "2cf7954b-e6b2-493a-86c8-7c4ce880f60d")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "4" thru_hole circle
 			(at 3.81 0)
 			(size 1.5 1.5)
@@ -11821,7 +11821,7 @@
 			(net "/USB_3V3_AUX")
 			(thermal_bridge_angle 90)
 			(uuid "fbacb725-dace-4729-8571-912d887633ed")
-		)
+		 (solder_mask_margin 0.05))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-TH_4P-P2.54_6173868.step"
 			(offset
@@ -12290,20 +12290,20 @@
 				)
 			)
 			(uuid "3363807b-9143-4c99-97cd-2e797fa16cf5")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "2" smd rect
 			(at -0.905 -0.225 270)
 			(size 0.25 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U5-OVLO/OVCSEL)")
 			(uuid "12252129-b9fd-4c2b-8917-473bbc6bf7f8")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "3" smd rect
 			(at -0.9055 0.225 270)
 			(size 0.25 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(uuid "efa2e27f-c711-444d-bf56-4d1d21f54fe5")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "4" smd custom
 			(at -0.9055 0.9)
 			(size 0.000001 0.000001)
@@ -12324,21 +12324,21 @@
 				)
 			)
 			(uuid "0d330da5-87c5-491a-9f5a-9dbb08d34849")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "5" smd rect
 			(at -0.235 0)
 			(size 0.3 2.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/VIN")
 			(uuid "bd2a7517-e1a0-4976-8cd4-432f34b32a8a")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "6" smd rect
 			(at 0.265 0)
 			(size 0.3 2.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/VIN_SYS")
 			(uuid "bf29195a-e78b-4558-b2a8-41d8f4cf73f0")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "7" smd custom
 			(at 0.915 0.9)
 			(size 0.000001 0.000001)
@@ -12360,21 +12360,21 @@
 				)
 			)
 			(uuid "75b5cff3-21d7-46cc-a2e6-f14cad7eb6b4")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "8" smd rect
 			(at 0.905 0.225 270)
 			(size 0.25 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(uuid "3f747425-6ed7-4a32-9a8f-5ba2b51cfa98")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "9" smd rect
 			(at 0.905 -0.225 270)
 			(size 0.25 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U5-ILM)")
 			(uuid "6f73c5d5-2674-49c8-94aa-8b95da69ac7f")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "10" smd custom
 			(at 0.915 -0.9)
 			(size 0.000001 0.000001)
@@ -12395,7 +12395,7 @@
 				)
 			)
 			(uuid "047dfd84-f0e7-4b70-a3b3-b027d75121e0")
-		)
+		 (solder_mask_margin 0.05))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/VQFN-10_L2.0-W2.0-P0.45-TL.step"
 			(offset
@@ -12783,14 +12783,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "SERVO_6V")
 			(uuid "68bcd6be-3c91-4966-8875-2466734b9adc")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 1.5175 0)
 			(size 1.635 2.7)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "87c21b08-9b42-48f9-8062-2e1046adb3a6")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/C1210_L3.2-W2.5-H2.5.step"
 			(offset
@@ -13133,14 +13133,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "edc70500-5a4e-4ec7-9f73-0a41c3693299")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(U10-VFB)")
 			(uuid "104bd902-1ed7-4132-83e3-8120d90779e2")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -13955,14 +13955,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "2c421cd3-bb11-4710-ad73-5bd10aec4115")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 1.5175 0)
 			(size 1.635 2.7)
 			(layers "F.Cu" "F.Mask")
 			(net "SERVO_6V")
 			(uuid "b36043ed-a9f5-478e-b433-a3216fe39602")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/C1210_L3.2-W2.5-H2.5.step"
 			(offset
@@ -14305,14 +14305,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "/VIN_SYS")
 			(uuid "d87136c8-4f49-4af5-bc67-e9c9eb93cbd3")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask")
 			(net "/SERVO6_EN")
 			(uuid "0abd8a9b-18e3-4bcd-86fd-6f5423bd6a9f")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -14783,7 +14783,7 @@
 			(net "GND")
 			(thermal_bridge_angle 90)
 			(uuid "f789493a-4b53-4402-b466-5c2a3d9fda43")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "2" thru_hole circle
 			(at -11.43 0)
 			(size 2.1 2.1)
@@ -14793,7 +14793,7 @@
 			(net "VCC_5V")
 			(thermal_bridge_angle 90)
 			(uuid "f2fd3716-6dfd-4443-8786-ab6b21b9dafc")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "3" thru_hole circle
 			(at -8.89 0)
 			(size 2.1 2.1)
@@ -14803,7 +14803,7 @@
 			(net "/AMP_EN")
 			(thermal_bridge_angle 90)
 			(uuid "850046fc-e05d-474f-ad1f-e239e35b2892")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "4" thru_hole circle
 			(at -6.35 0)
 			(size 2.1 2.1)
@@ -14813,7 +14813,7 @@
 			(net "/AUDIO_SDA")
 			(thermal_bridge_angle 90)
 			(uuid "e56f3770-4b4e-44e6-977c-dab578ec10a0")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "5" thru_hole circle
 			(at -3.81 0)
 			(size 2.1 2.1)
@@ -14823,7 +14823,7 @@
 			(net "/AUDIO_SCL")
 			(thermal_bridge_angle 90)
 			(uuid "8ae39559-a078-4cdd-b249-fd20f5def0be")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "6" thru_hole circle
 			(at -1.27 0)
 			(size 2.1 2.1)
@@ -14833,7 +14833,7 @@
 			(net "/AUDIO_MCLK")
 			(thermal_bridge_angle 90)
 			(uuid "2bada582-8af2-46a0-9df5-943960a94cc4")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "7" thru_hole circle
 			(at 1.27 0)
 			(size 2.1 2.1)
@@ -14843,7 +14843,7 @@
 			(net "/MIC_BCLK")
 			(thermal_bridge_angle 90)
 			(uuid "1042eeb7-f84b-4da7-95cb-f134dac2c19b")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "8" thru_hole circle
 			(at 3.81 0)
 			(size 2.1 2.1)
@@ -14853,7 +14853,7 @@
 			(net "/MIC_LRCK")
 			(thermal_bridge_angle 90)
 			(uuid "bae7b3ca-7aff-4398-abef-6babca2bec23")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "9" thru_hole circle
 			(at 6.35 0)
 			(size 2.1 2.1)
@@ -14863,7 +14863,7 @@
 			(net "/MIC_DATA_OUT")
 			(thermal_bridge_angle 90)
 			(uuid "439093f1-6139-4af7-a515-48efe0f64573")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "10" thru_hole circle
 			(at 8.89 0)
 			(size 2.1 2.1)
@@ -14873,7 +14873,7 @@
 			(net "/PLAY_DATA_IN")
 			(thermal_bridge_angle 90)
 			(uuid "cd74f224-7f6d-4126-9714-99b056fc88cd")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "11" thru_hole circle
 			(at 11.43 0)
 			(size 2.1 2.1)
@@ -14883,7 +14883,7 @@
 			(net "/PLAY_BCLK")
 			(thermal_bridge_angle 90)
 			(uuid "102c7723-73cb-4272-bdaa-42191453dba4")
-		)
+		 (solder_mask_margin 0.05))
 		(pad "12" thru_hole circle
 			(at 13.97 0)
 			(size 2.1 2.1)
@@ -14893,7 +14893,7 @@
 			(net "/PLAY_LRCK")
 			(thermal_bridge_angle 90)
 			(uuid "1debba6d-d277-45d7-a190-a6776c53119c")
-		)
+		 (solder_mask_margin 0.05))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-TH_12P-P2.50_XUNPU_WAFER-XH2.54-12PWZ.step"
 			(offset
@@ -15235,14 +15235,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(U5-ILM)")
 			(uuid "4c35d43d-a05d-4d9c-b902-67a0f581fefe")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0 90)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "16ec366e-340b-4db8-85c0-147f762467d8")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -15584,14 +15584,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "13472ddf-e01c-4ecb-8cc0-ce0c4e9bd141")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask")
 			(net "/SERVO6_EN")
 			(uuid "b8fc70fe-e14e-4633-8626-452f176b3e49")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -15979,14 +15979,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "VCC_5V")
 			(uuid "1dc53a88-ebdb-47bd-8575-4d0da6590994")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 1.5175 0 270)
 			(size 1.635 2.7)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "d215d68f-61f5-4a83-833e-762ca432e781")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/C1210_L3.2-W2.5-H2.5.step"
 			(offset
@@ -16352,14 +16352,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "/VIN_SYS")
 			(uuid "d8dec78a-1c00-426b-bdcf-d1a2f0e541a1")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 2.33 0 90)
 			(size 2.91 2.905)
 			(layers "F.Cu" "F.Mask")
 			(net "/SERVO_HV")
 			(uuid "56366630-1da0-47f5-9cf4-6009fc328deb")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L6.1-W2.7-H2.7.step"
 			(offset
@@ -17851,14 +17851,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "/VIN_SYS")
 			(uuid "2ceb95bf-90ab-40b1-bfb7-6fa12e86e992")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 1.5175 0 180)
 			(size 1.635 2.7)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "70210944-5fa6-4503-ad30-3f52193fd8b7")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/C1210_L3.2-W2.5-H2.5.step"
 			(offset
@@ -18833,14 +18833,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "/VIN_SYS")
 			(uuid "3f9bb927-d879-46b4-8002-1126283f74b0")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 1 0)
 			(size 1.41 1.35)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "eba3de43-957d-4d01-a74d-4556b216995b")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/C0805_L2.0-W1.3-H1.3.step"
 			(offset
@@ -19851,14 +19851,14 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U1-SW)")
 			(uuid "7cd93bfd-96c9-45c1-9953-11f28117d575")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.42 0 270)
 			(size 0.5 0.54)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U1-VBST)")
 			(uuid "4ca20d87-6260-4455-887d-d8dae9d8a0e0")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/C0402_L1.0-W0.5-H0.5.step"
 			(offset
@@ -20201,14 +20201,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(U1-VFB)")
 			(uuid "4ddfa46d-6309-4a0f-bfe7-56a0c401fa31")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask")
 			(net "VCC_5V")
 			(uuid "96488c76-b884-408c-8fe2-206cfb7155e0")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -22029,14 +22029,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "a0038b70-5ffa-46e3-9a6a-9602eacdd799")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0 270)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask")
 			(net "/MAIN_SERVO_TX_EN")
 			(uuid "2901e616-756d-4bc1-af80-0c636d2b5e16")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -22378,14 +22378,14 @@
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "0cc479e8-8d78-4816-9f36-446d6fd54606")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0 90)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask")
 			(net "/EN")
 			(uuid "3e6aa89f-9797-4ae5-a088-ddb9e333c353")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -23171,14 +23171,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "/KEY_RGB")
 			(uuid "5e4b3c1c-10f0-438f-af2f-b51a7bcc9e3a")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0 180)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "/VCC_3V3")
 			(uuid "9be6871b-7ee7-4630-8a1f-2eda7e090b45")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -23530,14 +23530,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "/RGB_B_PWM")
 			(uuid "07770d69-8d36-42cd-bdf9-e02a3e799803")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "Net-(Q8-G)")
 			(uuid "496a73f4-fb03-4a6b-aceb-a0bbd9cecfbc")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -24400,14 +24400,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "GND")
 			(uuid "ee59d745-6280-4ad0-a561-13cbca3c6b01")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0 180)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "/SERVO_CTRL_SEL")
 			(uuid "570fecc8-bd48-42a4-8907-e1b029b7d258")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -25557,14 +25557,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "/USB_SERVO_TX_EN")
 			(uuid "d4fb4ca6-9018-4830-bf22-11706a865cb8")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0 270)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "GND")
 			(uuid "54bbd0db-47ce-49c4-939b-6d981f85c388")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -26345,14 +26345,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "/KEY_3")
 			(uuid "8513103c-9518-4285-8fdc-4649f9381fec")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0 180)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "/VCC_3V3")
 			(uuid "a15744fa-c091-4ab7-94ef-b74103884c9d")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -27506,14 +27506,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "VCC_5V")
 			(uuid "23969331-6ccb-4e1f-8c50-1ce5ff74ca1c")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "/KEY3_BLUE_A")
 			(uuid "ef54ce7c-bdf0-4fd6-8b66-4e853bf6ceb5")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -27864,14 +27864,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "Net-(U8-Y)")
 			(uuid "4323f876-3fe1-4cf8-8930-f8a257339d00")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "/SERVO_DATA")
 			(uuid "3a42a5a0-2f81-4dca-8a78-134c6aab09e1")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -28223,14 +28223,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "/SERVO_RX")
 			(uuid "d0363e57-2da8-413d-8c3f-a3dc6ea0602b")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "/VCC_3V3")
 			(uuid "6b30c3a1-e086-430b-86c2-26847d455965")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -28582,14 +28582,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "/SERVO_TX_EN")
 			(uuid "cf350281-b8c6-4a8a-bcc4-113a777da110")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "GND")
 			(uuid "2d422d46-f254-4b98-b693-fa8f93db4402")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -30598,14 +30598,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "/SERVO_DATA")
 			(uuid "4288bd92-38d4-438d-b0ab-4df7d19a9433")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "VCC_5V")
 			(uuid "433da434-ad38-4679-8f55-3124bb812e60")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -32085,14 +32085,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "/SERVO_DATA")
 			(uuid "bbdcb0fe-f105-4e1b-90a0-2e2f68aaccbe")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "Net-(U9-A)")
 			(uuid "efdba571-bbf7-44f6-aeed-c7cd6bb7d8a2")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -32444,14 +32444,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "/SERVO_TX")
 			(uuid "7b094572-fb70-46a2-a75a-ae6c51dc3a09")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "/VCC_3V3")
 			(uuid "64513137-73c2-4b09-b2d6-8086e8a5e6e2")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -33566,14 +33566,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "/RGB_B")
 			(uuid "b2527347-628e-47fd-be5a-067568597101")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0 270)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "Net-(Q8-D)")
 			(uuid "8b27ae24-ecc2-4d2c-83e0-3d8564aba812")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -33924,14 +33924,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "/KEY_2")
 			(uuid "f57f8f9e-2cf7-45a4-9861-5da4c09eba75")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0 180)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "/VCC_3V3")
 			(uuid "d79ba14b-11a6-4178-b657-01a58d17599b")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -34283,14 +34283,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "GND")
 			(uuid "4ff961ed-ed45-4191-a9ee-e7e931a6f5d8")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0 180)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "Net-(Q8-G)")
 			(uuid "8eaa73d1-c0d4-4f0e-8357-04dbb3617b31")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset
@@ -35018,14 +35018,14 @@
 			(layers "B.Cu" "B.Mask")
 			(net "VCC_5V")
 			(uuid "cac4fe2d-6abb-40c3-91ca-512776a62278")
-		)
+		 (solder_mask_margin 0.0508))
 		(pad "2" smd rect
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "B.Cu" "B.Mask")
 			(net "/KEY2_LED_A")
 			(uuid "672db123-1045-4fcd-bb0f-ec090e732b18")
-		)
+		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
 			(offset

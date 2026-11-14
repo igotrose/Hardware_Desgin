@@ -448,7 +448,7 @@
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
 		(uuid "ceda6409-df14-43e2-8935-fbc377c6e687")
-	)
+	 (solder_mask_margin 0.05))
 	(pad "2" thru_hole circle
 		(at -1.27 0)
 		(size 1.5 1.5)
@@ -457,7 +457,7 @@
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
 		(uuid "40a861bf-71b2-436a-a954-24fa43921d74")
-	)
+	 (solder_mask_margin 0.05))
 	(pad "3" thru_hole circle
 		(at 1.27 0)
 		(size 1.5 1.5)
@@ -466,7 +466,7 @@
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
 		(uuid "36dd0797-520a-4d6d-9e41-ff6c91639454")
-	)
+	 (solder_mask_margin 0.05))
 	(pad "4" thru_hole circle
 		(at 3.81 0)
 		(size 1.5 1.5)
@@ -475,6 +475,6 @@
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
 		(uuid "7761f105-8962-475d-b4cb-6f14e572bc31")
-	)
+	 (solder_mask_margin 0.05))
 	(embedded_fonts no)
 )

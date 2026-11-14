@@ -190,7 +190,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "0253d257-481e-4867-894e-83d8b62b36c9")
-	)
+	 (solder_mask_margin 0.05))
 	(pad "2" thru_hole circle
 		(at 0 0)
 		(size 1.6 1.6)
@@ -199,7 +199,7 @@
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
 		(uuid "12a9116c-a6e0-484d-98e4-23b6f3ec5eab")
-	)
+	 (solder_mask_margin 0.05))
 	(pad "3" thru_hole circle
 		(at 2.54 0)
 		(size 1.6 1.6)
@@ -208,6 +208,6 @@
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
 		(uuid "cccabc50-ebf1-4973-9772-6647a67f729c")
-	)
+	 (solder_mask_margin 0.05))
 	(embedded_fonts no)
 )
