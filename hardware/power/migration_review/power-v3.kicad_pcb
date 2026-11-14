@@ -1669,14 +1669,14 @@
 		(pad "1" smd rect
 			(at -0.7535 0 90)
 			(size 0.8065 0.864)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "c7758702-e289-4d60-8f8b-1dafe9e03ba4")
 		)
 		(pad "2" smd rect
 			(at 0.7535 0 90)
 			(size 0.8065 0.864)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(net "USB_3V3_AUX")
 			(uuid "ab03ef3e-7dcb-43ed-93a6-9ab3dd721053")
 		)
@@ -5164,14 +5164,14 @@
 		(pad "1" smd rect
 			(at -0.7535 0 90)
 			(size 0.8065 0.864)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(uuid "ae0f125c-59aa-48a2-8952-234b05746642")
 		)
 		(pad "2" smd rect
 			(at 0.7535 0 90)
 			(size 0.8065 0.864)
-			(layers "F.Cu" "F.Mask" "F.Paste")
+			(layers "F.Cu" "F.Mask")
 			(net "PD_CFG")
 			(uuid "7ff7b9c8-9256-4207-a6de-fd5b3e570baa")
 		)
