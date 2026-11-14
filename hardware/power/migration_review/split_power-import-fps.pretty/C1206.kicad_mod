@@ -306,13 +306,13 @@
 	(pad "1" smd rect
 		(at -1.5925 0)
 		(size 1.485 1.728)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(uuid "840aac78-6f5c-48e1-a868-a83d67629208")
 	)
 	(pad "2" smd rect
 		(at 1.5925 0)
 		(size 1.485 1.728)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(uuid "e7246cec-4515-47f8-b291-fd2f740879d0")
 	)
 	(embedded_fonts no)
