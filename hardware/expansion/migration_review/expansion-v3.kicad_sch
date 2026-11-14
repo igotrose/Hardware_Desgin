@@ -27646,7 +27646,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de37213b-f386-4d1b-8b0a-8fde3e9e2cc9")
-		(property "Reference" "JDATA"
+		(property "Reference" "JDATA1"
 			(at 50.8 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27771,7 +27771,7 @@
 		(instances
 			(project "expansion-v3"
 				(path "/3063df60-e5a4-460d-9f72-ba0b07a8b3d5"
-					(reference "JDATA")
+					(reference "JDATA1")
 					(unit 1)
 				)
 			)

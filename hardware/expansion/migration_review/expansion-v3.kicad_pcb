@@ -11259,7 +11259,7 @@
 		(layer "F.Cu")
 		(uuid "823c166a-c55e-41bf-b532-2b61c396ad80")
 		(at 138.575 116.83)
-		(property "Reference" "JDATA"
+		(property "Reference" "JDATA1"
 			(at -6.377 -3.6395 0)
 			(unlocked yes)
 			(layer "F.SilkS")

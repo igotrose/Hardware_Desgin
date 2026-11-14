@@ -95,7 +95,7 @@
 		(layer "F.Cu")
 		(uuid "1b955ef3-dfc5-4d4d-8107-3b4afa00f2c0")
 		(at 175.56 105.08)
-		(property "Reference" "JOUT"
+		(property "Reference" "JOUT1"
 			(at -5.807 -5.894 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -515,7 +515,7 @@
 		(layer "F.Cu")
 		(uuid "3e5eb440-5773-44bd-bbde-fd754b955b83")
 		(at 175.56 116.51)
-		(property "Reference" "JBATT"
+		(property "Reference" "JBATT1"
 			(at -5.807 -5.894 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -935,7 +935,7 @@
 		(layer "F.Cu")
 		(uuid "494af343-590b-43c1-bfc7-119116375755")
 		(at 175.56 127.94)
-		(property "Reference" "JCHG"
+		(property "Reference" "JCHG1"
 			(at -5.807 -5.894 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -1355,7 +1355,7 @@
 		(layer "F.Cu")
 		(uuid "4fbe6b2c-7071-4216-9122-e5a82a0000e7")
 		(at 148.001 115.0875 90)
-		(property "Reference" "RAUX"
+		(property "Reference" "RAUX1"
 			(at -1.4615 -0.864 90)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -1697,7 +1697,7 @@
 		(layer "F.Cu")
 		(uuid "659e15f3-7d2f-41ae-aacc-4338cdb7ed81")
 		(at 154.732 114.783 90)
-		(property "Reference" "CAI"
+		(property "Reference" "CAI1"
 			(at -1.5165 -0.964 90)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -2057,7 +2057,7 @@
 		(layer "F.Cu")
 		(uuid "6c2b4a87-0934-48a5-8723-3a32051e33c7")
 		(at 157.78 107.62 90)
-		(property "Reference" "JDATA"
+		(property "Reference" "JDATA1"
 			(at -6.377 -3.6395 90)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -2630,7 +2630,7 @@
 		(layer "F.Cu")
 		(uuid "8f54cb37-ccef-4d82-bad7-a96d91ad4ef1")
 		(at 152.446 114.732)
-		(property "Reference" "UAUX"
+		(property "Reference" "UAUX1"
 			(at -1.782 -1.2795 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -3020,7 +3020,7 @@
 		(layer "F.Cu")
 		(uuid "92ba1306-249f-4f10-b3b3-4dac288023b9")
 		(at 146.35 102.54 180)
-		(property "Reference" "JUSB"
+		(property "Reference" "JUSB1"
 			(at -4.8225 -3.1945 180)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -4464,7 +4464,7 @@
 		(layer "F.Cu")
 		(uuid "c03bccf3-4f85-49d3-be20-1c2eec56fc5d")
 		(at 149.779 115.0825 90)
-		(property "Reference" "CAO"
+		(property "Reference" "CAO1"
 			(at -2.04 -1.107 90)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -5192,7 +5192,7 @@
 		(layer "F.Cu")
 		(uuid "e6fb51d3-4979-404c-a2d6-3a1146051628")
 		(at 148.89 107.5185 -90)
-		(property "Reference" "CPD"
+		(property "Reference" "CPD1"
 			(at -1.517 -0.964 270)
 			(unlocked yes)
 			(layer "F.SilkS")
