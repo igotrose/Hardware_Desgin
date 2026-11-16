@@ -12609,7 +12609,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 241.3 173.99 0)
+			(at 250.19 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17643,7 +17643,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 207.01 175.26 0)
+			(at 215.9 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19792,7 +19792,7 @@
 			)
 		)
 		(property "Value" "10kΩ"
-			(at 242.57 148.59 0)
+			(at 253.365 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
