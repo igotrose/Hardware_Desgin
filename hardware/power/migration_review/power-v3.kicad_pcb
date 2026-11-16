@@ -141,7 +141,7 @@
 			(uuid "319f61c9-ae93-4ee9-a84f-171bf274f325")
 			(effects
 				(font
-					(size 0.686 0.6285)
+					(size 0.8232 0.6285)
 					(thickness 0.1525)
 				)
 				(justify left bottom)
@@ -1665,7 +1665,7 @@
 			(uuid "50fde819-8d2f-4cf7-b0db-d159f2745f25")
 			(effects
 				(font
-					(size 0.686 0.6285)
+					(size 0.8232 0.6285)
 					(thickness 0.1525)
 				)
 				(justify left bottom)
@@ -2039,7 +2039,7 @@
 			(uuid "146f8bc2-56ff-4856-a56e-bc77ce010c17")
 			(effects
 				(font
-					(size 0.686 0.6285)
+					(size 0.8232 0.6285)
 					(thickness 0.1525)
 				)
 				(justify left bottom)
@@ -2410,7 +2410,7 @@
 			(uuid "6b4c6da8-c909-4316-a667-b68c618a3694")
 			(effects
 				(font
-					(size 0.686 0.6285)
+					(size 0.8232 0.6285)
 					(thickness 0.1525)
 				)
 				(justify left bottom)
@@ -3113,7 +3113,7 @@
 			(uuid "4a957202-74e2-445e-9ed9-5c3f50032190")
 			(effects
 				(font
-					(size 0.686 0.6285)
+					(size 0.8232 0.6285)
 					(thickness 0.1525)
 				)
 				(justify left bottom)
@@ -3583,7 +3583,7 @@
 			(uuid "1543972f-1c45-4a94-95a5-37a4804b4b12")
 			(effects
 				(font
-					(size 0.686 0.6285)
+					(size 0.8232 0.6285)
 					(thickness 0.1525)
 				)
 				(justify left bottom)
@@ -4539,7 +4539,7 @@
 			(uuid "44c9dcec-ca35-4f09-a7e7-b9aee779cdc9")
 			(effects
 				(font
-					(size 0.686 0.6285)
+					(size 0.8232 0.6285)
 					(thickness 0.1525)
 				)
 				(justify left bottom)
@@ -4994,7 +4994,7 @@
 			(uuid "26a7f079-c742-45d8-830f-b46c8113870f")
 			(effects
 				(font
-					(size 0.686 0.6285)
+					(size 0.8232 0.6285)
 					(thickness 0.1525)
 				)
 				(justify left bottom)
@@ -5391,7 +5391,7 @@
 			(uuid "3e59aa6a-40ad-47ad-8d02-d23e47b2dea6")
 			(effects
 				(font
-					(size 0.686 0.6285)
+					(size 0.8232 0.6285)
 					(thickness 0.1525)
 				)
 				(justify left bottom)
@@ -5723,7 +5723,7 @@
 			(uuid "e35926bf-5a94-4527-aa07-4757b4b284a2")
 			(effects
 				(font
-					(size 0.686 0.6285)
+					(size 0.8232 0.6285)
 					(thickness 0.1525)
 				)
 				(justify left bottom)
