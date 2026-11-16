@@ -499,17 +499,7 @@
 			(uuid "dca5d69e-a8d8-4a43-84bf-4fefb4f37dc0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-TH_2P-P5.00_WJ500V-5.08-2P.step"
-			(offset
-				(xyz -0.3 0.5 -3.5)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -0)
-			)
-		)
+		(model "${KIPRJMOD}/models/JOUT1.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "split_power-import-fps:CONN-TH_2P-P5.00_WJ500V-5.08-2P"
 		(layer "F.Cu")
@@ -919,17 +909,7 @@
 			(uuid "54795d43-b508-480a-84c7-aabb06982f59")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-TH_2P-P5.00_WJ500V-5.08-2P.step"
-			(offset
-				(xyz -0.3 0.5 -3.5)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -0)
-			)
-		)
+		(model "${KIPRJMOD}/models/JBATT1.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "split_power-import-fps:CONN-TH_2P-P5.00_WJ500V-5.08-2P"
 		(layer "F.Cu")
@@ -1339,17 +1319,7 @@
 			(uuid "3a359207-5942-4111-8ca8-a1640245b1f4")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-TH_2P-P5.00_WJ500V-5.08-2P.step"
-			(offset
-				(xyz -0.3 0.5 -3.5)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -0)
-			)
-		)
+		(model "${KIPRJMOD}/models/JCHG1.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "split_power-import-fps:R0603"
 		(layer "F.Cu")
@@ -1681,17 +1651,7 @@
 			(uuid "ab03ef3e-7dcb-43ed-93a6-9ab3dd721053")
 		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -90)
-			)
-		)
+		(model "${KIPRJMOD}/models/RAUX1.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "split_power-import-fps:C0603"
 		(layer "F.Cu")
@@ -2041,17 +2001,7 @@
 			(uuid "6365e197-104d-496c-beb9-1fecedf5ca2c")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/C0603_L1.6-W0.8-H0.8.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -0)
-			)
-		)
+		(model "${KIPRJMOD}/models/CAI1.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "split_power-import-fps:CONN-TH_4P-P2.54_6173868_2"
 		(layer "F.Cu")
@@ -2614,17 +2564,7 @@
 			(uuid "ede319ab-2cee-4f7d-aae2-d6024c8fd64c")
 		 (solder_mask_margin 0.05))
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-TH_4P-P2.54_6173868.step"
-			(offset
-				(xyz 0 0.515 -3.4)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -0)
-			)
-		)
+		(model "${KIPRJMOD}/models/JDATA1.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "split_power-import-fps:WSON-6_L2.0-W2.0-P0.65-TL-EP"
 		(layer "F.Cu")
@@ -3004,17 +2944,7 @@
 			(uuid "e10d738c-3f54-4607-a290-61b762f6817c")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/WSON-6_L2.0-W2.0-H0.8-P0.65.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -0)
-			)
-		)
+		(model "${KIPRJMOD}/models/UAUX1.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "split_power-import-fps:USB-C-SMD_KH-TYPE-C-16P"
 		(layer "F.Cu")
@@ -3983,17 +3913,7 @@
 			(uuid "5afe3587-a918-43bd-9496-b388c218193e")
 		 (solder_mask_margin 0.05))
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/USB-C-SMD_KH-TYPE-C-16P.step"
-			(offset
-				(xyz 0 -1.15 -1.1)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -0)
-			)
-		)
+		(model "${KIPRJMOD}/models/JUSB1.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "split_power-import-fps:DFN-10_L2.0-W2.0-P0.40-BL-EP"
 		(layer "F.Cu")
@@ -4448,17 +4368,7 @@
 			(uuid "5e6595bd-f803-46c1-b689-6eacd011c1a4")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/DFN-10_L2.0-W2.0-H0.8-P0.40.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -0)
-			)
-		)
+		(model "${KIPRJMOD}/models/UPD.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "split_power-import-fps:C0805"
 		(layer "F.Cu")
@@ -4834,17 +4744,7 @@
 			(uuid "2383eee5-3a6d-4f6a-95e0-16fa7184d97c")
 		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/C0805_L2.0-W1.3-H1.3.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -0)
-			)
-		)
+		(model "${KIPRJMOD}/models/CAO1.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "split_power-import-fps:R0603"
 		(layer "F.Cu")
@@ -5176,17 +5076,7 @@
 			(uuid "7ff7b9c8-9256-4207-a6de-fd5b3e570baa")
 		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/R0603.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -90)
-			)
-		)
+		(model "${KIPRJMOD}/models/RPD.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "split_power-import-fps:C0603"
 		(layer "F.Cu")
@@ -5536,17 +5426,7 @@
 			(uuid "04b4fbf7-deee-4cae-ba2a-5aefda620d15")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/C0603_L1.6-W0.8-H0.8.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -0)
-			)
-		)
+		(model "${KIPRJMOD}/models/CPD1.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(segment
 		(start 154.732 115.484)
