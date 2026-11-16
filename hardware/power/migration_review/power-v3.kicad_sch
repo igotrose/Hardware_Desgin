@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -198,7 +198,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:CONN-TH_XH-2A"
+		(property "Footprint" "split_power-import-fps:CONN-TH_XH-2A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -353,7 +353,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:SOT-323-3_L2.0-W1.3-P1.30-LS2.1-BL"
+		(property "Footprint" "split_power-import-fps:SOT-323-3_L2.0-W1.3-P1.30-LS2.1-BL"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -575,7 +575,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:QFN-29_L4.0-W4.0-P0.40-TL-BQ25792RQMR"
+		(property "Footprint" "split_power-import-fps:QFN-29_L4.0-W4.0-P0.40-TL-BQ25792RQMR"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1238,7 +1238,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
+		(property "Footprint" "split_power-import-fps:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1546,7 +1546,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1749,7 +1749,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL"
+		(property "Footprint" "split_power-import-fps:SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2046,7 +2046,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2250,7 +2250,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2454,7 +2454,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2658,7 +2658,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2862,7 +2862,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0805"
+		(property "Footprint" "split_power-import-fps:C0805"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3066,7 +3066,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0805"
+		(property "Footprint" "split_power-import-fps:C0805"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3270,7 +3270,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1206"
+		(property "Footprint" "split_power-import-fps:C1206"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3474,7 +3474,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1206"
+		(property "Footprint" "split_power-import-fps:C1206"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3678,7 +3678,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4879,7 +4879,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0805"
+		(property "Footprint" "split_power-import-fps:C0805"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5083,7 +5083,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1210"
+		(property "Footprint" "split_power-import-fps:C1210"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5287,7 +5287,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1210"
+		(property "Footprint" "split_power-import-fps:C1210"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5491,7 +5491,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5658,7 +5658,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5825,7 +5825,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5992,7 +5992,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6159,7 +6159,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6326,7 +6326,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:IND-SMD_L7.1-W6.5-P5.60"
+		(property "Footprint" "split_power-import-fps:IND-SMD_L7.1-W6.5-P5.60"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6539,7 +6539,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:SC-70-3_L2.0-W1.3-P0.65-LS2.1-BL"
+		(property "Footprint" "split_power-import-fps:SC-70-3_L2.0-W1.3-P0.65-LS2.1-BL"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6734,7 +6734,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:QFN-38_L6.0-W4.0-P0.40-TL-EP_TI_REF0038A"
+		(property "Footprint" "split_power-import-fps:QFN-38_L6.0-W4.0-P0.40-TL-EP_TI_REF0038A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7476,7 +7476,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
+		(property "Footprint" "split_power-import-fps:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7718,7 +7718,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:WSON-6_L2.0-W2.0-P0.65-TL-EP"
+		(property "Footprint" "split_power-import-fps:WSON-6_L2.0-W2.0-P0.65-TL-EP"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7985,7 +7985,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:WSON-6_L2.0-W2.0-P0.65-BL-EP"
+		(property "Footprint" "split_power-import-fps:WSON-6_L2.0-W2.0-P0.65-BL-EP"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8252,7 +8252,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:Test-Point-0.5mm"
+		(property "Footprint" "split_power-import-fps:Test-Point-0.5mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8371,7 +8371,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:USB-C-SMD_MC-311D"
+		(property "Footprint" "split_power-import-fps:USB-C-SMD_MC-311D"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8789,7 +8789,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:CONN-TH_4P-P2.54_6173868"
+		(property "Footprint" "split_power-import-fps:CONN-TH_4P-P2.54_6173868"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9002,7 +9002,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:CONN-TH_2P-P5.00_WJ500V-5.08-2P"
+		(property "Footprint" "split_power-import-fps:CONN-TH_2P-P5.00_WJ500V-5.08-2P"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13296,7 +13296,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
+		(property "Footprint" "split_power-import-fps:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
 			(at 52.07 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -13441,7 +13441,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1206"
+		(property "Footprint" "split_power-import-fps:C1206"
 			(at 219.71 127 0)
 			(hide yes)
 			(show_name no)
@@ -13577,7 +13577,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1210"
+		(property "Footprint" "split_power-import-fps:C1210"
 			(at 217.17 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -13713,7 +13713,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1206"
+		(property "Footprint" "split_power-import-fps:C1206"
 			(at 142.24 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -13849,7 +13849,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:USB-C-SMD_MC-311D"
+		(property "Footprint" "split_power-import-fps:USB-C-SMD_MC-311D"
 			(at 31.75 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -14027,7 +14027,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 31.75 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -14163,7 +14163,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1206"
+		(property "Footprint" "split_power-import-fps:C1206"
 			(at 142.24 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -14299,7 +14299,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1206"
+		(property "Footprint" "split_power-import-fps:C1206"
 			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -14435,7 +14435,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0805"
+		(property "Footprint" "split_power-import-fps:C0805"
 			(at 88.9 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -14571,7 +14571,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:IND-SMD_L7.1-W6.5-P5.60"
+		(property "Footprint" "split_power-import-fps:IND-SMD_L7.1-W6.5-P5.60"
 			(at 260.35 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14707,7 +14707,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 265.43 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -14843,7 +14843,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 85.09 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -14979,7 +14979,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:SOT-323-3_L2.0-W1.3-P1.30-LS2.1-BL"
+		(property "Footprint" "split_power-import-fps:SOT-323-3_L2.0-W1.3-P1.30-LS2.1-BL"
 			(at 20.32 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -15118,7 +15118,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 31.75 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -15254,7 +15254,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 181.61 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -15390,7 +15390,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1210"
+		(property "Footprint" "split_power-import-fps:C1210"
 			(at 245.11 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15526,7 +15526,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1210"
+		(property "Footprint" "split_power-import-fps:C1210"
 			(at 142.24 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -15737,7 +15737,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 245.11 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -15873,7 +15873,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1206"
+		(property "Footprint" "split_power-import-fps:C1206"
 			(at 142.24 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -16009,7 +16009,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1206"
+		(property "Footprint" "split_power-import-fps:C1206"
 			(at 142.24 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -16145,7 +16145,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 85.09 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -16281,7 +16281,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 265.43 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -16417,7 +16417,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1206"
+		(property "Footprint" "split_power-import-fps:C1206"
 			(at 182.88 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -16553,7 +16553,7 @@
 				(justify right top)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:CONN-TH_2P-P5.00_WJ500V-5.08-2P"
+		(property "Footprint" "split_power-import-fps:CONN-TH_2P-P5.00_WJ500V-5.08-2P"
 			(at 345.44 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -16689,7 +16689,7 @@
 				(justify right top)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:CONN-TH_2P-P5.00_WJ500V-5.08-2P"
+		(property "Footprint" "split_power-import-fps:CONN-TH_2P-P5.00_WJ500V-5.08-2P"
 			(at 344.17 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -16825,7 +16825,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL"
+		(property "Footprint" "split_power-import-fps:SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL"
 			(at 99.06 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -16979,7 +16979,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 226.06 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -17115,7 +17115,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:WSON-6_L2.0-W2.0-P0.65-BL-EP"
+		(property "Footprint" "split_power-import-fps:WSON-6_L2.0-W2.0-P0.65-BL-EP"
 			(at 85.09 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -17266,7 +17266,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 252.73 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -17402,7 +17402,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 226.06 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -17538,7 +17538,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1210"
+		(property "Footprint" "split_power-import-fps:C1210"
 			(at 182.88 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -17674,7 +17674,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:WSON-6_L2.0-W2.0-P0.65-TL-EP"
+		(property "Footprint" "split_power-import-fps:WSON-6_L2.0-W2.0-P0.65-TL-EP"
 			(at 105.41 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -17825,7 +17825,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1210"
+		(property "Footprint" "split_power-import-fps:C1210"
 			(at 182.88 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -17961,7 +17961,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 181.61 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -18097,7 +18097,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:CONN-TH_XH-2A"
+		(property "Footprint" "split_power-import-fps:CONN-TH_XH-2A"
 			(at 351.79 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -18222,7 +18222,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:SC-70-3_L2.0-W1.3-P0.65-LS2.1-BL"
+		(property "Footprint" "split_power-import-fps:SC-70-3_L2.0-W1.3-P0.65-LS2.1-BL"
 			(at 48.26 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -18361,7 +18361,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1206"
+		(property "Footprint" "split_power-import-fps:C1206"
 			(at 142.24 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -18497,7 +18497,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:QFN-29_L4.0-W4.0-P0.40-TL-BQ25792RQMR"
+		(property "Footprint" "split_power-import-fps:QFN-29_L4.0-W4.0-P0.40-TL-BQ25792RQMR"
 			(at 33.02 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18714,7 +18714,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 245.11 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -18850,7 +18850,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 184.15 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -18986,7 +18986,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:QFN-38_L6.0-W4.0-P0.40-TL-EP_TI_REF0038A"
+		(property "Footprint" "split_power-import-fps:QFN-38_L6.0-W4.0-P0.40-TL-EP_TI_REF0038A"
 			(at 162.56 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19218,7 +19218,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 266.7 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -19354,7 +19354,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0805"
+		(property "Footprint" "split_power-import-fps:C0805"
 			(at 87.63 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -19490,7 +19490,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
+		(property "Footprint" "split_power-import-fps:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
 			(at 68.58 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -19629,7 +19629,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 219.71 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -19765,7 +19765,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:Test-Point-0.5mm"
+		(property "Footprint" "split_power-import-fps:Test-Point-0.5mm"
 			(at 222.25 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -19843,7 +19843,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1206"
+		(property "Footprint" "split_power-import-fps:C1206"
 			(at 190.5 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -19979,7 +19979,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:CONN-TH_4P-P2.54_6173868"
+		(property "Footprint" "split_power-import-fps:CONN-TH_4P-P2.54_6173868"
 			(at 347.98 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -20121,7 +20121,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1206"
+		(property "Footprint" "split_power-import-fps:C1206"
 			(at 217.17 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -20257,7 +20257,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1210"
+		(property "Footprint" "split_power-import-fps:C1210"
 			(at 245.11 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -20393,7 +20393,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1210"
+		(property "Footprint" "split_power-import-fps:C1210"
 			(at 142.24 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -20529,7 +20529,7 @@
 				(justify right top)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:CONN-TH_2P-P5.00_WJ500V-5.08-2P"
+		(property "Footprint" "split_power-import-fps:CONN-TH_2P-P5.00_WJ500V-5.08-2P"
 			(at 344.17 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -20665,7 +20665,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 266.7 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -20801,7 +20801,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:Test-Point-0.5mm"
+		(property "Footprint" "split_power-import-fps:Test-Point-0.5mm"
 			(at 222.25 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -20879,7 +20879,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 106.68 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -21015,7 +21015,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 31.75 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -21151,7 +21151,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C1206"
+		(property "Footprint" "split_power-import-fps:C1206"
 			(at 190.5 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -21287,7 +21287,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:Test-Point-0.5mm"
+		(property "Footprint" "split_power-import-fps:Test-Point-0.5mm"
 			(at 222.25 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -21365,7 +21365,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0805"
+		(property "Footprint" "split_power-import-fps:C0805"
 			(at 265.43 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -21501,7 +21501,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 85.09 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -21637,7 +21637,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 217.17 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -21773,7 +21773,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 158.75 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -21909,7 +21909,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0603"
+		(property "Footprint" "split_power-import-fps:C0603"
 			(at 265.43 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -22045,7 +22045,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:SOT-323-3_L2.0-W1.3-P1.30-LS2.1-BL"
+		(property "Footprint" "split_power-import-fps:SOT-323-3_L2.0-W1.3-P1.30-LS2.1-BL"
 			(at 20.32 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -22184,7 +22184,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 31.75 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -22320,7 +22320,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:R0603"
+		(property "Footprint" "split_power-import-fps:R0603"
 			(at 266.7 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -22456,7 +22456,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:Test-Point-0.5mm"
+		(property "Footprint" "split_power-import-fps:Test-Point-0.5mm"
 			(at 222.25 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -22534,7 +22534,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_powe-easyedapro:C0805"
+		(property "Footprint" "split_power-import-fps:C0805"
 			(at 219.71 110.49 0)
 			(hide yes)
 			(show_name no)
