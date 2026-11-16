@@ -248,4 +248,9 @@
 		(uuid "0c79b64b-aeaa-4167-9634-74801e5ddd88")
 	 (solder_mask_margin 0.0508))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/R17.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

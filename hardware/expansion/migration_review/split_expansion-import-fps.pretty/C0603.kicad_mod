@@ -266,4 +266,9 @@
 		(uuid "88b5a3de-a946-4797-8757-84b61497f37d")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/C10.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )
