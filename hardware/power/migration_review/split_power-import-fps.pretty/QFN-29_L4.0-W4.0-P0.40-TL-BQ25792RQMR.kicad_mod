@@ -832,9 +832,9 @@
 		(uuid "ca010033-e9db-495d-99e1-2d3d6a43fef5")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/QFN-29_L4.0-W4.0-P0.40-TL-BQ25792RQMR.step"
+	(model "${KIPRJMOD}/models/QFN-29_BQ25798.step"
 		(offset
-			(xyz 0 -0.005 0)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
