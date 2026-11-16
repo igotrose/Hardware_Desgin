@@ -271,15 +271,9 @@
 		(uuid "e329beeb-a401-4f73-ab8d-8ed2cd0936a2")
 	 (solder_mask_margin 0.0508))
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/SOT-23-3L_L2.9-W1.6-H1.1-LS2.8-P0.95.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -90)
-		)
+	(model "${KIPRJMOD}/models/library_SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
 	)
 )

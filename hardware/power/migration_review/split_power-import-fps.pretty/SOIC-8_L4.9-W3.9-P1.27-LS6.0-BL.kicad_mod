@@ -543,15 +543,9 @@
 		(uuid "0f47d4b4-3f00-4313-8980-0d6ea8799c9a")
 	 (solder_mask_margin 0.0508))
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/SOIC-8_L4.9-W3.9-H1.7-LS6.0-P1.27.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -0)
-		)
+	(model "${KIPRJMOD}/models/library_SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
 	)
 )

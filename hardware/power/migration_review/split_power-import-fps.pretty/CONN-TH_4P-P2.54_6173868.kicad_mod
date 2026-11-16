@@ -499,15 +499,9 @@
 		(uuid "a29dafd8-37a6-49e4-bc5f-9c352827c57e")
 	 (solder_mask_margin 0.05))
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-TH_4P-P2.54_6173868.step"
-		(offset
-			(xyz 0 0.515 -3.4)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -0)
-		)
+	(model "${KIPRJMOD}/models/library_CONN-TH_4P-P2.54_6173868.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
 	)
 )

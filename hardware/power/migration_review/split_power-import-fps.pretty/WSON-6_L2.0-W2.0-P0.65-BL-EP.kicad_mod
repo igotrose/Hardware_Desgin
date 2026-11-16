@@ -316,15 +316,9 @@
 		(uuid "1f531ddb-dcf1-4459-bcb9-8f8026c10af9")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/WSON-6_L2.0-W2.0-H0.8-P0.65.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -90)
-		)
+	(model "${KIPRJMOD}/models/library_WSON-6_L2.0-W2.0-P0.65-BL-EP.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
 	)
 )

@@ -316,15 +316,9 @@
 		(uuid "e7246cec-4515-47f8-b291-fd2f740879d0")
 	 (solder_mask_margin 0.0508))
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/C1206_L3.2-W1.6-H1.3.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -0)
-		)
+	(model "${KIPRJMOD}/models/library_C1206.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
 	)
 )

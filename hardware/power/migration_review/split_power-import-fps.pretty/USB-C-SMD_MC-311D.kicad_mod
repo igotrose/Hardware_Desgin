@@ -820,16 +820,10 @@
 		(uuid "e46b944a-7207-4aac-99d0-9d0aa5191292")
 	 (solder_mask_margin 0.05))
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/USB-3.1-SMD_16P-L8.9-W7.3-H3.3-P0.5.step"
-		(offset
-			(xyz 0 -1.123 -1)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -180)
-		)
+	(model "${KIPRJMOD}/models/library_USB-C-SMD_MC-311D.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
 	)
 
 	(pad "" np_thru_hole circle

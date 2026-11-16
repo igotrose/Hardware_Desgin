@@ -310,15 +310,9 @@
 		(uuid "b1ee02b7-8c7b-441b-b038-8daf2bf4b876")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/SOT-323-3_L2.0-W1.3-P1.30-LS2.1-BL.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -0)
-		)
+	(model "${KIPRJMOD}/models/library_SOT-323-3_L2.0-W1.3-P1.30-LS2.1-BL.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
 	)
 )

@@ -275,15 +275,9 @@
 		(uuid "6b1d7c1e-aab4-4892-8916-81a98f9ea2fb")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/IND-SMD_L7.1-W6.5-H3.0.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -0)
-		)
+	(model "${KIPRJMOD}/models/library_IND-SMD_L7.1-W6.5-P5.60.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
 	)
 )

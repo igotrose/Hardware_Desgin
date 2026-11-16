@@ -417,15 +417,9 @@
 		(uuid "e8be3db5-b45e-4f3e-89ac-5fc8ce86b627")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/XH2.5-2A.step"
-		(offset
-			(xyz 0 0.478 -2.5)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -180)
-		)
+	(model "${KIPRJMOD}/models/library_CONN-TH_XH-2A.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
 	)
 )
