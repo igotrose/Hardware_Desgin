@@ -70649,6 +70649,7 @@
 		)
 	)
 	(zone
+		(locked yes)
 		(layer "B.Cu")
 		(uuid "9241179d-9a70-40ad-b0fd-8d216bee0c5c")
 		(hatch edge 0.5)
@@ -70679,6 +70680,7 @@
 		)
 	)
 	(zone
+		(locked yes)
 		(layer "B.Cu")
 		(uuid "ca86e8e5-e75d-42a1-9aed-ab5be98cb80c")
 		(hatch edge 0.5)
