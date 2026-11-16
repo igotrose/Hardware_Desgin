@@ -15246,12 +15246,12 @@
 		(uuid "50b8e329-1bcb-443b-b96b-a2298adbf0f8")
 	)
 	(label "SERVO_DATA"
-		(at 224.79 240.03 180)
+		(at 224.79 240.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "5191fc1e-b829-4ddd-baf0-94ccab409179")
 	)
@@ -15896,12 +15896,12 @@
 		(uuid "a97db714-b493-4159-b455-9e78e861a415")
 	)
 	(label "SERVO_DATA"
-		(at 222.25 231.14 180)
+		(at 222.25 231.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "a990380c-e867-45a9-a3c6-13dd9de46797")
 	)
