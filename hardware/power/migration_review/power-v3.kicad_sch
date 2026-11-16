@@ -19979,7 +19979,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_power-import-fps:CONN-TH_4P-P2.54_6173868"
+		(property "Footprint" "split_power-import-fps:CONN-TH_4P-P2.54_6173868_2"
 			(at 347.98 81.28 0)
 			(hide yes)
 			(show_name no)
