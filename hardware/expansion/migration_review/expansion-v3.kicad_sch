@@ -10656,7 +10656,7 @@
 	)
 	(text "两层未布线设计稿"
 		(exclude_from_sim no)
-		(at 195.58 284.48 0)
+		(at 195.58 289.56 0)
 		(effects
 			(font
 				(size 2.2098 2.2098)
@@ -10847,7 +10847,7 @@
 	)
 	(text "双电源输入与防倒灌"
 		(exclude_from_sim no)
-		(at 34.798 38.608 0)
+		(at 34.798 43.688 0)
 		(effects
 			(font
 				(size 2.8448 2.8448)
@@ -10882,7 +10882,7 @@
 	)
 	(text "系统电源保护与总开关"
 		(exclude_from_sim no)
-		(at 34.798 117.348 0)
+		(at 34.798 113.538 0)
 		(effects
 			(font
 				(size 2.8448 2.8448)
@@ -10941,7 +10941,7 @@
 	)
 	(text "DC优先检测与基准"
 		(exclude_from_sim no)
-		(at 204.978 38.608 0)
+		(at 204.978 43.688 0)
 		(effects
 			(font
 				(size 2.8448 2.8448)
@@ -10987,7 +10987,7 @@
 	)
 	(text "双输入切换、DC 圆口和硬件开关待移除；CH342 保留并改内部 USB 接口"
 		(exclude_from_sim no)
-		(at 53.34 377.19 0)
+		(at 53.34 382.27 0)
 		(effects
 			(font
 				(size 2.5146 2.5146)
@@ -11054,7 +11054,7 @@
 	)
 	(text "3S 电源输入 9–12.6V，1＋ / 2－"
 		(exclude_from_sim no)
-		(at 71.12 99.06 0)
+		(at 71.12 102.108 0)
 		(effects
 			(font
 				(size 1.27 1.27)
