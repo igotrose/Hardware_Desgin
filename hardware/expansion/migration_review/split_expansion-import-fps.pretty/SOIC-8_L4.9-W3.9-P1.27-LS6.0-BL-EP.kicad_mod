@@ -457,4 +457,9 @@
 		(uuid "0362e1a6-fccb-4cad-b38f-c3fe81b306d8")
 	)
 	(embedded_fonts no)
+
+		(pad "9" thru_hole circle (at -0.499872 -0.499872) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (uuid "baff0b17-8c20-4ec0-8552-ec273c87fa7c"))
+		(pad "9" thru_hole circle (at 0.500126 -0.499872) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (uuid "e5cda285-8b03-4caf-966a-e9a04bf137bc"))
+		(pad "9" thru_hole circle (at -0.499872 0.500126) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (uuid "f2751b68-e2d9-45af-838f-14912be653fe"))
+		(pad "9" thru_hole circle (at 0.500126 0.500126) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (uuid "43fcd0fa-16d6-4885-8155-bb71781fcfab"))
 )

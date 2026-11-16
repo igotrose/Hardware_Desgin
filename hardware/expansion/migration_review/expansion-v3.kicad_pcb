@@ -8423,6 +8423,11 @@
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/models/U1.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+	
+		(pad "9" thru_hole circle (at -0.499872 -0.499872 90) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (net "GND") (uuid "0ac13569-eff8-4fb7-9892-95188d2b95d1"))
+		(pad "9" thru_hole circle (at 0.500126 -0.499872 90) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (net "GND") (uuid "27acddd9-e8eb-4c4a-8342-aea87588f04e"))
+		(pad "9" thru_hole circle (at -0.499872 0.500126 90) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (net "GND") (uuid "7b36b2d4-7ef6-4e49-b6f4-9c8d512289f5"))
+		(pad "9" thru_hole circle (at 0.500126 0.500126 90) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (net "GND") (uuid "fbe951a1-e719-41d9-bab8-cd8990b8f673"))
 	)
 	(footprint "split_expansion-import-fps:R0603"
 		(layer "F.Cu")
@@ -20876,6 +20881,11 @@
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/models/U10.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+	
+		(pad "9" thru_hole circle (at -0.499872 -0.499872) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (net "GND") (uuid "933a115c-e072-4069-8f71-0d50ea99652a"))
+		(pad "9" thru_hole circle (at 0.500126 -0.499872) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (net "GND") (uuid "87f6c77a-f36e-4c70-aef2-bfcccdafc36b"))
+		(pad "9" thru_hole circle (at -0.499872 0.500126) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (net "GND") (uuid "e4238e35-ae10-4b5c-b148-5b09161160e7"))
+		(pad "9" thru_hole circle (at 0.500126 0.500126) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (net "GND") (uuid "1e87023f-9536-4e9c-9743-ae582fb964ad"))
 	)
 	(footprint "split_expansion-import-fps:IND-SMD_L13.8-W12.8"
 		(layer "F.Cu")
