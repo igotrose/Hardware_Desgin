@@ -466,4 +466,9 @@
 		(uuid "5765cce4-dd88-49f0-8207-313bcfda39b4")
 	 (solder_mask_margin 0.05))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/U5.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

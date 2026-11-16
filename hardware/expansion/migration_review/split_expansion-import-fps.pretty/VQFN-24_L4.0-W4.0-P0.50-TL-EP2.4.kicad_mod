@@ -678,4 +678,9 @@
 		(uuid "2c1aff20-4d76-4069-95cb-dba517459551")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/U6.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

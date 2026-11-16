@@ -439,4 +439,9 @@
 		(uuid "dd383a4f-8232-4ea3-9150-8414db715e0c")
 	 (solder_mask_margin 0.050013))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/CN8.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

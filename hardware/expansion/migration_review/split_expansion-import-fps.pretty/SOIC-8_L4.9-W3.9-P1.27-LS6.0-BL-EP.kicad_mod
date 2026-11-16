@@ -462,4 +462,9 @@
 		(pad "9" thru_hole circle (at 0.500126 -0.499872) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (uuid "e5cda285-8b03-4caf-966a-e9a04bf137bc"))
 		(pad "9" thru_hole circle (at -0.499872 0.500126) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (uuid "f2751b68-e2d9-45af-838f-14912be653fe"))
 		(pad "9" thru_hole circle (at 0.500126 0.500126) (size 0.6096 0.6096) (drill 0.3048) (layers "*.Cu") (uuid "43fcd0fa-16d6-4885-8155-bb71781fcfab"))
+	(model "${KIPRJMOD}/models/U1.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

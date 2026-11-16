@@ -477,4 +477,9 @@
 		(uuid "3c5fa6b0-2ad3-424a-8a18-325c012ecb84")
 	 (solder_mask_margin 0.05))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/CN2.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

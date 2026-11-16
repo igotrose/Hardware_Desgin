@@ -294,4 +294,9 @@
 		(uuid "91c31bbf-a5f5-49c8-a5e6-8342f22137ad")
 	 (solder_mask_margin 0.0508))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/C3.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

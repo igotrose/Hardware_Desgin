@@ -320,4 +320,9 @@
 		(uuid "c852c777-2a71-4229-bbae-4bd11024caa7")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/D4.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

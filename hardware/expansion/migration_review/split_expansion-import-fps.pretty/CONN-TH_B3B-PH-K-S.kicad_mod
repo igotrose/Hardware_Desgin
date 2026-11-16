@@ -254,4 +254,9 @@
 		(uuid "1b9525c3-58df-4b1c-9302-9cedaa8317da")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/CN7.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )
