@@ -1,7 +1,9 @@
 # 器件资料
 
-来源：原项目已收集的规格书。包含候选器件，不代表最终 BOM；版权归原权利人所有。
+来源：原项目已收集的规格书和器件厂商公开资料。包含候选器件，不代表最终 BOM；版权归原权利人所有。
 
+- [BQ25798_TI.pdf](datasheets/BQ25798_TI.pdf) — 电源板 UCHG，充电管理器件；[TI 官方资料](https://www.ti.com/lit/ds/symlink/bq25798.pdf)。
+- [TPS25751_TI.pdf](datasheets/TPS25751_TI.pdf) — 电源板 UPDALT，USB-PD 控制器；[TI 官方资料](https://www.ti.com/lit/ds/symlink/tps25751.pdf)。
 - [AO4407A_AOS_SO8.pdf](datasheets/AO4407A_AOS_SO8.pdf)
 - [AO4407A_UMW_SOP-8.pdf](datasheets/AO4407A_UMW_SOP-8.pdf)
 - [C19193815_IDC刺破式连接器(牛角-简牛)_XDFH-0254-2-20P_规格书_WJ716099.PDF](datasheets/C19193815_IDC%E5%88%BA%E7%A0%B4%E5%BC%8F%E8%BF%9E%E6%8E%A5%E5%99%A8%28%E7%89%9B%E8%A7%92-%E7%AE%80%E7%89%9B%29_XDFH-0254-2-20P_%E8%A7%84%E6%A0%BC%E4%B9%A6_WJ716099.PDF)
