@@ -10241,12 +10241,12 @@
 		(uuid "08109a0e-b3b8-47f3-894a-54513474ccc1")
 	)
 	(label "ALT_VIN_3V3"
-		(at 204.47 114.3 0)
+		(at 204.47 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "08f4bf99-67d0-49f5-89dd-c11d8112fde3")
 	)
@@ -10321,12 +10321,12 @@
 		(uuid "0edeb8f3-e2e0-442b-9ce4-12451faaba78")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 193.04 203.2 0)
+		(at 193.04 203.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "102ba259-624a-4c36-9c1f-74887a030204")
 	)
@@ -10541,12 +10541,12 @@
 		(uuid "23143843-3a4b-4d97-9860-8a36e8b0d404")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 193.04 215.9 0)
+		(at 193.04 215.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "248b6345-1258-4944-8db6-f0c8c1055798")
 	)
@@ -11041,12 +11041,12 @@
 		(uuid "567321d8-ba0d-414a-a895-1b80dde42780")
 	)
 	(label "AUX_TEST_3V3"
-		(at 100.33 160.02 0)
+		(at 100.33 160.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "5a5c1563-10e8-4759-90cf-5f24bb2d0c7a")
 	)
@@ -11451,12 +11451,12 @@
 		(uuid "8e7ef7d8-8eb3-4a61-8f93-5183aefe1553")
 	)
 	(label "ALT_LDO_1V5"
-		(at 204.47 104.14 0)
+		(at 204.47 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "8fdad7b8-d456-4401-9595-518d58a5c211")
 	)
@@ -11801,12 +11801,12 @@
 		(uuid "bf450d8a-9e1c-4226-8f9e-1d7fe92d0b21")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 204.47 93.98 0)
+		(at 204.47 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "c0a5c084-ed0a-4036-9880-a0fe42aaf701")
 	)
