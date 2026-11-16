@@ -5801,7 +5801,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin power_out line
 				(at -25.4 24.13 0)
 				(length 2.54)
 				(name "LDO_3V3"
@@ -5819,7 +5819,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -25.4 21.59 0)
 				(length 2.54)
 				(name "ADCIN1"
@@ -5837,7 +5837,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -25.4 19.05 0)
 				(length 2.54)
 				(name "ADCIN2"
@@ -5855,7 +5855,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_out line
 				(at -25.4 16.51 0)
 				(length 2.54)
 				(name "LDO_1V5"
@@ -5873,7 +5873,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at -25.4 13.97 0)
 				(length 2.54)
 				(name "GPIO0"
@@ -5891,7 +5891,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at -25.4 11.43 0)
 				(length 2.54)
 				(name "GPIO1"
@@ -5909,7 +5909,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at -25.4 8.89 0)
 				(length 2.54)
 				(name "GPIO2"
@@ -5927,7 +5927,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at -25.4 6.35 0)
 				(length 2.54)
 				(name "I2Ct_SDA"
@@ -5945,7 +5945,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -25.4 3.81 0)
 				(length 2.54)
 				(name "I2Ct_SCL"
@@ -5963,7 +5963,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at -25.4 1.27 0)
 				(length 2.54)
 				(name "I2Ct_IRQ#"
@@ -5981,7 +5981,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -25.4 -1.27 0)
 				(length 2.54)
 				(name "GND"
@@ -5999,7 +5999,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -25.4 -3.81 0)
 				(length 2.54)
 				(name "GND"
@@ -6017,7 +6017,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at -25.4 -6.35 0)
 				(length 2.54)
 				(name "GPIO11"
@@ -6035,7 +6035,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -25.4 -8.89 0)
 				(length 2.54)
 				(name "GND"
@@ -6071,7 +6071,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at -25.4 -13.97 0)
 				(length 2.54)
 				(name "I2Cc_SDA"
@@ -6089,7 +6089,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin open_collector line
 				(at -25.4 -16.51 0)
 				(length 2.54)
 				(name "I2Cc_SCL"
@@ -6107,7 +6107,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at -25.4 -19.05 0)
 				(length 2.54)
 				(name "I2Cc_IRQ#"
@@ -6125,7 +6125,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at -25.4 -21.59 0)
 				(length 2.54)
 				(name "GPIO3"
@@ -6179,7 +6179,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 25.4 -11.43 180)
 				(length 2.54)
 				(name "GPIO4/USB_P/LD1"
@@ -6197,7 +6197,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 25.4 -8.89 180)
 				(length 2.54)
 				(name "GPIO5/USB_N/LD2"
@@ -6215,7 +6215,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 25.4 -6.35 180)
 				(length 2.54)
 				(name "CC1"
@@ -6233,7 +6233,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 25.4 -3.81 180)
 				(length 2.54)
 				(name "CC2"
@@ -6269,7 +6269,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 25.4 1.27 180)
 				(length 2.54)
 				(name "GND"
@@ -6305,7 +6305,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 25.4 8.89 180)
 				(length 2.54)
 				(name "PP5V"
@@ -6323,7 +6323,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 25.4 13.97 180)
 				(length 2.54)
 				(name "GPIO7"
@@ -6341,7 +6341,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 25.4 16.51 180)
 				(length 2.54)
 				(name "GPIO6"
@@ -6359,7 +6359,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 25.4 19.05 180)
 				(length 2.54)
 				(name "VIN_3V3"
@@ -6377,7 +6377,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 25.4 21.59 180)
 				(length 2.54)
 				(name "GND"
