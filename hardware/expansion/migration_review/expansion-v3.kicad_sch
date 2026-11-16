@@ -16596,6 +16596,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±10%"
+			(at 248.92 151.13 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "16V"
+			(at 248.92 151.13 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 248.92 151.13 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "1e005279-6030-49d5-be64-273a337d107d")
 		)
@@ -16732,6 +16747,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±20%"
+			(at 330.2 158.75 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "25V"
+			(at 330.2 158.75 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 330.2 158.75 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "78052321-8407-4837-a23c-2b0d1df2f5db")
 		)
@@ -16867,6 +16897,86 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Pin Structure" "1x3P"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "2.54mm"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Row Spacing" "-"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Circluar Pins/Square Pins" "方针"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "直插"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "单排"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Pins" "3P"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "3A"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating (Max)" "-"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Length of Mating Pin" "6mm"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Insulation Height" "2.5mm"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Length of End Connection Pin" "3mm"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Material" "黄铜"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Plating" "金"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-40℃~+105℃"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Color" "黑色"
+			(at 379.73 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "62749c07-4bcf-4648-a1d8-bb4cc51968b2")
@@ -17007,6 +17117,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 359.41 289.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 359.41 289.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 359.41 289.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 359.41 289.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 359.41 289.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 359.41 289.56 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "f63643dc-ef19-430f-b495-2136f65724e8")
 		)
@@ -17143,6 +17283,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 137.16 218.44 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 137.16 218.44 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 137.16 218.44 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 137.16 218.44 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 137.16 218.44 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 137.16 218.44 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "692cff89-ebce-4eab-9c8b-71bc9a72b569")
 		)
@@ -17278,6 +17448,71 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Function" "降压型"
+			(at 394.97 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage - Supply" "4.5V~18V"
+			(at 394.97 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Output Voltage" "600mV~7V"
+			(at 394.97 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Output Current" "5A"
+			(at 394.97 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Frequency - Switching" "650kHz"
+			(at 394.97 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-40℃~+85℃@(TA)"
+			(at 394.97 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Synchronous Rectifier" "是"
+			(at 394.97 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Outputs" "1"
+			(at 394.97 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Topology" "降压式"
+			(at 394.97 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Quiescent Current" "10uA"
+			(at 394.97 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Switch tube (built-in/external)" "内置"
+			(at 394.97 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Output Type" "可调"
+			(at 394.97 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Features" "轻载高效模式；逐波限流；过流保护；输出放电；工作状态指示"
+			(at 394.97 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "edea8981-a9cf-493c-a0b8-0a0fa452b912")
@@ -17513,6 +17748,71 @@
 				)
 			)
 		)
+		(property "Input type" "-"
+			(at 153.67 212.09 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "output type" "三态"
+			(at 153.67 212.09 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage - Supply" "1.65V~5.5V"
+			(at 153.67 212.09 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Elements" "1"
+			(at 153.67 212.09 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Bits per Element" "1"
+			(at 153.67 212.09 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Channel Type" "单向"
+			(at 153.67 212.09 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current - Output Low(IOL)" "32mA"
+			(at 153.67 212.09 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current - Output High(IOH)" "32mA"
+			(at 153.67 212.09 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Logic Family" "74LVC"
+			(at 153.67 212.09 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-40℃~+125℃"
+			(at 153.67 212.09 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Quiescent Current" "10uA"
+			(at 153.67 212.09 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Propagation Delay" "3.7ns@3.3V,15pF"
+			(at 153.67 212.09 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Features" "掉电隔离；输出使能"
+			(at 153.67 212.09 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "11c3b53e-78d1-4af3-8e32-a4c8d8551597")
 		)
@@ -17657,6 +17957,21 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "±10%"
+			(at 135.89 153.67 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "50V"
+			(at 135.89 153.67 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 135.89 153.67 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "ee7c21a7-52af-4f84-af5f-8e859f93bb42")
@@ -17871,6 +18186,106 @@
 				)
 			)
 		)
+		(property "Pins Structure" "1x6P"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "2.5mm"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "直插"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reference Series" "XH"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Pins" "6P"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "1"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of PINs Per Row" "6"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Row Spacing" "-"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "2A"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Material" "黄铜"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Plating" "锡"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-25℃~+85℃"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "250V"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Plastic Material" "PA66"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Flame Retardant Rating" "UL94V-0"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Supplementary Features" "-"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Color" "白色"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Z-Height of the Board" "7mm"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "X-Length of Bottom Edge on Board (Spacing Line)" "17.5mm"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Y-Width of Bottom Edge on Board" "5.9mm"
+			(at 83.82 189.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "83d58da1-92de-4910-8510-9e67b9b9a5d8")
 		)
@@ -18019,6 +18434,36 @@
 				)
 			)
 		)
+		(property "Type" "陶瓷电阻"
+			(at 388.62 284.48 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±0.1%"
+			(at 388.62 284.48 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 388.62 284.48 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 388.62 284.48 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±25ppm/℃"
+			(at 388.62 284.48 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 388.62 284.48 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "967ef79a-5040-467a-9b1a-a3a253398ad3")
 		)
@@ -18154,6 +18599,36 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Type" "厚膜电阻"
+			(at 359.41 297.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 359.41 297.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 359.41 297.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 359.41 297.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 359.41 297.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 359.41 297.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "d649bbc6-e225-475e-a9db-02d392f58042")
@@ -18291,6 +18766,61 @@
 				)
 			)
 		)
+		(property "Tolerance" "±20%"
+			(at 309.88 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "25V"
+			(at 309.88 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Ripple Current" "4.1A@100kHz"
+			(at 309.88 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Equivalent Series Resistance(ESR)" "25mΩ@100kHz"
+			(at 309.88 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Type" "聚合物"
+			(at 309.88 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Diameter" "8mm"
+			(at 309.88 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Height - Seated (Max)" "10mm"
+			(at 309.88 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Lifetime" "2000hrs@105℃"
+			(at 309.88 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+105℃"
+			(at 309.88 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "SMD"
+			(at 309.88 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Polarity type" "有极性"
+			(at 309.88 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "20b645e3-00ee-45da-9c12-e0f720152752")
 		)
@@ -18426,6 +18956,61 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "±20%"
+			(at 430.53 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "25V"
+			(at 430.53 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Ripple Current" "4.1A@100kHz"
+			(at 430.53 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Equivalent Series Resistance(ESR)" "25mΩ@100kHz"
+			(at 430.53 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Type" "聚合物"
+			(at 430.53 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Diameter" "8mm"
+			(at 430.53 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Height - Seated (Max)" "10mm"
+			(at 430.53 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Lifetime" "2000hrs@105℃"
+			(at 430.53 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+105℃"
+			(at 430.53 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "SMD"
+			(at 430.53 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Polarity type" "有极性"
+			(at 430.53 116.84 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "fab1e22a-89b3-4944-b452-877989881622")
@@ -18794,6 +19379,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 372.11 119.38 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 372.11 119.38 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 372.11 119.38 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 372.11 119.38 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 372.11 119.38 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 372.11 119.38 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "f2b9cc5f-0ab9-40c7-8334-790c5c098989")
 		)
@@ -19007,6 +19622,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±10%"
+			(at 154.94 182.88 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "50V"
+			(at 154.94 182.88 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 154.94 182.88 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "480129ed-2a9e-4f81-9913-a97cd62a60fd")
 		)
@@ -19142,6 +19772,21 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "±20%"
+			(at 243.84 236.22 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "25V"
+			(at 243.84 236.22 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 243.84 236.22 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "48ec9030-c27d-437e-a828-03a4907c33fa")
@@ -19279,6 +19924,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±10%"
+			(at 298.45 144.78 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "16V"
+			(at 298.45 144.78 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 298.45 144.78 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "fde4bae9-3daa-4fdf-a894-86a1b5aa0089")
 		)
@@ -19414,6 +20074,21 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "±20%"
+			(at 205.74 147.32 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "25V"
+			(at 205.74 147.32 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 205.74 147.32 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "831c2341-2485-4bf0-9db3-621a11e1fbd0")
@@ -19551,6 +20226,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 229.87 134.62 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 229.87 134.62 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 229.87 134.62 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 229.87 134.62 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 229.87 134.62 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 229.87 134.62 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "d7e58eaf-9fe7-4f4c-8da3-25398ab6c63a")
 		)
@@ -19687,6 +20392,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±10%"
+			(at 243.84 227.33 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "50V"
+			(at 243.84 227.33 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 243.84 227.33 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "3e5d72cc-c33b-4aa9-960f-8988cecae781")
 		)
@@ -19822,6 +20542,71 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Function" "降压型"
+			(at 274.32 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage - Supply" "4.5V~18V"
+			(at 274.32 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Output Voltage" "600mV~7V"
+			(at 274.32 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Output Current" "5A"
+			(at 274.32 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Frequency - Switching" "650kHz"
+			(at 274.32 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-40℃~+85℃@(TA)"
+			(at 274.32 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Synchronous Rectifier" "是"
+			(at 274.32 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Outputs" "1"
+			(at 274.32 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Topology" "降压式"
+			(at 274.32 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Quiescent Current" "10uA"
+			(at 274.32 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Switch tube (built-in/external)" "内置"
+			(at 274.32 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Output Type" "可调"
+			(at 274.32 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Features" "轻载高效模式；逐波限流；过流保护；输出放电；工作状态指示"
+			(at 274.32 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "f53aa324-6f57-4930-872a-0323643a9174")
@@ -19980,6 +20765,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±20%"
+			(at 430.53 137.16 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "25V"
+			(at 430.53 137.16 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 430.53 137.16 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "299ebc3e-6ad1-4528-9966-68ea601fa56e")
 		)
@@ -20115,6 +20915,36 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Type" "厚膜电阻"
+			(at 240.03 128.27 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 240.03 128.27 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 240.03 128.27 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 240.03 128.27 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 240.03 128.27 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 240.03 128.27 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "3e089768-cdbc-4a99-9d3d-ea2dac4a9ae5")
@@ -20405,6 +21235,81 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Holes Structure" "2x20P"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "2.54mm"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Row Spacing" "2.54mm"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Circular Hole / Square Hole" "方孔"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "直插"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "双排"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Positions" "40P"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "3A"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating (Max)" "-"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Holes Direction" "顶部"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Insulation Height" "8.5mm"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Material" "黄铜"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Plating" "金"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-40℃~+105℃"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "PIN Length" "3.2mm"
+			(at 293.37 278.13 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "d6fc6693-7f4a-4022-aac2-2941918baec6")
@@ -20734,6 +21639,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 367.03 205.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 367.03 205.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 367.03 205.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 367.03 205.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 367.03 205.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 367.03 205.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "0970e7cd-c610-473a-8532-353ef88dfb74")
 		)
@@ -21025,6 +21960,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 360.68 128.27 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 360.68 128.27 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 360.68 128.27 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 360.68 128.27 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 360.68 128.27 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 360.68 128.27 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "31868d37-502e-4217-a874-bed94244518a")
 		)
@@ -21239,6 +22204,66 @@
 				)
 			)
 		)
+		(property "Type" "贴片式保险丝"
+			(at 223.52 218.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "4A"
+			(at 223.52 218.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating (DC)" "125V"
+			(at 223.52 218.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+125℃"
+			(at 223.52 218.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Melting I2t" "3.152 A2s"
+			(at 223.52 218.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Interrupt Rating" "50A"
+			(at 223.52 218.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Diameter (φD)" "-"
+			(at 223.52 218.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Length" "6.1mm"
+			(at 223.52 218.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Width" "2.5mm"
+			(at 223.52 218.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Height" "-"
+			(at 223.52 218.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "-"
+			(at 223.52 218.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Design Note" "4A fuse; approximate continuous derating 3A at 25C; upstream shared eFuse limit applies"
+			(at 223.52 218.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "ad659de7-947f-42dd-8479-949be2464e91")
 		)
@@ -21374,6 +22399,36 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Type" "厚膜电阻"
+			(at 139.7 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 139.7 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 139.7 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Overload Voltage (Max)" "75V"
+			(at 139.7 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 139.7 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature Range" "-55℃~+155℃"
+			(at 139.7 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "07530c11-cc73-4f7a-8fb0-82a97d8e25f3")
@@ -21511,6 +22566,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±5%"
+			(at 139.7 147.32 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "50V"
+			(at 139.7 147.32 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "NP0"
+			(at 139.7 147.32 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "63ceb920-522c-4b55-96b5-26a41106899d")
 		)
@@ -21647,6 +22717,31 @@
 				)
 			)
 		)
+		(property "Tolerance" "±20%"
+			(at 298.45 160.02 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "20A"
+			(at 298.45 160.02 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current - Saturation(Isat)" "32A"
+			(at 298.45 160.02 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "DC Resistance(DCR)" "-"
+			(at 298.45 160.02 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Type" "一体成型电感"
+			(at 298.45 160.02 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "5292508d-229c-4d2b-be6b-36efc9730b5c")
 		)
@@ -21782,6 +22877,36 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Power(Watts)" "100mW"
+			(at 359.41 142.24 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 359.41 142.24 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 359.41 142.24 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Type" "薄膜电阻"
+			(at 359.41 142.24 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±0.1%"
+			(at 359.41 142.24 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±10ppm/℃"
+			(at 359.41 142.24 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "66d881df-97c4-4ff6-a944-d499d3e0b77f")
@@ -21996,6 +23121,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 336.55 219.71 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 336.55 219.71 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 336.55 219.71 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 336.55 219.71 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 336.55 219.71 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 336.55 219.71 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "a6eeb8c3-58cc-48e7-b180-8e5e35924cde")
 		)
@@ -22131,6 +23286,21 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "±10%"
+			(at 309.88 125.73 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rated" "50V"
+			(at 309.88 125.73 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 309.88 125.73 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "72226bec-6399-44d5-b99b-2184e37f2def")
@@ -22344,6 +23514,21 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "±20%"
+			(at 309.88 137.16 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "25V"
+			(at 309.88 137.16 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 309.88 137.16 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "78e79cf2-0b0d-4784-9998-27986e22f64d")
@@ -22635,6 +23820,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 384.81 242.57 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 384.81 242.57 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 384.81 242.57 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 384.81 242.57 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 384.81 242.57 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 384.81 242.57 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "1c03df26-4023-4fc0-8eb6-60cd054d9696")
 		)
@@ -22770,6 +23985,106 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Pins Structure" "1x4P"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "2.5mm"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "直插"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reference Series" "XH"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Pins" "4P"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "1"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of PINs Per Row" "4"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Row Spacing" "-"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "2A"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Material" "黄铜"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Plating" "锡"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-25℃~+85℃"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "250V"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Plastic Material" "PA66"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Flame Retardant Rating" "UL94V-0"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Supplementary Features" "-"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Color" "白色"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Z-Height of the Board" "7mm"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "X-Length of Bottom Edge on Board (Spacing Line)" "12.5mm"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Y-Width of Bottom Edge on Board" "5.9mm"
+			(at 85.09 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "0959a799-bc87-4207-b2fb-952b60869b8a")
@@ -22913,6 +24228,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±10%"
+			(at 273.05 219.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rated" "50V"
+			(at 273.05 219.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 273.05 219.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "7412a03b-9c63-452b-b064-ad0977746b20")
 		)
@@ -23048,6 +24378,36 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Type" "厚膜电阻"
+			(at 398.78 264.16 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 398.78 264.16 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 398.78 264.16 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 398.78 264.16 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 398.78 264.16 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 398.78 264.16 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "56ef709c-b4a8-49cf-9aa6-c73060d93654")
@@ -23417,6 +24777,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 238.76 142.24 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 238.76 142.24 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 238.76 142.24 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 238.76 142.24 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 238.76 142.24 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 238.76 142.24 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "a6ffb6d1-d602-469a-938e-753016cdba51")
 		)
@@ -23552,6 +24942,61 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Type" "多路复用器"
+			(at 384.81 220.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Supply Source" "单电源"
+			(at 384.81 220.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage - Supply" "2V~3.6V"
+			(at 384.81 220.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of lines" "8/4"
+			(at 384.81 220.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current - Output Low(IOL)" "24mA"
+			(at 384.81 220.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current - Output High(IOH)" "24mA"
+			(at 384.81 220.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating temperature" "-40℃~+85℃"
+			(at 384.81 220.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Propagation Delay" "5.2ns@3.3V,50pF"
+			(at 384.81 220.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Quiescent Current" "40uA"
+			(at 384.81 220.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Function" "电平转换"
+			(at 384.81 220.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Series" "74LVC"
+			(at 384.81 220.98 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "66797c04-f6cd-4f55-b9d2-e5e72f780f24")
@@ -23808,6 +25253,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 381.0 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 381.0 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 381.0 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 381.0 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 381.0 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 381.0 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "c15da4e1-800e-4719-8489-e0c265a62c66")
 		)
@@ -24021,6 +25496,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±10%"
+			(at 147.32 231.14 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "50V"
+			(at 147.32 231.14 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 147.32 231.14 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "c8b2f33a-fbab-42bf-85de-b098459c8898")
 		)
@@ -24157,6 +25647,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±20%"
+			(at 342.9 158.75 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "25V"
+			(at 342.9 158.75 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 342.9 158.75 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "18492e90-b189-417c-a389-99eac8f0e060")
 		)
@@ -24292,6 +25797,21 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "±10%"
+			(at 369.57 151.13 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "16V"
+			(at 369.57 151.13 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 369.57 151.13 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "1a8917df-dc74-4d71-a59f-00df8ba6a1a1")
@@ -24506,6 +26026,106 @@
 				)
 			)
 		)
+		(property "Pins Structure" "1x3P"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "2mm"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "直插"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reference Series" "PH"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Pins" "3P"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "1"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of PINs Per Row" "3"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Row Spacing" "-"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "2A"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Material" "黄铜"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Plating" "锡"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-25℃~+85℃"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "100V"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Plastic Material" "PA66"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Flame Retardant Rating" "UL94V-0"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Supplementary Features" "打K脚"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Color" "白色"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Z-Height of the Board" "6mm"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "X-Length of Bottom Edge on Board (Spacing Line)" "7.9mm"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Y-Width of Bottom Edge on Board" "4.5mm"
+			(at 222.25 186.69 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "fcfba6c3-493f-4227-b2a1-a9eaa3bdbabb")
 		)
@@ -24644,6 +26264,21 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "±10%"
+			(at 402.59 208.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rated" "50V"
+			(at 402.59 208.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 402.59 208.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "69834a96-bfa7-41fe-83ac-a15c682110a6")
@@ -24858,6 +26493,66 @@
 				)
 			)
 		)
+		(property "Polarity" "-"
+			(at 160.02 308.61 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reverse Stand-Off Voltage (Vrwm)" "5V"
+			(at 160.02 308.61 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Clamping Voltage" "15V"
+			(at 160.02 308.61 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Peak Pulse Current (Ipp)" "6A@8/20us"
+			(at 160.02 308.61 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Peak Pulse Power Dissipation (Ppp)" "150W@8/20us"
+			(at 160.02 308.61 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage - Breakdown" "6V"
+			(at 160.02 308.61 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reverse Leakage Current (Ir)" "100nA"
+			(at 160.02 308.61 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Channels" "双路"
+			(at 160.02 308.61 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+125℃"
+			(at 160.02 308.61 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "level of protection" "IEC 61000-4-4；IEC 61000-4-5；IEC 61000-4-2"
+			(at 160.02 308.61 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Type" "ESD"
+			(at 160.02 308.61 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Junction Capacitance" "0.35pF；0.8pF"
+			(at 160.02 308.61 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "e20b6493-e298-499b-a081-99beede2d756")
 		)
@@ -25006,6 +26701,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 212.09 231.14 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 212.09 231.14 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 212.09 231.14 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 212.09 231.14 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 212.09 231.14 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 212.09 231.14 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "d2faee4a-75e3-409e-8b33-9a9cf3a9697e")
 		)
@@ -25141,6 +26866,36 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Type" "薄膜电阻"
+			(at 350.52 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±0.1%"
+			(at 350.52 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±50ppm/℃"
+			(at 350.52 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 350.52 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 350.52 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 350.52 134.62 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "ab4f7550-30d5-4b74-a108-cc17365e5598")
@@ -25356,6 +27111,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±10%"
+			(at 419.1 144.78 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "16V"
+			(at 419.1 144.78 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 419.1 144.78 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "c8fe1c0b-4458-48a9-8ef8-2a819da46c0d")
 		)
@@ -25491,6 +27261,51 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Applications Function" "USB转串口"
+			(at 304.8 208.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "USB Protocol" "USB 2.0"
+			(at 304.8 208.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Channels" "2"
+			(at 304.8 208.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage - Supply" "3.3V；5V"
+			(at 304.8 208.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Data Rate" "3Mbps"
+			(at 304.8 208.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-40℃~+85℃"
+			(at 304.8 208.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current - Supply" "15mA"
+			(at 304.8 208.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Quiescent Supply Current" "160uA"
+			(at 304.8 208.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Features" "可编程波特率；唤醒功能；内置时钟发生器；硬件流控支持；低功耗模式；上电复位"
+			(at 304.8 208.28 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "b5bb1115-ebe6-4c27-ad8b-5b742c3e7822")
@@ -25697,6 +27512,106 @@
 				)
 			)
 		)
+		(property "Pins Structure" "1x4P"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "2.5mm"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "直插"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reference Series" "XH"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Pins" "4P"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "1"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of PINs Per Row" "4"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Row Spacing" "-"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "2A"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Material" "黄铜"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Plating" "锡"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-25℃~+85℃"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "250V"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Plastic Material" "PA66"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Flame Retardant Rating" "UL94V-0"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Supplementary Features" "-"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Color" "白色"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Z-Height of the Board" "7mm"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "X-Length of Bottom Edge on Board (Spacing Line)" "12.5mm"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Y-Width of Bottom Edge on Board" "5.9mm"
+			(at 55.88 215.9 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "00136e6c-6381-4a1e-8e4a-584d9ed7f148")
 		)
@@ -25839,6 +27754,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±10%"
+			(at 58.42 130.81 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "50V"
+			(at 58.42 130.81 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 58.42 130.81 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "b851ab73-b3b7-4845-bfbd-712039f367af")
 		)
@@ -25974,6 +27904,36 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Type" "厚膜电阻"
+			(at 120.65 185.42 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 120.65 185.42 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 120.65 185.42 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 120.65 185.42 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 120.65 185.42 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 120.65 185.42 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "4d9e95b7-f01a-47c1-988b-488fefd5e8b9")
@@ -26111,6 +28071,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 251.46 119.38 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 251.46 119.38 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 251.46 119.38 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 251.46 119.38 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 251.46 119.38 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 251.46 119.38 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "a95837b9-27e4-4970-af58-f468661271bb")
 		)
@@ -26246,6 +28236,106 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Pins Structure" "1x7P"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "2.5mm"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "直插"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reference Series" "XH"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Pins" "7P"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "1"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of PINs Per Row" "7"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Row Spacing" "-"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "2A"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Material" "黄铜"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Plating" "锡"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-25℃~+85℃"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "250V"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Plastic Material" "PA66"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Flame Retardant Rating" "UL94V-0"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Supplementary Features" "-"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Color" "白色"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Z-Height of the Board" "7mm"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "X-Length of Bottom Edge on Board (Spacing Line)" "20mm"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Y-Width of Bottom Edge on Board" "5.9mm"
+			(at 55.88 190.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "3409067b-d821-44c4-8b5b-729322ee77c9")
@@ -26552,6 +28642,106 @@
 				)
 			)
 		)
+		(property "Pins Structure" "1x12P"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "2.5mm"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "弯插"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reference Series" "XH"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Pins" "12P"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "1"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of PINs Per Row" "12"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Row Spacing" "-"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "2A"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Material" "黄铜"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Plating" "锡"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-25℃~+85℃"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "250V"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Plastic Material" "PA66"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Flame Retardant Rating" "UL94V-0"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Supplementary Features" "-"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Color" "白色"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Z-Height of the Board" "5.9mm"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "X-Length of Bottom Edge on Board (Spacing Line)" "32.5mm"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Y-Width of Bottom Edge on Board" "7.32mm"
+			(at 77.47 269.24 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "d0c4a31a-b898-4bc6-82af-062e1b501b74")
 		)
@@ -26795,6 +28985,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 129.54 207.01 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 129.54 207.01 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 129.54 207.01 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 129.54 207.01 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 129.54 207.01 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 129.54 207.01 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "f8ddad5b-0945-4450-a28b-100fd93e8f45")
 		)
@@ -26931,6 +29151,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 66.04 138.43 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 66.04 138.43 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 66.04 138.43 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 66.04 138.43 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 66.04 138.43 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 66.04 138.43 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "f3929f84-4368-4157-801d-e5ce1e685c6d")
 		)
@@ -27066,6 +29316,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Type" "陶瓷电阻"
+			(at 356.87 271.78 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±0.1%"
+			(at 356.87 271.78 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 356.87 271.78 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±25ppm/℃"
+			(at 356.87 271.78 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "f9419165-7d53-4934-83e5-3f8f3edd52f2")
@@ -27280,6 +29550,66 @@
 				)
 			)
 		)
+		(property "Polarity" "双向"
+			(at 210.82 240.03 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reverse Stand-Off Voltage (Vrwm)" "5V"
+			(at 210.82 240.03 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Clamping Voltage" "14V"
+			(at 210.82 240.03 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Peak Pulse Current (Ipp)" "12A@8/20us"
+			(at 210.82 240.03 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Peak Pulse Power Dissipation (Ppp)" "130W@8/20us"
+			(at 210.82 240.03 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage - Breakdown" "9.5V"
+			(at 210.82 240.03 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reverse Leakage Current (Ir)" "5nA"
+			(at 210.82 240.03 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Channels" "单路"
+			(at 210.82 240.03 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+150℃"
+			(at 210.82 240.03 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "level of protection" "IEC 61000-4-5；IEC 61000-4-2"
+			(at 210.82 240.03 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Type" "ESD"
+			(at 210.82 240.03 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Junction Capacitance" "35pF"
+			(at 210.82 240.03 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "45b2bf5f-9ef0-445f-8cc6-dd3a33b5c3a5")
 		)
@@ -27415,6 +29745,76 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Number of Positions or Pins" "1x2P"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "5.08mm"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Color" "绿色"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "直插"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Pins" "2P"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "1"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of PINs Per Row" "2"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Screw Specification" "M2.5"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "18A"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating (Max)" "250V"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Wire Gauge - AWG" "14~30"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Wire Gauge - mm2" "2.5"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-40℃~+105℃"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Height Above Board" "14.07mm"
+			(at 52.07 92.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "bfcc56f5-7f03-445b-aa50-376a0839b185")
@@ -27552,6 +29952,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 170.18 142.24 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 170.18 142.24 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 170.18 142.24 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 170.18 142.24 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 170.18 142.24 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 170.18 142.24 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "d80f6ae6-fd38-4408-bada-07df3a2adf44")
 		)
@@ -27687,6 +30117,36 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Type" "厚膜电阻"
+			(at 72.39 130.81 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 72.39 130.81 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 72.39 130.81 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 72.39 130.81 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 72.39 130.81 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 72.39 130.81 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "3781cf17-fb09-4660-8b93-a6d901980759")
@@ -27902,6 +30362,76 @@
 				)
 			)
 		)
+		(property "Number" "1个N沟道"
+			(at 396.24 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Drain to Source Voltage" "30V"
+			(at 396.24 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current - Continuous Drain(Id)" "5.7A"
+			(at 396.24 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "RDS(on)" "48mΩ@2.5V"
+			(at 396.24 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pd - Power Dissipation" "1.4W"
+			(at 396.24 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Gate Threshold Voltage (Vgs(th))" "1.45V"
+			(at 396.24 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Gate Charge(Qg)" "7nC@10V"
+			(at 396.24 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Input Capacitance(Ciss)" "630pF"
+			(at 396.24 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reverse Transfer Capacitance (Crss@Vds)" "50pF"
+			(at 396.24 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+150℃"
+			(at 396.24 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Configuration" "-"
+			(at 396.24 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Type" "N沟道"
+			(at 396.24 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Output Capacitance(Coss)" "75pF"
+			(at 396.24 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Vgs" "±12V"
+			(at 396.24 276.86 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "7b11c531-3453-47e2-bca6-508ca1573f32")
 		)
@@ -28040,6 +30570,61 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "±20%"
+			(at 243.84 246.38 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "25V"
+			(at 243.84 246.38 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Ripple Current" "4.1A@100kHz"
+			(at 243.84 246.38 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Equivalent Series Resistance(ESR)" "25mΩ@100kHz"
+			(at 243.84 246.38 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Type" "聚合物"
+			(at 243.84 246.38 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Diameter" "8mm"
+			(at 243.84 246.38 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Height - Seated (Max)" "10mm"
+			(at 243.84 246.38 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Lifetime" "2000hrs@105℃"
+			(at 243.84 246.38 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+105℃"
+			(at 243.84 246.38 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "SMD"
+			(at 243.84 246.38 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Polarity type" "有极性"
+			(at 243.84 246.38 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "cdbcb2da-6066-4360-a011-b450c5e2f0ff")
@@ -28253,6 +30838,26 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Type" "陶瓷电阻"
+			(at 356.87 264.16 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±0.1%"
+			(at 356.87 264.16 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 356.87 264.16 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±25ppm/℃"
+			(at 356.87 264.16 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "b5c8ee6a-702a-4544-93bc-0a9afac883a7")
@@ -28544,6 +31149,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±10%"
+			(at 430.53 125.73 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rated" "50V"
+			(at 430.53 125.73 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 430.53 125.73 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "8ee81024-fe2d-49b1-8e17-58c353de452a")
 		)
@@ -28680,6 +31300,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±10%"
+			(at 290.83 238.76 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rated" "50V"
+			(at 290.83 238.76 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 290.83 238.76 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "36b49a18-5627-4de4-8ead-234d99f38fe4")
 		)
@@ -28815,6 +31450,106 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Pins Structure" "1x4P"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "2.5mm"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "直插"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reference Series" "XH"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Pins" "4P"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "1"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of PINs Per Row" "4"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Row Spacing" "-"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "2A"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Material" "黄铜"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Plating" "锡"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-25℃~+85℃"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "250V"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Plastic Material" "PA66"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Flame Retardant Rating" "UL94V-0"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Supplementary Features" "-"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Color" "白色"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Z-Height of the Board" "7mm"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "X-Length of Bottom Edge on Board (Spacing Line)" "12.5mm"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Y-Width of Bottom Edge on Board" "5.9mm"
+			(at 55.88 238.76 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "65e638a7-4a6d-4b6d-9ef4-9ecd21179f4e")
@@ -28958,6 +31693,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 115.57 191.77 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 115.57 191.77 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 115.57 191.77 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage-Supply(Max)" "75V"
+			(at 115.57 191.77 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±100ppm/℃"
+			(at 115.57 191.77 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-55℃~+155℃"
+			(at 115.57 191.77 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "4f3f2c79-24f4-478d-9a3c-9acf19f3be29")
 		)
@@ -29093,6 +31858,106 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Pins Structure" "1x4P"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "2.5mm"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "直插"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reference Series" "XH"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Pins" "4P"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "1"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of PINs Per Row" "4"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Row Spacing" "-"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "2A"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Material" "黄铜"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Plating" "锡"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-25℃~+85℃"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "250V"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Plastic Material" "PA66"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Flame Retardant Rating" "UL94V-0"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Supplementary Features" "-"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Color" "白色"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Z-Height of the Board" "7mm"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "X-Length of Bottom Edge on Board (Spacing Line)" "12.5mm"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Y-Width of Bottom Edge on Board" "5.9mm"
+			(at 78.74 312.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "17ce2f6d-dfe5-4f4f-a5c3-7e091745dfc3")
@@ -29236,6 +32101,26 @@
 				)
 			)
 		)
+		(property "Type" "陶瓷电阻"
+			(at 356.87 279.4 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±0.1%"
+			(at 356.87 279.4 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 356.87 279.4 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±25ppm/℃"
+			(at 356.87 279.4 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "936e15ef-9ebb-4fde-b685-66029a806f52")
 		)
@@ -29372,6 +32257,16 @@
 				)
 			)
 		)
+		(property "Voltage Rating" "50V"
+			(at 229.87 143.51 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "NP0"
+			(at 229.87 143.51 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "91ac9c69-a0f5-42ac-a56a-2b02af69bf84")
 		)
@@ -29507,6 +32402,106 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Pins Structure" "1x4P"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "2.5mm"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "直插"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reference Series" "XH"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Pins" "4P"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "1"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of PINs Per Row" "4"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Row Spacing" "-"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "2A"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Material" "黄铜"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Plating" "锡"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-25℃~+85℃"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "250V"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Plastic Material" "PA66"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Flame Retardant Rating" "UL94V-0"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Supplementary Features" "-"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Color" "白色"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Z-Height of the Board" "7mm"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "X-Length of Bottom Edge on Board (Spacing Line)" "12.5mm"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Y-Width of Bottom Edge on Board" "5.9mm"
+			(at 85.09 219.71 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "defded3e-b8ed-4463-976a-969090700cd3")
@@ -29727,6 +32722,21 @@
 				)
 			)
 		)
+		(property "Voltage Rating" "50V"
+			(at 350.52 143.51 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "NP0"
+			(at 350.52 143.51 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±5%"
+			(at 350.52 143.51 180)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "d7aeb811-d8df-47a1-8831-370c12e99d58")
 		)
@@ -29940,6 +32950,36 @@
 				)
 			)
 		)
+		(property "Type" "厚膜电阻"
+			(at 161.29 194.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Tolerance" "±1%"
+			(at 161.29 194.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Power(Watts)" "100mW"
+			(at 161.29 194.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Overload Voltage (Max)" "75V"
+			(at 161.29 194.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "±200ppm/℃"
+			(at 161.29 194.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature Range" "-55℃~+155℃"
+			(at 161.29 194.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "280ccfce-d625-49ed-899f-e1ce28ec96f7")
 		)
@@ -30075,6 +33115,81 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "FET Type" "内置FET"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Lines" "1"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Threshold Voltage" "-"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Trigger Current" "500mA~6A"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "2.7V~23V"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reset Voltage" "-"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "表面安装"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Peak Output Current(Source)" "-"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Peak Output Current(Sink)" "-"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "RDS(on)" "45mΩ"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating temperature" "-40℃~+125℃"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Length" "2mm"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Width" "2mm"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Height" "1mm"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Features" "热保护；过流保护；过压钳位保护；欠压锁定；短路保护"
+			(at 101.6 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "6a98203c-e7ea-4ac4-b3a7-21ed49916976")
@@ -30314,6 +33429,71 @@
 				)
 			)
 		)
+		(property "Input type" "-"
+			(at 142.24 191.77 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "output type" "三态"
+			(at 142.24 191.77 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage - Supply" "4.5V~5.5V"
+			(at 142.24 191.77 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Elements" "1"
+			(at 142.24 191.77 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Bits per Element" "1"
+			(at 142.24 191.77 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Channel Type" "单向"
+			(at 142.24 191.77 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current - Output Low(IOL)" "8mA"
+			(at 142.24 191.77 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current - Output High(IOH)" "8mA"
+			(at 142.24 191.77 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Logic Family" "74AHCT"
+			(at 142.24 191.77 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-40℃~+125℃"
+			(at 142.24 191.77 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Quiescent Current" "10uA"
+			(at 142.24 191.77 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Propagation Delay" "5.5ns@5V,15pF"
+			(at 142.24 191.77 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Features" "边沿速率可控；输出使能；电平转换"
+			(at 142.24 191.77 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "b42518c2-efe4-4ccb-81c7-39f66473501e")
 		)
@@ -30459,6 +33639,21 @@
 				)
 			)
 		)
+		(property "Tolerance" "±20%"
+			(at 218.44 147.32 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "25V"
+			(at 218.44 147.32 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 218.44 147.32 270)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "09a29e3a-56c3-410b-89a9-3a1192ce1234")
 		)
@@ -30594,6 +33789,106 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Pins Structure" "1x3P"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "2mm"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "直插"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reference Series" "PH"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Pins" "3P"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "1"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of PINs Per Row" "3"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Row Spacing" "-"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "2A"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Material" "黄铜"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Plating" "锡"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-25℃~+85℃"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "100V"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Plastic Material" "PA66"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Flame Retardant Rating" "UL94V-0"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Supplementary Features" "打K脚"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Color" "白色"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Z-Height of the Board" "6mm"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "X-Length of Bottom Edge on Board (Spacing Line)" "7.9mm"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Y-Width of Bottom Edge on Board" "4.5mm"
+			(at 222.25 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "a2e1df9d-06e8-4458-a5c0-6c88791570e0")
@@ -30733,6 +34028,31 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "±20%"
+			(at 419.1 160.02 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "20A"
+			(at 419.1 160.02 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current - Saturation(Isat)" "32A"
+			(at 419.1 160.02 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "DC Resistance(DCR)" "-"
+			(at 419.1 160.02 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Type" "一体成型电感"
+			(at 419.1 160.02 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "953235b3-5ce7-4408-b06a-2aef30f19988")
@@ -30946,6 +34266,106 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Pins Structure" "1x3P"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "2mm"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "直插"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reference Series" "PH"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Pins" "3P"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "1"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of PINs Per Row" "3"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Row Spacing" "-"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "2A"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Material" "黄铜"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Plating" "锡"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-25℃~+85℃"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "100V"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Plastic Material" "PA66"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Flame Retardant Rating" "UL94V-0"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Supplementary Features" "打K脚"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Color" "白色"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Z-Height of the Board" "6mm"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "X-Length of Bottom Edge on Board (Spacing Line)" "7.9mm"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Y-Width of Bottom Edge on Board" "4.5mm"
+			(at 262.89 204.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "35fa1430-aa78-4d72-a597-313461003bc0")
@@ -31240,6 +34660,106 @@
 				)
 			)
 		)
+		(property "Pins Structure" "1x3P"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Pitch" "2mm"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mounting Type" "直插"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Reference Series" "PH"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Pins" "3P"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of Rows" "1"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Number of PINs Per Row" "3"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Row Spacing" "-"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Current Rating" "2A"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Material" "黄铜"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Contact Plating" "锡"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Operating Temperature" "-25℃~+85℃"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rating" "100V"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Plastic Material" "PA66"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Flame Retardant Rating" "UL94V-0"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Supplementary Features" "打K脚"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Color" "白色"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Z-Height of the Board" "6mm"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "X-Length of Bottom Edge on Board (Spacing Line)" "7.9mm"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Y-Width of Bottom Edge on Board" "4.5mm"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "90518e07-f611-4808-b7d9-a0b623a2e1ce")
 		)
@@ -31378,6 +34898,21 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "±10%"
+			(at 281.94 219.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Voltage Rated" "50V"
+			(at 281.94 219.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 281.94 219.71 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "bd94f4f7-dbf6-452f-8681-e1cf1a2953e4")
