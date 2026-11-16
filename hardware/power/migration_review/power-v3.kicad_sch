@@ -287,7 +287,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -5.08 1.27 0)
 				(length 2.54)
 				(name "1"
@@ -305,7 +305,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -5.08 -1.27 0)
 				(length 2.54)
 				(name "2"
@@ -5440,7 +5440,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -5.08 0 0)
 				(length 0.762)
 				(name "1"
@@ -5458,7 +5458,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 5.08 0 180)
 				(length 0.762)
 				(name "2"
@@ -7290,7 +7290,7 @@
 					(type none)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 0 0 90)
 				(length 0)
 				(name "1"
@@ -7438,7 +7438,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 10.16 -12.7 180)
 				(length 2.54)
 				(name "EH"
@@ -7456,7 +7456,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 10.16 -10.16 180)
 				(length 2.54)
 				(name "EH"
@@ -7474,7 +7474,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 10.16 12.7 180)
 				(length 2.54)
 				(name "EH"
@@ -7492,7 +7492,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 10.16 15.24 180)
 				(length 2.54)
 				(name "EH"
@@ -7510,7 +7510,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -10.16 15.24 0)
 				(length 2.54)
 				(name "GND"
@@ -7528,7 +7528,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -10.16 12.7 0)
 				(length 2.54)
 				(name "VBUS"
@@ -7546,7 +7546,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -10.16 7.62 0)
 				(length 2.54)
 				(name "CC1"
@@ -7564,7 +7564,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -10.16 2.54 0)
 				(length 2.54)
 				(name "Dp1"
@@ -7582,7 +7582,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -10.16 0 0)
 				(length 2.54)
 				(name "Dn1"
@@ -7600,7 +7600,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -10.16 -5.08 0)
 				(length 2.54)
 				(name "SBU1"
@@ -7618,7 +7618,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -10.16 -12.7 0)
 				(length 2.54)
 				(name "GND"
@@ -7636,7 +7636,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -10.16 -10.16 0)
 				(length 2.54)
 				(name "VBUS"
@@ -7654,7 +7654,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -10.16 -7.62 0)
 				(length 2.54)
 				(name "CC2"
@@ -7672,7 +7672,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -10.16 -2.54 0)
 				(length 2.54)
 				(name "Dp2"
@@ -7690,7 +7690,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -10.16 5.08 0)
 				(length 2.54)
 				(name "Dn2"
@@ -7708,7 +7708,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -10.16 10.16 0)
 				(length 2.54)
 				(name "SBU2"
@@ -7867,7 +7867,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -5.08 3.81 0)
 				(length 2.54)
 				(name "1"
@@ -7885,7 +7885,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -5.08 1.27 0)
 				(length 2.54)
 				(name "2"
@@ -7903,7 +7903,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -5.08 -1.27 0)
 				(length 2.54)
 				(name "3"
@@ -7921,7 +7921,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -5.08 -3.81 0)
 				(length 2.54)
 				(name "4"
@@ -8069,7 +8069,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -1.27 -5.08 90)
 				(length 5.08)
 				(name "1"
@@ -8087,7 +8087,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 1.27 -5.08 90)
 				(length 5.08)
 				(name "2"
