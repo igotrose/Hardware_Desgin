@@ -10201,12 +10201,12 @@
 		(uuid "03883905-c279-45aa-b547-cd579084d11f")
 	)
 	(label "CHG_REGN"
-		(at 33.02 104.14 0)
+		(at 33.02 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "0496af7d-c8f0-4a00-a6d0-75e3c8a85ffc")
 	)
@@ -10281,12 +10281,12 @@
 		(uuid "0bcb63a5-1634-4ea0-badd-67e08357b99c")
 	)
 	(label "AUX_TEST_IN"
-		(at 31.75 140.97 0)
+		(at 31.75 140.97 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "0beabb5d-88cc-4d24-b139-280bb828dac8")
 	)
@@ -10301,12 +10301,12 @@
 		(uuid "0ce78b42-405c-4ea4-bdbf-65c14c77b3b7")
 	)
 	(label "AUX_TEST_IN"
-		(at 31.75 161.29 0)
+		(at 31.75 161.29 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "0e8cad99-d988-487b-90f0-e1bed28cc7fa")
 	)
@@ -10391,12 +10391,12 @@
 		(uuid "164045b0-e506-4bb0-9013-6311d75a6d03")
 	)
 	(label "CHG_VBUS"
-		(at 33.02 111.76 0)
+		(at 33.02 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "170e5cd1-6ba2-4b28-a8a0-a829d44733f3")
 	)
@@ -10471,12 +10471,12 @@
 		(uuid "1bc086f8-2173-4487-b4f5-49e195c7cbbf")
 	)
 	(label "CHG_CE_N"
-		(at 33.02 124.46 0)
+		(at 33.02 124.46 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "1d8b7b87-a3f4-48f2-a362-e986d8b7ad61")
 	)
@@ -10581,12 +10581,12 @@
 		(uuid "26d8269f-184e-48d4-a33d-9f1882f30571")
 	)
 	(label "CHG_STAT_N"
-		(at 33.02 93.98 0)
+		(at 33.02 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "283f973c-bd03-4058-8f59-dedbb245b4a2")
 	)
@@ -10681,12 +10681,12 @@
 		(uuid "3156d4d4-8613-4684-84f5-6ca2be1fa900")
 	)
 	(label "AUX_TEST_GND"
-		(at 58.42 154.94 0)
+		(at 58.42 154.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "332bf0dc-c894-49bc-b6a6-84c9919f4d3f")
 	)
@@ -10871,12 +10871,12 @@
 		(uuid "456ae422-f172-4362-a3ff-43d2c780aa5a")
 	)
 	(label "CHG_VBUS"
-		(at 35.56 114.3 0)
+		(at 35.56 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "46ff7706-5060-43fc-9a3e-f60c1722c81c")
 	)
@@ -11001,12 +11001,12 @@
 		(uuid "53eafc79-498f-430c-85a3-55b029428b95")
 	)
 	(label "GND"
-		(at 35.56 119.38 0)
+		(at 35.56 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "541f5bce-be8c-4419-8371-87fd4b5a29bf")
 	)
@@ -11331,12 +11331,12 @@
 		(uuid "84ecbff0-020d-4ec7-8621-76f0df51acd2")
 	)
 	(label "CHG_VBUS"
-		(at 33.02 99.06 0)
+		(at 33.02 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "8503935a-a008-4b5f-a5ff-7992f4cb72ef")
 	)
@@ -11441,12 +11441,12 @@
 		(uuid "8e218b8b-270a-4730-a185-1eb2b0dc9d50")
 	)
 	(label "CHG_SCL"
-		(at 33.02 127.0 0)
+		(at 33.02 127.0 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "8e7ef7d8-8eb3-4a61-8f93-5183aefe1553")
 	)
@@ -11551,12 +11551,12 @@
 		(uuid "9e67fe60-0960-43ec-95e3-2029ddf75f26")
 	)
 	(label "AUX_TEST_IN"
-		(at 58.42 152.4 0)
+		(at 58.42 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "9f2beecd-7a62-4ed1-b55b-042dc3055295")
 	)
@@ -11581,12 +11581,12 @@
 		(uuid "a1e539c2-6aaa-413a-94c2-c7e75b9872c3")
 	)
 	(label "GND"
-		(at 33.02 116.84 0)
+		(at 33.02 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "a4dee1f8-1ecb-410f-9279-b274258f3f0a")
 	)
@@ -11861,12 +11861,12 @@
 		(uuid "c82bbe10-a748-4afe-9763-efd5ecd214f9")
 	)
 	(label "CHG_VBUS"
-		(at 33.02 96.52 0)
+		(at 33.02 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "cbd21f44-0dce-492d-ba19-4e2e840ddae8")
 	)
@@ -12211,12 +12211,12 @@
 		(uuid "fcccf3c3-56f9-474f-8eea-a26276aef723")
 	)
 	(label "CHG_BST1"
-		(at 33.02 101.6 0)
+		(at 33.02 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "fd8287b6-c5dc-4a79-b10a-1b0fe0a73196")
 	)
