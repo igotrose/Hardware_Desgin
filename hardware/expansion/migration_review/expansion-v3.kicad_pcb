@@ -4408,7 +4408,7 @@
 			(at 0.7535 0)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask")
-			(net "Net-(U5-OVLO/OVCSEL)")
+			(net "Net-(U5-OVLO{slash}OVCSEL)")
 			(uuid "c2b55865-0ea8-4f66-9e5c-f58876d79d96")
 		 (solder_mask_margin 0.0508))
 		(embedded_fonts no)
@@ -12020,7 +12020,7 @@
 			(at -0.905 -0.225 270)
 			(size 0.25 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U5-OVLO/OVCSEL)")
+			(net "Net-(U5-OVLO{slash}OVCSEL)")
 			(uuid "12252129-b9fd-4c2b-8917-473bbc6bf7f8")
 		 (solder_mask_margin 0.05))
 		(pad "3" smd rect
@@ -45227,7 +45227,7 @@
 		(end 144.8795 123.4745)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(U5-OVLO/OVCSEL)")
+		(net "Net-(U5-OVLO{slash}OVCSEL)")
 		(uuid "915fd521-d99a-420b-986c-885d03617188")
 	)
 	(segment
@@ -45235,7 +45235,7 @@
 		(end 146.294 123.4745)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(U5-OVLO/OVCSEL)")
+		(net "Net-(U5-OVLO{slash}OVCSEL)")
 		(uuid "a6a03e54-47e9-40c9-8cee-10031e816fc1")
 	)
 	(segment
