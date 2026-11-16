@@ -862,4 +862,9 @@
 		(layers "*.Cu")
 		(uuid "cb3680e2-9601-4b7a-a0b4-e1129e88456e")
 	)
+	(model "${KIPRJMOD}/models/JUSB1.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )
