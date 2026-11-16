@@ -6565,7 +6565,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -10.16 2.54 0)
 				(length 2.54)
 				(name "IN"
@@ -6583,7 +6583,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -10.16 0 0)
 				(length 2.54)
 				(name "GND"
@@ -6601,7 +6601,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -10.16 -2.54 0)
 				(length 2.54)
 				(name "EN"
@@ -6619,7 +6619,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin no_connect line
 				(at 10.16 -2.54 180)
 				(length 2.54)
 				(name "NC"
@@ -6637,7 +6637,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_out line
 				(at 10.16 2.54 180)
 				(length 2.54)
 				(name "OUT"
@@ -6796,7 +6796,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin power_out line
 				(at -10.16 1.27 0)
 				(length 2.54)
 				(name "OUT"
@@ -6814,7 +6814,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin no_connect line
 				(at -10.16 -1.27 0)
 				(length 2.54)
 				(name "NC"
@@ -6832,7 +6832,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -10.16 -3.81 0)
 				(length 2.54)
 				(name "GND"
@@ -6850,7 +6850,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 10.16 -3.81 180)
 				(length 2.54)
 				(name "EN"
@@ -6868,7 +6868,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin no_connect line
 				(at 10.16 -1.27 180)
 				(length 2.54)
 				(name "NC"
@@ -6886,7 +6886,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 10.16 1.27 180)
 				(length 2.54)
 				(name "IN"
@@ -6904,7 +6904,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 10.16 3.81 180)
 				(length 2.54)
 				(name "GND"
