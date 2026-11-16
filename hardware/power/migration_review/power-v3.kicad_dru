@@ -152,3 +152,7 @@
 (rule "Source default zone clearance"
   (condition "A.Type == 'Zone' || B.Type == 'Zone'")
   (constraint clearance (min 0.254mm)))
+
+(rule "Source default copper edge clearance"
+  (condition "A.Type != 'Zone' && B.Type != 'Zone'")
+  (constraint edge_clearance (min 0.29972mm)))
