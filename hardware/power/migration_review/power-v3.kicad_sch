@@ -10451,7 +10451,7 @@
 		(uuid "193e0d7b-fbce-40af-b4a7-17edbaa026c1")
 	)
 	(label "USB_DM"
-		(at 358.14 104.648 180)
+		(at 359.41 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10591,7 +10591,7 @@
 		(uuid "283f973c-bd03-4058-8f59-dedbb245b4a2")
 	)
 	(label "USB_3V3_AUX"
-		(at 358.14 109.728 180)
+		(at 359.41 110.49 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10621,7 +10621,7 @@
 		(uuid "2b1e796a-b091-42be-b1e3-986250482e0a")
 	)
 	(label "GND"
-		(at 386.08 52.578 0)
+		(at 384.81 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12021,7 +12021,7 @@
 		(uuid "e440ae34-cc37-48d2-a39b-6284e2b42d6b")
 	)
 	(label "USB_DP"
-		(at 358.14 102.108 180)
+		(at 359.41 102.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12171,7 +12171,7 @@
 		(uuid "f8a90652-3471-41c7-8a01-955219cf26e1")
 	)
 	(label "GND"
-		(at 358.14 107.188 180)
+		(at 359.41 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)

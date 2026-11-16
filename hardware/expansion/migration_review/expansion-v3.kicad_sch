@@ -14886,7 +14886,7 @@
 		(uuid "19e47550-7a32-4238-8d97-381cb20f9db7")
 	)
 	(label "SERVO_HV"
-		(at 259.08 237.49 180)
+		(at 256.54 236.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14926,7 +14926,7 @@
 		(uuid "1d1363b5-b407-4028-96cd-fb30fd9f03e9")
 	)
 	(label "MAIN_SERVO_TX_EN"
-		(at 379.73 240.03 180)
+		(at 379.73 242.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14976,7 +14976,7 @@
 		(uuid "2a64d75c-59f0-4b54-988e-830c515dcaf9")
 	)
 	(label "VIN_SYS"
-		(at 289.56 133.35 0)
+		(at 289.56 132.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15036,7 +15036,7 @@
 		(uuid "3205dd20-e38c-4451-ab49-6c33805225be")
 	)
 	(label "VIN_SYS"
-		(at 410.21 133.35 0)
+		(at 410.21 132.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15336,7 +15336,7 @@
 		(uuid "5a3541bb-9e97-484b-9762-50b31922cc85")
 	)
 	(label "SERVO_HV"
-		(at 259.08 247.65 180)
+		(at 256.54 246.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15416,7 +15416,7 @@
 		(uuid "6663a5be-4fd9-4159-a46a-412ace23f470")
 	)
 	(label "SERVO_HV"
-		(at 259.08 228.6 180)
+		(at 256.54 227.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15466,7 +15466,7 @@
 		(uuid "6c7f9c55-1f3d-4039-8776-f2583a225dbe")
 	)
 	(label "VCC_5V"
-		(at 353.06 287.02 180)
+		(at 354.33 289.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15746,7 +15746,7 @@
 		(uuid "92287b26-124a-4548-8063-5d73cb0f771a")
 	)
 	(label "VCC_5V"
-		(at 201.93 228.6 180)
+		(at 201.93 231.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15926,7 +15926,7 @@
 		(uuid "b0eb89e1-6995-44df-bd14-c86c1609356e")
 	)
 	(label "USB_SERVO_TX"
-		(at 321.31 217.17 0)
+		(at 322.58 214.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
