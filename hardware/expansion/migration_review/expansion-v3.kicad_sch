@@ -7726,7 +7726,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -10.16 8.89 0)
 				(length 2.54)
 				(name "A#/B"
@@ -7744,7 +7744,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -10.16 6.35 0)
 				(length 2.54)
 				(name "1A"
@@ -7762,7 +7762,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -10.16 3.81 0)
 				(length 2.54)
 				(name "1B"
@@ -7780,7 +7780,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at -10.16 1.27 0)
 				(length 2.54)
 				(name "1Y"
@@ -7798,7 +7798,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -10.16 -1.27 0)
 				(length 2.54)
 				(name "2A"
@@ -7816,7 +7816,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -10.16 -3.81 0)
 				(length 2.54)
 				(name "2B"
@@ -7834,7 +7834,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at -10.16 -6.35 0)
 				(length 2.54)
 				(name "2Y"
@@ -7852,7 +7852,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -10.16 -8.89 0)
 				(length 2.54)
 				(name "GND"
@@ -7870,7 +7870,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 10.16 -8.89 180)
 				(length 2.54)
 				(name "3Y"
@@ -7888,7 +7888,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 10.16 -6.35 180)
 				(length 2.54)
 				(name "3B"
@@ -7906,7 +7906,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 10.16 -3.81 180)
 				(length 2.54)
 				(name "3A"
@@ -7924,7 +7924,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 10.16 -1.27 180)
 				(length 2.54)
 				(name "4Y"
@@ -7942,7 +7942,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 10.16 1.27 180)
 				(length 2.54)
 				(name "4B"
@@ -7960,7 +7960,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 10.16 3.81 180)
 				(length 2.54)
 				(name "4A"
@@ -7978,7 +7978,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 10.16 6.35 180)
 				(length 2.54)
 				(name "G#"
@@ -7996,7 +7996,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 10.16 8.89 180)
 				(length 2.54)
 				(name "VCC"
