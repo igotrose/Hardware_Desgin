@@ -217,7 +217,7 @@
 			(type default)
 		)
 		(fill yes)
-		(layer "User.1")
+		(layer "User.2")
 		(uuid "666c6b03-827e-4c76-ad1e-fbf80a20b224")
 	)
 	(fp_poly
@@ -253,7 +253,7 @@
 			(type default)
 		)
 		(fill yes)
-		(layer "User.1")
+		(layer "User.2")
 		(uuid "19f2f794-4014-4f70-a884-2a2ce953d755")
 	)
 	(fp_poly
@@ -265,7 +265,7 @@
 			(type default)
 		)
 		(fill yes)
-		(layer "User.1")
+		(layer "User.2")
 		(uuid "08333c5c-e8c7-4ecc-ba6c-c66e87e2e290")
 	)
 	(fp_poly
