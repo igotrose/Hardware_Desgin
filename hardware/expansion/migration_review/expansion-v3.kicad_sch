@@ -3963,7 +3963,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -17.78 6.35 0)
 				(length 2.54)
 				(name "RI0"
@@ -3981,7 +3981,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -17.78 3.81 0)
 				(length 2.54)
 				(name "GND"
@@ -3999,7 +3999,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at -17.78 1.27 0)
 				(length 2.54)
 				(name "UD+"
@@ -4017,7 +4017,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at -17.78 -1.27 0)
 				(length 2.54)
 				(name "UD-"
@@ -4035,7 +4035,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -17.78 -3.81 0)
 				(length 2.54)
 				(name "VIO"
@@ -4071,7 +4071,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -6.35 -17.78 90)
 				(length 2.54)
 				(name "VDD5"
@@ -4089,7 +4089,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -3.81 -17.78 90)
 				(length 2.54)
 				(name "VBUS"
@@ -4107,7 +4107,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -1.27 -17.78 90)
 				(length 2.54)
 				(name "RST"
@@ -4125,7 +4125,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 1.27 -17.78 90)
 				(length 2.54)
 				(name "CTS1"
@@ -4143,7 +4143,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 3.81 -17.78 90)
 				(length 2.54)
 				(name "RTS1"
@@ -4161,7 +4161,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 6.35 -17.78 90)
 				(length 2.54)
 				(name "RXD1"
@@ -4179,7 +4179,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 17.78 -6.35 180)
 				(length 2.54)
 				(name "TXD1"
@@ -4197,7 +4197,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 17.78 -3.81 180)
 				(length 2.54)
 				(name "DSR1"
@@ -4215,7 +4215,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 17.78 -1.27 180)
 				(length 2.54)
 				(name "DTR1"
@@ -4233,7 +4233,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 17.78 1.27 180)
 				(length 2.54)
 				(name "DCD1"
@@ -4251,7 +4251,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 17.78 3.81 180)
 				(length 2.54)
 				(name "RI1"
@@ -4269,7 +4269,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 17.78 6.35 180)
 				(length 2.54)
 				(name "CTS0"
@@ -4287,7 +4287,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 6.35 17.78 270)
 				(length 2.54)
 				(name "RTS0"
@@ -4305,7 +4305,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 3.81 17.78 270)
 				(length 2.54)
 				(name "RXD0"
@@ -4323,7 +4323,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 1.27 17.78 270)
 				(length 2.54)
 				(name "TXD0"
@@ -4341,7 +4341,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -1.27 17.78 270)
 				(length 2.54)
 				(name "DSR0"
@@ -4359,7 +4359,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at -3.81 17.78 270)
 				(length 2.54)
 				(name "DTR0"
@@ -4377,7 +4377,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -6.35 17.78 270)
 				(length 2.54)
 				(name "DCD0"
@@ -4395,7 +4395,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 17.78 -12.7 180)
 				(length 2.54)
 				(name "EP"
