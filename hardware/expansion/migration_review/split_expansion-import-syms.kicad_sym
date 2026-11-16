@@ -8693,7 +8693,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 2.54 0)
 				(length 2.54)
 				(name "EN"
@@ -8711,7 +8711,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 0 0)
 				(length 2.54)
 				(name "VFB"
@@ -8729,7 +8729,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_out line
 				(at -15.24 -2.54 0)
 				(length 2.54)
 				(name "VREG5"
@@ -8747,7 +8747,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin open_collector line
 				(at -15.24 -5.08 0)
 				(length 2.54)
 				(name "PG"
@@ -8765,7 +8765,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 15.24 -5.08 180)
 				(length 2.54)
 				(name "GND"
@@ -8783,7 +8783,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_out line
 				(at 15.24 -2.54 180)
 				(length 2.54)
 				(name "SW"
@@ -8801,7 +8801,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 15.24 0 180)
 				(length 2.54)
 				(name "VBST"
@@ -8819,7 +8819,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 15.24 2.54 180)
 				(length 2.54)
 				(name "VIN"
@@ -8837,7 +8837,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 15.24 5.08 180)
 				(length 2.54)
 				(name "EP"
