@@ -849,14 +849,14 @@
 	(embedded_fonts no)
 
 	(pad "" np_thru_hole circle
-		(at -2.89 -1.235)
+		(at -2.89 -1.235 180)
 		(size 0.70002 0.70002)
 		(drill 0.70002)
 		(layers "*.Cu")
 		(uuid "4535d9ba-d6df-4b03-84db-7bb6074fb31b")
 	)
 	(pad "" np_thru_hole circle
-		(at 2.89 -1.235)
+		(at 2.89 -1.235 180)
 		(size 0.70002 0.70002)
 		(drill 0.70002)
 		(layers "*.Cu")
