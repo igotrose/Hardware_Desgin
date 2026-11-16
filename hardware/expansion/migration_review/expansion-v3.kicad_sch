@@ -14746,7 +14746,7 @@
 		(uuid "06adbe37-c3dd-4ac5-88fe-f896ce37dbe7")
 	)
 	(label "UART7_RX"
-		(at 303.53 274.32 0)
+		(at 313.69 274.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14756,7 +14756,7 @@
 		(uuid "088ce132-de08-45db-b759-927ceb202908")
 	)
 	(label "DEBUG_TX"
-		(at 303.53 261.62 0)
+		(at 313.69 261.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14786,7 +14786,7 @@
 		(uuid "0ba6c273-675a-41eb-812a-8f1766b3fefd")
 	)
 	(label "SERVO_HV"
-		(at 205.74 189.23 0)
+		(at 194.31 189.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14806,7 +14806,7 @@
 		(uuid "102d11b2-d667-4bbe-aa73-15e482347af2")
 	)
 	(label "GND"
-		(at 303.53 289.56 0)
+		(at 313.69 289.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14816,7 +14816,7 @@
 		(uuid "10634737-dfab-47d5-b5f6-e6b5fadb1f9a")
 	)
 	(label "GND"
-		(at 68.58 313.69 0)
+		(at 63.5 313.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14846,7 +14846,7 @@
 		(uuid "1533c030-514f-4866-9f2f-e0fe4f9b4696")
 	)
 	(label "GND"
-		(at 303.53 259.08 0)
+		(at 313.69 259.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14906,7 +14906,7 @@
 		(uuid "1b0b21ea-b46e-4ef4-bed5-d57569e4967a")
 	)
 	(label "VIN_SYS"
-		(at 251.46 111.76 90)
+		(at 251.46 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14966,7 +14966,7 @@
 		(uuid "23f5e425-b247-4161-a014-917906206b12")
 	)
 	(label "VIN_SYS"
-		(at 372.11 111.76 90)
+		(at 372.11 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14986,7 +14986,7 @@
 		(uuid "2b12081b-0aed-45d3-8cb5-69c215669d27")
 	)
 	(label "USB_3V3_AUX"
-		(at 68.58 316.23 0)
+		(at 63.5 316.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15046,7 +15046,7 @@
 		(uuid "328e4d49-4482-4520-beae-cfc5813bda98")
 	)
 	(label "GND"
-		(at 234.95 236.22 180)
+		(at 231.14 236.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15086,7 +15086,7 @@
 		(uuid "392db511-86bb-44d9-af1c-80fdb76aaa56")
 	)
 	(label "GND"
-		(at 303.53 276.86 0)
+		(at 313.69 276.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15116,7 +15116,7 @@
 		(uuid "3db24191-b9d5-46e1-9181-5257fccf7bd5")
 	)
 	(label "SERVO_HV"
-		(at 205.74 207.01 0)
+		(at 194.31 207.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15136,7 +15136,7 @@
 		(uuid "436aa27a-aad0-4cfb-971b-b1beb8a0be47")
 	)
 	(label "GND"
-		(at 205.74 186.69 0)
+		(at 194.31 186.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15156,7 +15156,7 @@
 		(uuid "44c3e28b-63c8-41c1-a3ad-cf7b7db4f39f")
 	)
 	(label "USB_DP"
-		(at 173.99 306.07 0)
+		(at 182.88 306.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15166,7 +15166,7 @@
 		(uuid "44db152f-213a-43fd-98ef-3d45d0967174")
 	)
 	(label "OLED_DC"
-		(at 303.53 279.4 0)
+		(at 313.69 279.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15196,7 +15196,7 @@
 		(uuid "46f058a7-9308-46c2-9343-88b475a3d77e")
 	)
 	(label "GND"
-		(at 205.74 204.47 0)
+		(at 194.31 204.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15216,7 +15216,7 @@
 		(uuid "4bda6e2b-c4ba-4b83-bf50-ca67ad36c198")
 	)
 	(label "GND"
-		(at 234.95 227.33 180)
+		(at 231.14 227.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15236,7 +15236,7 @@
 		(uuid "4f36b068-9275-4242-b9a7-1b7e69657068")
 	)
 	(label "GND"
-		(at 200.66 240.03 180)
+		(at 196.85 240.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15256,7 +15256,7 @@
 		(uuid "5191fc1e-b829-4ddd-baf0-94ccab409179")
 	)
 	(label "USB_DM"
-		(at 173.99 311.15 0)
+		(at 182.88 311.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15286,7 +15286,7 @@
 		(uuid "55a85fac-7255-4cac-8252-bd684be22496")
 	)
 	(label "VIN_SYS"
-		(at 208.28 218.44 0)
+		(at 198.12 218.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15296,7 +15296,7 @@
 		(uuid "57079fb7-bf46-488b-a206-c4cb64f3240d")
 	)
 	(label "SERVO_DATA"
-		(at 246.38 201.93 0)
+		(at 234.95 201.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15316,7 +15316,7 @@
 		(uuid "59262d70-4ca3-4f05-ac3c-cdf9b09be20e")
 	)
 	(label "SERVO_DATA"
-		(at 205.74 201.93 0)
+		(at 194.31 201.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15386,7 +15386,7 @@
 		(uuid "63a22c00-b809-4ca1-877e-b8a1b0f6c82e")
 	)
 	(label "GND"
-		(at 246.38 204.47 0)
+		(at 234.95 204.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15396,7 +15396,7 @@
 		(uuid "64b6e274-c294-4937-af98-3e8ae688be38")
 	)
 	(label "USB_DM"
-		(at 68.58 311.15 0)
+		(at 63.5 311.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15406,7 +15406,7 @@
 		(uuid "6620c8c3-c0a9-4a18-acfc-dc0547345e01")
 	)
 	(label "UART7_TX"
-		(at 303.53 271.78 0)
+		(at 313.69 271.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15436,7 +15436,7 @@
 		(uuid "691c74c7-e28e-4288-9f92-51a7d406c273")
 	)
 	(label "SERVO_RX"
-		(at 129.54 214.63 180)
+		(at 125.73 214.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15446,7 +15446,7 @@
 		(uuid "693f2984-2b2e-46a9-9be3-6a0760ad49a8")
 	)
 	(label "DEBUG_TX"
-		(at 308.61 187.96 90)
+		(at 308.61 182.88 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15456,7 +15456,7 @@
 		(uuid "6b4a21a6-e69f-4a48-937b-84ffb2bb3b33")
 	)
 	(label "KEY_RGB"
-		(at 303.53 281.94 0)
+		(at 313.69 281.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15476,7 +15476,7 @@
 		(uuid "70066e5f-4c3f-4bbe-8604-6ef1c5047690")
 	)
 	(label "VCC_3V3"
-		(at 396.24 227.33 0)
+		(at 414.02 227.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15506,7 +15506,7 @@
 		(uuid "737cae60-22e5-4af6-922a-14101c7f27cd")
 	)
 	(label "SERVO_6V"
-		(at 246.38 207.01 0)
+		(at 234.95 207.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15536,7 +15536,7 @@
 		(uuid "76cae66e-8e60-496b-b7d8-753073964729")
 	)
 	(label "USB_SERVO_RX"
-		(at 396.24 222.25 0)
+		(at 414.02 222.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15566,7 +15566,7 @@
 		(uuid "79e160e8-484b-4ed7-9ea0-1c7a639a82d4")
 	)
 	(label "AUDIO_SCL"
-		(at 303.53 287.02 0)
+		(at 313.69 287.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15606,7 +15606,7 @@
 		(uuid "7f05326f-bf70-4302-9a60-9df68b2c3ba0")
 	)
 	(label "GND"
-		(at 303.53 269.24 0)
+		(at 313.69 269.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15616,7 +15616,7 @@
 		(uuid "80e85ada-472b-44cc-8469-f915776d8e9d")
 	)
 	(label "USB_DP"
-		(at 68.58 308.61 0)
+		(at 63.5 308.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15666,7 +15666,7 @@
 		(uuid "858e31d8-3004-4bbb-9660-24bf123a9ffd")
 	)
 	(label "GND"
-		(at 234.95 246.38 180)
+		(at 231.14 246.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15676,7 +15676,7 @@
 		(uuid "8834674b-74f9-4c46-a17e-01dcc3c9997f")
 	)
 	(label "GND"
-		(at 246.38 185.42 0)
+		(at 234.95 185.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15696,7 +15696,7 @@
 		(uuid "886ee2b0-eec3-489b-a7c1-54f78f7a560b")
 	)
 	(label "VCC_3V3"
-		(at 396.24 217.17 0)
+		(at 406.4 217.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15706,7 +15706,7 @@
 		(uuid "8b9f006d-5f58-4e51-8519-21eb14b5a14b")
 	)
 	(label "MIC_BCLK"
-		(at 303.53 266.7 0)
+		(at 313.69 266.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15756,7 +15756,7 @@
 		(uuid "924afcde-fb04-437c-a88f-62e4ed13bc2f")
 	)
 	(label "VCC_5V"
-		(at 162.56 189.23 0)
+		(at 170.18 189.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15766,7 +15766,7 @@
 		(uuid "92c5757e-9027-4afe-82a9-48445e67d17b")
 	)
 	(label "SERVO_RX"
-		(at 396.24 224.79 0)
+		(at 414.02 224.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15796,7 +15796,7 @@
 		(uuid "99d3fca3-cfd9-4016-ad60-a4cf9a437732")
 	)
 	(label "KEY2_LED_A"
-		(at 367.03 289.56 0)
+		(at 372.11 289.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15806,7 +15806,7 @@
 		(uuid "9a15f856-238f-439b-bc48-bc59420872e2")
 	)
 	(label "SERVO_HV"
-		(at 237.49 218.44 0)
+		(at 246.38 218.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15826,7 +15826,7 @@
 		(uuid "9a7e7d9b-eb7d-4624-b564-7dd88c1595b3")
 	)
 	(label "AUDIO_MCLK"
-		(at 303.53 297.18 0)
+		(at 313.69 297.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15836,7 +15836,7 @@
 		(uuid "9cd1efe5-8731-4022-93cb-2c62061cabb0")
 	)
 	(label "KEY3_BLUE_A"
-		(at 367.03 297.18 0)
+		(at 372.11 297.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15876,7 +15876,7 @@
 		(uuid "a90623c8-f6b8-41e4-bebc-881feebf0535")
 	)
 	(label "MAIN_SERVO_TX_EN"
-		(at 303.53 302.26 0)
+		(at 313.69 302.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15916,7 +15916,7 @@
 		(uuid "b09d7b20-2d6a-4404-b14b-3d0ba8c78326")
 	)
 	(label "VCC_5V"
-		(at 303.53 254.0 0)
+		(at 313.69 254.0 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15966,7 +15966,7 @@
 		(uuid "b48c42ba-1b6b-4124-b17b-02da28323bdf")
 	)
 	(label "SERVO_6V"
-		(at 246.38 187.96 0)
+		(at 234.95 187.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15976,7 +15976,7 @@
 		(uuid "b5b58959-b4ca-4187-8516-28bb3fe0a4db")
 	)
 	(label "USB_3V3_AUX"
-		(at 173.99 308.61 0)
+		(at 182.88 308.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16036,7 +16036,7 @@
 		(uuid "c056c7b9-3ce7-410b-9a60-036f176c5ae1")
 	)
 	(label "MAIN_SERVO_TX"
-		(at 303.53 284.48 0)
+		(at 313.69 284.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16056,7 +16056,7 @@
 		(uuid "c33e8e56-fe5e-49a1-9b0a-3a8025e05b05")
 	)
 	(label "SERVO_DATA"
-		(at 205.74 184.15 0)
+		(at 194.31 184.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16076,7 +16076,7 @@
 		(uuid "c514e7c4-d678-4dad-af5c-8df2cc7e204d")
 	)
 	(label "DEBUG_RX"
-		(at 303.53 264.16 0)
+		(at 313.69 264.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16136,7 +16136,7 @@
 		(uuid "cbe65c2d-bdab-46bf-9162-2f333bb8930f")
 	)
 	(label "SERVO_DATA"
-		(at 167.64 194.31 0)
+		(at 184.15 194.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16196,7 +16196,7 @@
 		(uuid "d0731a1f-6693-4437-a7ae-fc47de532f90")
 	)
 	(label "MIC_DATA_OUT"
-		(at 303.53 299.72 0)
+		(at 313.69 299.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16216,7 +16216,7 @@
 		(uuid "d67cbcfa-63a9-4b5f-b6b8-0c40401e3fc4")
 	)
 	(label "VCC_5V"
-		(at 303.53 256.54 0)
+		(at 313.69 256.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16226,7 +16226,7 @@
 		(uuid "d820f04b-3263-429e-94ca-7a58fafde0c7")
 	)
 	(label "MAIN_SERVO_RX"
-		(at 396.24 229.87 0)
+		(at 414.02 229.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16286,7 +16286,7 @@
 		(uuid "e0347779-1e0a-4f18-8d87-b754e429c9be")
 	)
 	(label "SERVO_RX"
-		(at 396.24 219.71 0)
+		(at 414.02 219.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16296,7 +16296,7 @@
 		(uuid "e11d8735-d1e5-4688-9efa-a1aef53705f4")
 	)
 	(label "SERVO_DATA"
-		(at 246.38 182.88 0)
+		(at 234.95 182.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16326,7 +16326,7 @@
 		(uuid "e49fae52-f9e6-4718-b015-8ccb40abc9c8")
 	)
 	(label "OLED_CLK"
-		(at 303.53 292.1 0)
+		(at 313.69 292.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16396,7 +16396,7 @@
 		(uuid "f0aac9f8-1baa-4ec5-8c35-c5fed59abbc5")
 	)
 	(label "GND"
-		(at 303.53 294.64 0)
+		(at 313.69 294.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16406,7 +16406,7 @@
 		(uuid "f1918067-6bcd-484b-9490-878491040379")
 	)
 	(label "DEBUG_RX"
-		(at 306.07 187.96 90)
+		(at 306.07 182.88 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16426,7 +16426,7 @@
 		(uuid "f9958cbf-0942-4f5a-be16-597a83bd703a")
 	)
 	(label "RGB_B"
-		(at 398.78 252.73 270)
+		(at 398.78 251.46 270)
 		(effects
 			(font
 				(size 1.27 1.27)

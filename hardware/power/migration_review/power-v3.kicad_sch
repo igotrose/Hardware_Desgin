@@ -10171,7 +10171,7 @@
 		(uuid "ff1c6805-105a-42cf-b80f-1fea9c2484af")
 	)
 	(label "CHG_SDA"
-		(at 79.375 127.0 0)
+		(at 83.82 127.0 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10181,7 +10181,7 @@
 		(uuid "01ff0ec5-31cd-4f40-9506-9d4c0dfdd872")
 	)
 	(label "VBUS_PD"
-		(at 199.39 128.27 0)
+		(at 209.55 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10191,7 +10191,7 @@
 		(uuid "027c9735-3280-4763-8cc8-85092f4bc930")
 	)
 	(label "GND"
-		(at 177.165 208.28 0)
+		(at 181.61 208.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10201,7 +10201,7 @@
 		(uuid "03883905-c279-45aa-b547-cd579084d11f")
 	)
 	(label "CHG_REGN"
-		(at 37.465 104.14 0)
+		(at 33.02 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10211,7 +10211,7 @@
 		(uuid "0496af7d-c8f0-4a00-a6d0-75e3c8a85ffc")
 	)
 	(label "BATT_CHG_P"
-		(at 301.625 154.94 0)
+		(at 306.07 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10221,7 +10221,7 @@
 		(uuid "056ec054-6e88-4bb8-ba96-9adb904e9cc3")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 159.385 36.83 0)
+		(at 156.21 36.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10241,7 +10241,7 @@
 		(uuid "08109a0e-b3b8-47f3-894a-54513474ccc1")
 	)
 	(label "ALT_VIN_3V3"
-		(at 207.645 114.3 0)
+		(at 204.47 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10251,7 +10251,7 @@
 		(uuid "08f4bf99-67d0-49f5-89dd-c11d8112fde3")
 	)
 	(label "GND"
-		(at 111.125 107.95 0)
+		(at 107.95 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10261,7 +10261,7 @@
 		(uuid "09a78c33-6fa8-49d0-a8ff-d0d9834ba658")
 	)
 	(label "CHG_SDA"
-		(at 137.795 107.95 0)
+		(at 140.97 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10271,7 +10271,7 @@
 		(uuid "0a7c4dd3-212f-40dc-affc-063cb80ac878")
 	)
 	(label "GND"
-		(at 177.165 198.12 0)
+		(at 181.61 198.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10281,7 +10281,7 @@
 		(uuid "0bcb63a5-1634-4ea0-badd-67e08357b99c")
 	)
 	(label "AUX_TEST_IN"
-		(at 36.195 140.97 0)
+		(at 31.75 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10291,7 +10291,7 @@
 		(uuid "0beabb5d-88cc-4d24-b139-280bb828dac8")
 	)
 	(label "CHG_VBUS"
-		(at 216.535 82.55 0)
+		(at 219.71 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10301,7 +10301,7 @@
 		(uuid "0ce78b42-405c-4ea4-bdbf-65c14c77b3b7")
 	)
 	(label "AUX_TEST_IN"
-		(at 36.195 161.29 0)
+		(at 31.75 161.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10311,7 +10311,7 @@
 		(uuid "0e8cad99-d988-487b-90f0-e1bed28cc7fa")
 	)
 	(label "CHG_TS"
-		(at 47.625 210.82 0)
+		(at 43.18 210.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10321,7 +10321,7 @@
 		(uuid "0edeb8f3-e2e0-442b-9ce4-12451faaba78")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 197.485 203.2 0)
+		(at 193.04 203.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10331,7 +10331,7 @@
 		(uuid "102ba259-624a-4c36-9c1f-74887a030204")
 	)
 	(label "CHG_ALLOW"
-		(at 158.75 44.45 0)
+		(at 154.94 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10341,7 +10341,7 @@
 		(uuid "10eda9c7-591c-4a22-a6f5-ab12a842df38")
 	)
 	(label "BATT_CHG_P"
-		(at 79.375 109.22 0)
+		(at 83.82 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10351,7 +10351,7 @@
 		(uuid "1104171f-e7db-4c0e-986d-a8a434173c3e")
 	)
 	(label "GND"
-		(at 252.095 177.8 0)
+		(at 256.54 177.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10361,7 +10361,7 @@
 		(uuid "1290f840-7a5c-4d7c-a83c-804f9a7684b4")
 	)
 	(label "GND"
-		(at 177.165 218.44 0)
+		(at 181.61 218.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10381,7 +10381,7 @@
 		(uuid "12a0e19b-7fa6-4a50-a9d2-ef5f5729b60d")
 	)
 	(label "BATT_CHG_P"
-		(at 79.375 106.68 0)
+		(at 83.82 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10391,7 +10391,7 @@
 		(uuid "164045b0-e506-4bb0-9013-6311d75a6d03")
 	)
 	(label "CHG_VBUS"
-		(at 37.465 111.76 0)
+		(at 33.02 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10401,7 +10401,7 @@
 		(uuid "170e5cd1-6ba2-4b28-a8a0-a829d44733f3")
 	)
 	(label "CHG_INT_N"
-		(at 159.385 77.47 0)
+		(at 156.21 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10411,7 +10411,7 @@
 		(uuid "1722c7d5-60cc-41c7-841c-c1c5c3820a98")
 	)
 	(label "CHG_REGN"
-		(at 282.575 195.58 0)
+		(at 278.13 195.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10421,7 +10421,7 @@
 		(uuid "180d13b7-c5b2-41b6-b7e9-8082ebbc4b3a")
 	)
 	(label "GND"
-		(at 229.87 135.89 0)
+		(at 219.71 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10431,7 +10431,7 @@
 		(uuid "18546126-e479-4e53-b8f6-81ef294c8178")
 	)
 	(label "CHG_VBUS"
-		(at 200.025 156.21 0)
+		(at 195.58 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10441,7 +10441,7 @@
 		(uuid "1913ab02-b590-49fa-840e-f001e91d0fb0")
 	)
 	(label "USB_3V3_AUX"
-		(at 260.35 135.89 0)
+		(at 270.51 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10471,7 +10471,7 @@
 		(uuid "1bc086f8-2173-4487-b4f5-49e195c7cbbf")
 	)
 	(label "CHG_CE_N"
-		(at 37.465 124.46 0)
+		(at 33.02 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10481,7 +10481,7 @@
 		(uuid "1d8b7b87-a3f4-48f2-a362-e986d8b7ad61")
 	)
 	(label "CHG_SYS"
-		(at 79.375 101.6 0)
+		(at 83.82 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10501,7 +10501,7 @@
 		(uuid "1f53a207-db6e-46b6-b45d-cf30c4c46fc6")
 	)
 	(label "GND"
-		(at 250.825 50.8 180)
+		(at 254.0 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10511,7 +10511,7 @@
 		(uuid "20872b90-e0d0-4723-bab2-4e38f673477d")
 	)
 	(label "CHG_SDA"
-		(at 250.825 73.66 180)
+		(at 254.0 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10521,7 +10521,7 @@
 		(uuid "21cc8215-b144-49bf-8269-84e04054e327")
 	)
 	(label "GND"
-		(at 117.475 50.8 0)
+		(at 120.65 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10531,7 +10531,7 @@
 		(uuid "23006735-52bf-41e5-a07c-6d27478b900d")
 	)
 	(label "GND"
-		(at 98.425 72.39 0)
+		(at 95.25 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10541,7 +10541,7 @@
 		(uuid "23143843-3a4b-4d97-9860-8a36e8b0d404")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 197.485 215.9 0)
+		(at 193.04 215.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10551,7 +10551,7 @@
 		(uuid "248b6345-1258-4944-8db6-f0c8c1055798")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 262.255 50.8 0)
+		(at 259.08 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10561,7 +10561,7 @@
 		(uuid "24e2c94a-676b-4094-b82a-f4afb9ab823b")
 	)
 	(label "GND"
-		(at 151.13 120.65 0)
+		(at 161.29 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10571,7 +10571,7 @@
 		(uuid "25884694-e77c-42b9-87bb-d1811f0e74a8")
 	)
 	(label "CHG_STAT_N"
-		(at 216.535 215.9 0)
+		(at 220.98 215.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10581,7 +10581,7 @@
 		(uuid "26d8269f-184e-48d4-a33d-9f1882f30571")
 	)
 	(label "CHG_STAT_N"
-		(at 37.465 93.98 0)
+		(at 33.02 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10601,7 +10601,7 @@
 		(uuid "29b1eaf0-e4b0-451c-8920-e8f3d49ad7a7")
 	)
 	(label "VBUS_PD"
-		(at 122.555 78.74 0)
+		(at 125.73 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10611,7 +10611,7 @@
 		(uuid "2a54206e-dcf3-471b-8c5e-8196e60bbb52")
 	)
 	(label "AUX_TEST_3V3"
-		(at 92.075 152.4 0)
+		(at 96.52 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10631,7 +10631,7 @@
 		(uuid "2bfb9f4a-0cec-4e8d-ad8b-cf381ca38b7c")
 	)
 	(label "ALT_VIN_3V3"
-		(at 216.535 39.37 0)
+		(at 219.71 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10641,7 +10641,7 @@
 		(uuid "2c3c2bf2-3bc8-40e6-a39b-3625ccd9fbc0")
 	)
 	(label "CHG_SYS"
-		(at 158.115 187.96 0)
+		(at 153.67 187.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10651,7 +10651,7 @@
 		(uuid "2c8613ef-2044-4cf7-9a76-5cb24b1a4d6e")
 	)
 	(label "CHG_SCL"
-		(at 137.795 105.41 0)
+		(at 140.97 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10661,7 +10661,7 @@
 		(uuid "2d4eb6ad-7ca6-49ed-9531-50e7ab593840")
 	)
 	(label "BATT_DIS_N"
-		(at 384.81 86.36 180)
+		(at 394.97 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10671,7 +10671,7 @@
 		(uuid "2d9173f3-1535-4cd7-b2d4-c33a9e7a9e55")
 	)
 	(label "GND"
-		(at 252.095 189.23 0)
+		(at 256.54 189.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10681,7 +10681,7 @@
 		(uuid "3156d4d4-8613-4684-84f5-6ca2be1fa900")
 	)
 	(label "AUX_TEST_GND"
-		(at 62.865 154.94 0)
+		(at 58.42 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10691,7 +10691,7 @@
 		(uuid "332bf0dc-c894-49bc-b6a6-84c9919f4d3f")
 	)
 	(label "ALT_DRAIN"
-		(at 216.535 34.29 0)
+		(at 219.71 34.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10701,7 +10701,7 @@
 		(uuid "349ac0fa-2a1c-463b-a218-615a5610ecab")
 	)
 	(label "GND"
-		(at 216.535 57.15 0)
+		(at 219.71 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10711,7 +10711,7 @@
 		(uuid "34ef0e75-08df-4e0a-994e-39d75fc3d2c3")
 	)
 	(label "AUX_TEST_USB"
-		(at 55.245 161.29 0)
+		(at 59.69 161.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10721,7 +10721,7 @@
 		(uuid "3531cc8c-44c8-4301-94ff-e16b7d9eb5cc")
 	)
 	(label "CHG_TS"
-		(at 66.675 193.04 0)
+		(at 71.12 193.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10731,7 +10731,7 @@
 		(uuid "36e0ed80-0f68-459e-a619-f11e46f3ccb3")
 	)
 	(label "GND"
-		(at 229.87 144.78 0)
+		(at 219.71 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10741,7 +10741,7 @@
 		(uuid "379858bb-3776-4a3f-8bad-2326f11f200d")
 	)
 	(label "CHG_SDRV"
-		(at 282.575 215.9 0)
+		(at 278.13 215.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10751,7 +10751,7 @@
 		(uuid "3860e157-044b-4cbd-9f54-699239631c55")
 	)
 	(label "BATT_CHG_P"
-		(at 158.115 198.12 0)
+		(at 153.67 198.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10761,7 +10761,7 @@
 		(uuid "38d38d97-b1e9-4a8f-955d-ef21d50d808f")
 	)
 	(label "GND"
-		(at 137.795 102.87 0)
+		(at 140.97 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10771,7 +10771,7 @@
 		(uuid "38fcf349-c737-4381-a16e-dd5c7bac86cf")
 	)
 	(label "VBUS_PD"
-		(at 238.125 152.4 0)
+		(at 234.95 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10781,7 +10781,7 @@
 		(uuid "39d931d8-1d92-43de-85b1-f84a0520cd21")
 	)
 	(label "CHG_CE_N"
-		(at 66.675 201.93 0)
+		(at 71.12 201.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10791,7 +10791,7 @@
 		(uuid "3bd8ac66-d398-485b-b1a6-a37d8b3046dd")
 	)
 	(label "GND"
-		(at 216.535 179.07 0)
+		(at 220.98 179.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10801,7 +10801,7 @@
 		(uuid "3e921b02-fef1-49b4-983c-914bafd80e76")
 	)
 	(label "CHG_SCL"
-		(at 159.385 74.93 0)
+		(at 156.21 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10811,7 +10811,7 @@
 		(uuid "3fa3bd98-d75b-46e7-9b20-27189df57eb4")
 	)
 	(label "CHG_ILIM"
-		(at 301.625 139.7 0)
+		(at 306.07 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10821,7 +10821,7 @@
 		(uuid "401f23e4-f23d-4ce9-a6db-651e1432328d")
 	)
 	(label "USB_3V3_AUX"
-		(at 260.35 144.78 0)
+		(at 270.51 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10831,7 +10831,7 @@
 		(uuid "415b4f11-c88c-46d2-9b73-7bf4ed7c80b0")
 	)
 	(label "CC1"
-		(at 216.535 64.77 0)
+		(at 219.71 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10841,7 +10841,7 @@
 		(uuid "41dcf112-3cca-4d82-a805-33adc53aa227")
 	)
 	(label "CHG_REGN"
-		(at 47.625 193.04 0)
+		(at 43.18 193.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10851,7 +10851,7 @@
 		(uuid "41f64230-1610-426b-a5f4-6df5a3dda591")
 	)
 	(label "GND"
-		(at 301.625 147.32 0)
+		(at 306.07 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10861,7 +10861,7 @@
 		(uuid "435d49e4-d504-434c-8d50-3f6e85d59155")
 	)
 	(label "GND"
-		(at 96.52 210.185 90)
+		(at 96.52 213.36 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10871,7 +10871,7 @@
 		(uuid "456ae422-f172-4362-a3ff-43d2c780aa5a")
 	)
 	(label "CHG_VBUS"
-		(at 38.735 114.3 0)
+		(at 35.56 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10881,7 +10881,7 @@
 		(uuid "46ff7706-5060-43fc-9a3e-f60c1722c81c")
 	)
 	(label "GND"
-		(at 175.895 165.1 0)
+		(at 180.34 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10891,7 +10891,7 @@
 		(uuid "4750df7e-6a69-497b-97e1-179b7e1bc184")
 	)
 	(label "CHG_VBUS"
-		(at 263.525 62.23 0)
+		(at 260.35 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10901,7 +10901,7 @@
 		(uuid "4992b7fd-b180-4130-8234-12e36462194d")
 	)
 	(label "BATT_CHG_P"
-		(at 158.115 208.28 0)
+		(at 153.67 208.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10911,7 +10911,7 @@
 		(uuid "49dd9a9a-403f-4d61-ae13-2a0fae45ced3")
 	)
 	(label "VBUS_PD"
-		(at 216.535 74.93 0)
+		(at 219.71 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10921,7 +10921,7 @@
 		(uuid "4c32f30b-b45e-47d8-a302-32620be399d1")
 	)
 	(label "CHG_SW1"
-		(at 299.085 185.42 0)
+		(at 303.53 185.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10941,7 +10941,7 @@
 		(uuid "4f569171-2e84-4d74-9f10-582207d9415d")
 	)
 	(label "CHG_VBUS"
-		(at 159.385 154.94 0)
+		(at 154.94 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10951,7 +10951,7 @@
 		(uuid "4f8b88a3-9154-4721-9c21-38e6dcceb2f4")
 	)
 	(label "GND"
-		(at 287.655 167.64 0)
+		(at 292.1 167.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10961,7 +10961,7 @@
 		(uuid "50f27be4-65a2-4f5e-9c14-d1d628dba289")
 	)
 	(label "CHG_SCL"
-		(at 250.825 62.23 180)
+		(at 254.0 62.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10971,7 +10971,7 @@
 		(uuid "52adba75-2206-4ebf-b11d-47b38fb56f94")
 	)
 	(label "CHG_BST2"
-		(at 79.375 116.84 0)
+		(at 83.82 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10981,7 +10981,7 @@
 		(uuid "52f016cb-caa1-4de8-a556-c4169232f677")
 	)
 	(label "ALT_DRAIN"
-		(at 216.535 59.69 0)
+		(at 219.71 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10991,7 +10991,7 @@
 		(uuid "530031ed-fc7f-47d9-9cc1-920cac653341")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 241.935 214.63 0)
+		(at 237.49 214.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11001,7 +11001,7 @@
 		(uuid "53eafc79-498f-430c-85a3-55b029428b95")
 	)
 	(label "GND"
-		(at 38.735 119.38 0)
+		(at 35.56 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11011,7 +11011,7 @@
 		(uuid "541f5bce-be8c-4419-8371-87fd4b5a29bf")
 	)
 	(label "AUX_TEST_BAT"
-		(at 55.245 140.97 0)
+		(at 59.69 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11021,7 +11021,7 @@
 		(uuid "54f36933-2f0c-48fc-83a1-2ff8834560fd")
 	)
 	(label "AUX_TEST_IN"
-		(at 106.045 142.24 0)
+		(at 101.6 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11031,7 +11031,7 @@
 		(uuid "5584e02f-005a-436f-94ef-69b18878b6e0")
 	)
 	(label "CHG_VBUS"
-		(at 263.525 73.66 0)
+		(at 260.35 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11041,7 +11041,7 @@
 		(uuid "567321d8-ba0d-414a-a895-1b80dde42780")
 	)
 	(label "AUX_TEST_3V3"
-		(at 104.775 160.02 0)
+		(at 100.33 160.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11051,7 +11051,7 @@
 		(uuid "5a5c1563-10e8-4759-90cf-5f24bb2d0c7a")
 	)
 	(label "GND"
-		(at 98.425 74.93 0)
+		(at 95.25 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11061,7 +11061,7 @@
 		(uuid "5bdfed49-b5d1-49d0-9070-ab1c781c629f")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 241.935 201.93 0)
+		(at 237.49 201.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11071,7 +11071,7 @@
 		(uuid "5c4d3383-914d-454f-add0-a46d85cc9c90")
 	)
 	(label "GND"
-		(at 367.665 133.35 0)
+		(at 363.22 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11081,7 +11081,7 @@
 		(uuid "606d7b35-1921-4138-98ec-ef5e5bcb9537")
 	)
 	(label "GND"
-		(at 216.535 36.83 0)
+		(at 219.71 36.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11091,7 +11091,7 @@
 		(uuid "6157d267-7280-4b40-b168-34f08f8635a5")
 	)
 	(label "GND"
-		(at 168.91 128.27 0)
+		(at 158.75 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11101,7 +11101,7 @@
 		(uuid "66329add-e4c2-4006-9df2-d460a76ac8d4")
 	)
 	(label "AUX_TEST_GND"
-		(at 122.555 142.24 0)
+		(at 127.0 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11111,7 +11111,7 @@
 		(uuid "6759fd2c-7dd6-4d3f-ae19-9f8859eadd88")
 	)
 	(label "VBUS_PD"
-		(at 122.555 76.2 0)
+		(at 125.73 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11121,7 +11121,7 @@
 		(uuid "69f67263-cae0-4b49-b4f4-4fdd9e1cbd6e")
 	)
 	(label "GND"
-		(at 224.155 114.3 0)
+		(at 227.33 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11131,7 +11131,7 @@
 		(uuid "6a65d010-3afd-459e-9370-1db28ab24c2c")
 	)
 	(label "ALT_LDO_1V5"
-		(at 159.385 41.91 0)
+		(at 156.21 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11141,7 +11141,7 @@
 		(uuid "6b104bfa-2703-4359-bc09-f0cad8014909")
 	)
 	(label "CHG_ALLOW"
-		(at 123.19 201.93 0)
+		(at 119.38 201.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11151,7 +11151,7 @@
 		(uuid "6bd74839-5389-45d2-86a3-81d8c7e3d7b9")
 	)
 	(label "GND"
-		(at 140.97 201.93 0)
+		(at 144.78 201.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11161,7 +11161,7 @@
 		(uuid "6da3fbd6-a835-4482-a2c8-5d666e17df8f")
 	)
 	(label "CHG_INT_N"
-		(at 79.375 111.76 0)
+		(at 83.82 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11171,7 +11171,7 @@
 		(uuid "6de37c18-177a-4478-a2b0-0e9499ab1223")
 	)
 	(label "CHG_SYS"
-		(at 268.605 167.64 0)
+		(at 264.16 167.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11181,7 +11181,7 @@
 		(uuid "6f70650d-2295-4efb-bc66-a80d13431072")
 	)
 	(label "GND"
-		(at 224.155 104.14 0)
+		(at 227.33 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11191,7 +11191,7 @@
 		(uuid "70ae33b2-9d64-4dc3-b6ec-5b9bd414c0da")
 	)
 	(label "GND"
-		(at 216.535 170.18 0)
+		(at 220.98 170.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11201,7 +11201,7 @@
 		(uuid "73afe8bc-c6c0-45c3-9226-28ec76aff9c7")
 	)
 	(label "VBUS_PD"
-		(at 122.555 73.66 0)
+		(at 125.73 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11211,7 +11211,7 @@
 		(uuid "73fc72ae-3c77-4ccc-a4c9-1f8ad54bf657")
 	)
 	(label "GND"
-		(at 252.095 152.4 0)
+		(at 255.27 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11221,7 +11221,7 @@
 		(uuid "741ffea4-9549-4eb5-9b60-560d2d9e73a8")
 	)
 	(label "VBUS_PD"
-		(at 151.13 123.19 0)
+		(at 161.29 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11231,7 +11231,7 @@
 		(uuid "79f467c4-044d-45cb-8726-a7976a7bbf73")
 	)
 	(label "GND"
-		(at 384.81 66.04 180)
+		(at 394.97 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11241,7 +11241,7 @@
 		(uuid "7ce55c8f-95c0-4a4f-b7c1-5569e40d685c")
 	)
 	(label "CHG_SDRV"
-		(at 79.375 104.14 0)
+		(at 83.82 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11251,7 +11251,7 @@
 		(uuid "7e3e4a60-939b-4d15-9251-2352c5396f16")
 	)
 	(label "CHG_ILIM"
-		(at 79.375 121.92 0)
+		(at 83.82 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11261,7 +11261,7 @@
 		(uuid "7ff75027-a3f2-4881-996e-14d971c6f8bb")
 	)
 	(label "CHG_PMID"
-		(at 233.045 177.8 0)
+		(at 228.6 177.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11281,7 +11281,7 @@
 		(uuid "813a78c7-4cd0-4100-a19c-fabedb3a5dfd")
 	)
 	(label "CHG_SCL"
-		(at 216.535 203.2 0)
+		(at 220.98 203.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11291,7 +11291,7 @@
 		(uuid "81e1dc67-ca0a-4114-b847-d04773c60074")
 	)
 	(label "CHG_BST2"
-		(at 282.575 205.74 0)
+		(at 278.13 205.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11301,7 +11301,7 @@
 		(uuid "82c2635e-fd96-4922-92f7-3ca87bc945b2")
 	)
 	(label "CHG_SDA"
-		(at 260.985 201.93 0)
+		(at 265.43 201.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11311,7 +11311,7 @@
 		(uuid "82f989cc-d70a-48b4-bf7d-e3f4b6567067")
 	)
 	(label "CHG_PROG"
-		(at 79.375 114.3 0)
+		(at 83.82 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11321,7 +11321,7 @@
 		(uuid "840e8323-dd07-4b1d-9a5c-9739914b6cd3")
 	)
 	(label "CHG_INT_N"
-		(at 260.985 214.63 0)
+		(at 265.43 214.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11331,7 +11331,7 @@
 		(uuid "84ecbff0-020d-4ec7-8621-76f0df51acd2")
 	)
 	(label "CHG_VBUS"
-		(at 37.465 99.06 0)
+		(at 33.02 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11341,7 +11341,7 @@
 		(uuid "8503935a-a008-4b5f-a5ff-7992f4cb72ef")
 	)
 	(label "CHG_SW2"
-		(at 295.275 128.27 0)
+		(at 299.72 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11361,7 +11361,7 @@
 		(uuid "8640a97c-56c9-42a8-875c-5bcac442f791")
 	)
 	(label "CHG_ILIM"
-		(at 282.575 147.32 0)
+		(at 278.13 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11371,7 +11371,7 @@
 		(uuid "88c24767-4ae2-4928-b59c-ebf852433a09")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 159.385 34.29 0)
+		(at 156.21 34.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11381,7 +11381,7 @@
 		(uuid "88cee70d-e744-4927-9286-89feb7cde8b6")
 	)
 	(label "VBUS_PD"
-		(at 216.535 54.61 0)
+		(at 219.71 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11391,7 +11391,7 @@
 		(uuid "89003fad-6541-4862-9ae9-d265e2ebb8aa")
 	)
 	(label "CHG_BAT_SENSE"
-		(at 79.375 119.38 0)
+		(at 83.82 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11401,7 +11401,7 @@
 		(uuid "89a2e4e7-8cd3-4a8e-9978-a16e3a4cc74b")
 	)
 	(label "CC2"
-		(at 216.535 62.23 0)
+		(at 219.71 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11411,7 +11411,7 @@
 		(uuid "8b263b99-8d77-4c10-9eb4-a5878053537f")
 	)
 	(label "USB_3V3_AUX"
-		(at 110.49 123.19 0)
+		(at 100.33 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11431,7 +11431,7 @@
 		(uuid "8c2da16b-3273-4f45-9325-af13ae92dfcb")
 	)
 	(label "CHG_SW1"
-		(at 276.225 128.27 0)
+		(at 271.78 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11441,7 +11441,7 @@
 		(uuid "8e218b8b-270a-4730-a185-1eb2b0dc9d50")
 	)
 	(label "CHG_SCL"
-		(at 37.465 127.0 0)
+		(at 33.02 127.0 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11451,7 +11451,7 @@
 		(uuid "8e7ef7d8-8eb3-4a61-8f93-5183aefe1553")
 	)
 	(label "ALT_LDO_1V5"
-		(at 207.645 104.14 0)
+		(at 204.47 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11481,7 +11481,7 @@
 		(uuid "90ed425a-a598-4f54-942d-4c1e3b30d211")
 	)
 	(label "CHG_SYS"
-		(at 233.045 189.23 0)
+		(at 228.6 189.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11491,7 +11491,7 @@
 		(uuid "925edf53-aebe-4966-8456-ad4b9351f12d")
 	)
 	(label "GND"
-		(at 111.125 102.87 0)
+		(at 107.95 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11501,7 +11501,7 @@
 		(uuid "94a6ec23-767f-4e4b-be67-b7b76cffdb1c")
 	)
 	(label "AUX_TEST_GND"
-		(at 121.285 160.02 0)
+		(at 125.73 160.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11511,7 +11511,7 @@
 		(uuid "994ba5fd-ca1e-4b1f-8afc-846ebd351638")
 	)
 	(label "GND"
-		(at 175.895 154.94 0)
+		(at 180.34 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11531,7 +11531,7 @@
 		(uuid "9ae08bf0-5a6c-465e-929c-0c4f8bd9d069")
 	)
 	(label "GND"
-		(at 177.165 187.96 0)
+		(at 181.61 187.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11541,7 +11541,7 @@
 		(uuid "9d646a09-2c6a-4f82-a691-a9720b4c00d4")
 	)
 	(label "CHG_SYS"
-		(at 158.115 218.44 0)
+		(at 153.67 218.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11551,7 +11551,7 @@
 		(uuid "9e67fe60-0960-43ec-95e3-2029ddf75f26")
 	)
 	(label "AUX_TEST_IN"
-		(at 62.865 152.4 0)
+		(at 58.42 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11561,7 +11561,7 @@
 		(uuid "9f2beecd-7a62-4ed1-b55b-042dc3055295")
 	)
 	(label "CHG_VBUS"
-		(at 262.255 40.64 0)
+		(at 259.08 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11571,7 +11571,7 @@
 		(uuid "a044025d-012d-485e-b3ed-1a648675c477")
 	)
 	(label "GND"
-		(at 177.165 177.8 0)
+		(at 181.61 177.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11581,7 +11581,7 @@
 		(uuid "a1e539c2-6aaa-413a-94c2-c7e75b9872c3")
 	)
 	(label "GND"
-		(at 37.465 116.84 0)
+		(at 33.02 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11591,7 +11591,7 @@
 		(uuid "a4dee1f8-1ecb-410f-9279-b274258f3f0a")
 	)
 	(label "CHG_REGN"
-		(at 47.625 201.93 0)
+		(at 43.18 201.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11601,7 +11601,7 @@
 		(uuid "a664f840-bd84-4e93-9fa5-3194d91d7983")
 	)
 	(label "BATT_DIS_P"
-		(at 384.81 88.9 180)
+		(at 394.97 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11611,7 +11611,7 @@
 		(uuid "aad0905f-e70f-4bb6-b53f-0fc1d212b918")
 	)
 	(label "CHG_SDA"
-		(at 159.385 72.39 0)
+		(at 156.21 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11621,7 +11621,7 @@
 		(uuid "ab977d2a-61f7-4bfb-84a1-3fac72f3b8a6")
 	)
 	(label "GND"
-		(at 224.155 93.98 0)
+		(at 227.33 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11631,7 +11631,7 @@
 		(uuid "abf5982d-88e3-4539-914d-2175b7a6b00b")
 	)
 	(label "BATT_CHG_P"
-		(at 384.81 68.58 180)
+		(at 394.97 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11641,7 +11641,7 @@
 		(uuid "acd13488-fb8f-46ab-97e6-7a70ea03f217")
 	)
 	(label "GND"
-		(at 98.425 80.01 0)
+		(at 95.25 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11651,7 +11651,7 @@
 		(uuid "aef8f2b4-5098-4e4c-817d-076015495899")
 	)
 	(label "CHG_VBUS"
-		(at 159.385 165.1 0)
+		(at 154.94 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11661,7 +11661,7 @@
 		(uuid "b05e43a1-7007-4aa0-a997-316c07deda11")
 	)
 	(label "GND"
-		(at 219.075 156.21 0)
+		(at 223.52 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11671,7 +11671,7 @@
 		(uuid "b09db57f-3f21-41d4-b37b-dda9864f39b1")
 	)
 	(label "GND"
-		(at 79.375 96.52 0)
+		(at 83.82 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11681,7 +11681,7 @@
 		(uuid "b0cd946d-eff2-44a4-9946-e6c24917b2fa")
 	)
 	(label "GND"
-		(at 111.125 100.33 0)
+		(at 107.95 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11691,7 +11691,7 @@
 		(uuid "b1750e2e-8b56-4fa0-b086-ea38de823fe3")
 	)
 	(label "GND"
-		(at 159.385 62.23 0)
+		(at 156.21 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11701,7 +11701,7 @@
 		(uuid "b4625b1f-d5e1-4687-bd3b-b19b4388f759")
 	)
 	(label "CHG_SYS"
-		(at 158.115 177.8 0)
+		(at 153.67 177.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11711,7 +11711,7 @@
 		(uuid "b5577a5a-1397-4bc1-9043-2efe38f62994")
 	)
 	(label "CC2"
-		(at 103.505 60.96 0)
+		(at 100.33 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11721,7 +11721,7 @@
 		(uuid "b5906455-97c4-4287-b157-f419b013037e")
 	)
 	(label "CHG_BST1"
-		(at 282.575 185.42 0)
+		(at 278.13 185.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11731,7 +11731,7 @@
 		(uuid "b7198186-ed27-4bc7-9c0f-971c9b46174e")
 	)
 	(label "GND"
-		(at 278.765 40.64 0)
+		(at 281.94 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11741,7 +11741,7 @@
 		(uuid "b8d47ffa-eb9e-4b8b-b9e4-bcae3a38d7fa")
 	)
 	(label "GND"
-		(at 85.725 74.93 0)
+		(at 88.9 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11751,7 +11751,7 @@
 		(uuid "ba82df59-274f-482c-8f14-2f9cad6bd79c")
 	)
 	(label "CC1"
-		(at 103.505 50.8 0)
+		(at 100.33 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11761,7 +11761,7 @@
 		(uuid "bb02b4ed-5882-428c-ab73-eb042a258c77")
 	)
 	(label "GND"
-		(at 98.425 77.47 0)
+		(at 95.25 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11771,7 +11771,7 @@
 		(uuid "bbeff61f-ee1e-4295-8935-e28faf0b8ce5")
 	)
 	(label "CHG_PMID"
-		(at 200.025 179.07 0)
+		(at 195.58 179.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11781,7 +11781,7 @@
 		(uuid "bd61152f-22f1-4041-a783-4cdab092e6aa")
 	)
 	(label "CHG_SW2"
-		(at 299.085 205.74 0)
+		(at 303.53 205.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11791,7 +11791,7 @@
 		(uuid "be0e93df-5630-43dc-8cc3-517dd810c2e0")
 	)
 	(label "CHG_ALLOW"
-		(at 85.725 201.93 0)
+		(at 82.55 201.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11801,7 +11801,7 @@
 		(uuid "bf450d8a-9e1c-4226-8f9e-1d7fe92d0b21")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 207.645 93.98 0)
+		(at 204.47 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11821,7 +11821,7 @@
 		(uuid "c118d22a-3f74-4666-8cf7-0dc64d6f1d5b")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 250.825 85.09 180)
+		(at 254.0 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11831,7 +11831,7 @@
 		(uuid "c62af2ec-2ec0-49cc-a69e-c47eb8585187")
 	)
 	(label "CHG_PMID"
-		(at 79.375 91.44 0)
+		(at 83.82 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11841,7 +11841,7 @@
 		(uuid "c648dcf4-b759-4e0a-8043-7b29705d2e62")
 	)
 	(label "GND"
-		(at 277.495 62.23 0)
+		(at 280.67 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11851,7 +11851,7 @@
 		(uuid "c7ab0a80-8519-40fc-a5b0-53df78ef4ba6")
 	)
 	(label "GND"
-		(at 66.675 184.15 0)
+		(at 71.12 184.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11861,7 +11861,7 @@
 		(uuid "c82bbe10-a748-4afe-9763-efd5ecd214f9")
 	)
 	(label "CHG_VBUS"
-		(at 37.465 96.52 0)
+		(at 33.02 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11871,7 +11871,7 @@
 		(uuid "cbd21f44-0dce-492d-ba19-4e2e840ddae8")
 	)
 	(label "GND"
-		(at 159.385 39.37 0)
+		(at 156.21 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11881,7 +11881,7 @@
 		(uuid "cda76b90-3c91-4595-9384-71059e5b4b96")
 	)
 	(label "CHG_BAT_SENSE"
-		(at 282.575 154.94 0)
+		(at 278.13 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11891,7 +11891,7 @@
 		(uuid "cef477d2-25d5-436b-bd00-a92b9e48d45b")
 	)
 	(label "GND"
-		(at 277.495 73.66 0)
+		(at 280.67 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11921,7 +11921,7 @@
 		(uuid "d6bf4c71-bdfc-4e47-bf71-f59618eaead6")
 	)
 	(label "CHG_TS"
-		(at 79.375 124.46 0)
+		(at 83.82 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11931,7 +11931,7 @@
 		(uuid "d6e62d3d-8dcb-443b-b42c-f5e6c3c85149")
 	)
 	(label "CHG_REGN"
-		(at 282.575 139.7 0)
+		(at 278.13 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11941,7 +11941,7 @@
 		(uuid "d70b98aa-cac8-42e6-9114-b7a827851315")
 	)
 	(label "CHG_SW1"
-		(at 79.375 93.98 0)
+		(at 83.82 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11951,7 +11951,7 @@
 		(uuid "da7f4275-0b51-44fe-bff1-964b261b7982")
 	)
 	(label "GND"
-		(at 66.675 210.82 0)
+		(at 71.12 210.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11961,7 +11961,7 @@
 		(uuid "da902d19-f75f-4ab1-bec8-da393d69b7be")
 	)
 	(label "CHG_SW2"
-		(at 79.375 99.06 0)
+		(at 83.82 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11981,7 +11981,7 @@
 		(uuid "de3c152a-c6e7-4fdd-bee7-b4bb0703004b")
 	)
 	(label "CHG_CE_N"
-		(at 96.52 193.675 90)
+		(at 96.52 190.5 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11991,7 +11991,7 @@
 		(uuid "e006f052-b8ff-4d68-b759-c2c7a4231d85")
 	)
 	(label "GND"
-		(at 217.805 190.5 0)
+		(at 222.25 190.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12001,7 +12001,7 @@
 		(uuid "e288cfc3-4504-4fd9-8513-9842b3c3f212")
 	)
 	(label "GND"
-		(at 299.085 215.9 0)
+		(at 303.53 215.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12011,7 +12011,7 @@
 		(uuid "e3d452b6-b5f1-40ef-87d3-603920163c2d")
 	)
 	(label "VBUS_PD"
-		(at 123.825 40.64 0)
+		(at 132.08 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12031,7 +12031,7 @@
 		(uuid "e574c214-d7d6-4f51-a1a6-908041921947")
 	)
 	(label "GND"
-		(at 159.385 59.69 0)
+		(at 156.21 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12041,7 +12041,7 @@
 		(uuid "e8f22227-b3dd-4156-a98a-7ae8cb7db586")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 137.795 100.33 0)
+		(at 140.97 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12051,7 +12051,7 @@
 		(uuid "e9adc5e4-7eb5-4d90-bf11-7cd61d7b494b")
 	)
 	(label "GND"
-		(at 111.125 105.41 0)
+		(at 107.95 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12061,7 +12061,7 @@
 		(uuid "e9c221c2-9807-4646-a65b-0ea0a657e02c")
 	)
 	(label "CHG_PMID"
-		(at 200.025 170.18 0)
+		(at 195.58 170.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12081,7 +12081,7 @@
 		(uuid "ec798330-8c0a-4f1a-b10f-9ef265939435")
 	)
 	(label "GND"
-		(at 97.155 40.64 0)
+		(at 88.9 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12091,7 +12091,7 @@
 		(uuid "ec9d4f86-6506-4ca4-875c-7b32bb683a9f")
 	)
 	(label "CHG_PROG"
-		(at 47.625 184.15 0)
+		(at 43.18 184.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12101,7 +12101,7 @@
 		(uuid "ed0a8b43-a89d-45f5-942f-458e214940d3")
 	)
 	(label "GND"
-		(at 299.085 195.58 0)
+		(at 303.53 195.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12111,7 +12111,7 @@
 		(uuid "ed915f58-df97-42e6-95e3-31f92eb2e8f9")
 	)
 	(label "GND"
-		(at 117.475 60.96 0)
+		(at 120.65 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12121,7 +12121,7 @@
 		(uuid "eedf5723-f64b-42b8-8eea-1e6fce41f5f1")
 	)
 	(label "GND"
-		(at 278.765 50.8 0)
+		(at 281.94 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12131,7 +12131,7 @@
 		(uuid "ef420a01-f6de-454d-93b1-643abfd00a11")
 	)
 	(label "CHG_SYS"
-		(at 198.755 190.5 0)
+		(at 194.31 190.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12151,7 +12151,7 @@
 		(uuid "f3a9b534-64f6-477f-b635-8d43fe20846c")
 	)
 	(label "CHG_TS"
-		(at 367.665 130.81 0)
+		(at 363.22 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12161,7 +12161,7 @@
 		(uuid "f540e95e-27ad-422e-8100-efe85b91f6e1")
 	)
 	(label "ALT_DRAIN"
-		(at 159.385 69.85 0)
+		(at 156.21 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12181,7 +12181,7 @@
 		(uuid "faa28e98-f659-4d03-a840-403e22d994b6")
 	)
 	(label "GND"
-		(at 159.385 67.31 0)
+		(at 156.21 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12191,7 +12191,7 @@
 		(uuid "fbf0b479-af73-4bc2-ba6d-589b556ddc32")
 	)
 	(label "CHG_PMID"
-		(at 234.315 168.91 0)
+		(at 229.87 168.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12201,7 +12201,7 @@
 		(uuid "fc136e32-2aa2-4511-b0bd-0df2c017aab1")
 	)
 	(label "GND"
-		(at 250.825 168.91 0)
+		(at 255.27 168.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12211,7 +12211,7 @@
 		(uuid "fcccf3c3-56f9-474f-8eea-a26276aef723")
 	)
 	(label "CHG_BST1"
-		(at 37.465 101.6 0)
+		(at 33.02 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12221,7 +12221,7 @@
 		(uuid "fd8287b6-c5dc-4a79-b10a-1b0fe0a73196")
 	)
 	(label "GND"
-		(at 110.49 128.27 0)
+		(at 100.33 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
