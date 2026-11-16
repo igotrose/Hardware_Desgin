@@ -10221,12 +10221,12 @@
 		(uuid "056ec054-6e88-4bb8-ba96-9adb904e9cc3")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 156.21 36.83 0)
+		(at 156.21 36.83 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "07f8f211-32ee-4a7c-b26f-bcb772512147")
 	)
@@ -10331,12 +10331,12 @@
 		(uuid "102ba259-624a-4c36-9c1f-74887a030204")
 	)
 	(label "CHG_ALLOW"
-		(at 154.94 44.45 0)
+		(at 154.94 44.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "10eda9c7-591c-4a22-a6f5-ab12a842df38")
 	)
@@ -10401,12 +10401,12 @@
 		(uuid "170e5cd1-6ba2-4b28-a8a0-a829d44733f3")
 	)
 	(label "CHG_INT_N"
-		(at 156.21 77.47 0)
+		(at 156.21 77.47 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "1722c7d5-60cc-41c7-841c-c1c5c3820a98")
 	)
@@ -10801,12 +10801,12 @@
 		(uuid "3e921b02-fef1-49b4-983c-914bafd80e76")
 	)
 	(label "CHG_SCL"
-		(at 156.21 74.93 0)
+		(at 156.21 74.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "3fa3bd98-d75b-46e7-9b20-27189df57eb4")
 	)
@@ -11131,12 +11131,12 @@
 		(uuid "6a65d010-3afd-459e-9370-1db28ab24c2c")
 	)
 	(label "ALT_LDO_1V5"
-		(at 156.21 41.91 0)
+		(at 156.21 41.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "6b104bfa-2703-4359-bc09-f0cad8014909")
 	)
@@ -11371,12 +11371,12 @@
 		(uuid "88c24767-4ae2-4928-b59c-ebf852433a09")
 	)
 	(label "CHG_LOGIC_3V3"
-		(at 156.21 34.29 0)
+		(at 156.21 34.29 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "88cee70d-e744-4927-9286-89feb7cde8b6")
 	)
@@ -11611,12 +11611,12 @@
 		(uuid "aad0905f-e70f-4bb6-b53f-0fc1d212b918")
 	)
 	(label "CHG_SDA"
-		(at 156.21 72.39 0)
+		(at 156.21 72.39 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "ab977d2a-61f7-4bfb-84a1-3fac72f3b8a6")
 	)
@@ -11691,12 +11691,12 @@
 		(uuid "b1750e2e-8b56-4fa0-b086-ea38de823fe3")
 	)
 	(label "GND"
-		(at 156.21 62.23 0)
+		(at 156.21 62.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "b4625b1f-d5e1-4687-bd3b-b19b4388f759")
 	)
@@ -11871,12 +11871,12 @@
 		(uuid "cbd21f44-0dce-492d-ba19-4e2e840ddae8")
 	)
 	(label "GND"
-		(at 156.21 39.37 0)
+		(at 156.21 39.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "cda76b90-3c91-4595-9384-71059e5b4b96")
 	)
@@ -12031,12 +12031,12 @@
 		(uuid "e574c214-d7d6-4f51-a1a6-908041921947")
 	)
 	(label "GND"
-		(at 156.21 59.69 0)
+		(at 156.21 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "e8f22227-b3dd-4156-a98a-7ae8cb7db586")
 	)
@@ -12161,12 +12161,12 @@
 		(uuid "f540e95e-27ad-422e-8100-efe85b91f6e1")
 	)
 	(label "ALT_DRAIN"
-		(at 156.21 69.85 0)
+		(at 156.21 69.85 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "f8a90652-3471-41c7-8a01-955219cf26e1")
 	)
@@ -12181,12 +12181,12 @@
 		(uuid "faa28e98-f659-4d03-a840-403e22d994b6")
 	)
 	(label "GND"
-		(at 156.21 67.31 0)
+		(at 156.21 67.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "fbf0b479-af73-4bc2-ba6d-589b556ddc32")
 	)
