@@ -156,3 +156,11 @@
 (rule "Source default copper edge clearance"
   (condition "A.Type != 'Zone' && B.Type != 'Zone'")
   (constraint edge_clearance (min 0.29972mm)))
+
+(rule "Source top layer track size"
+  (layer "F.Cu")
+  (constraint track_width (min 0.127mm) (opt 0.254mm) (max 2.54mm)))
+(rule "Source via size"
+  (condition "A.Type == 'Via'")
+  (constraint via_diameter (min 0.5mm) (opt 0.61mm) (max 10mm))
+  (constraint hole_size (min 0.3mm) (opt 0.305mm) (max 6.3mm)))
