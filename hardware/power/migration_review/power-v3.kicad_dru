@@ -145,3 +145,10 @@
 (rule "EasyEDA safe spacing: Via ↔ Board Outline"
   (condition "(A.Type == 'Via')")
   (constraint edge_clearance (min 0.2995mm)))
+
+(rule "Source default track to track"
+  (condition "A.Type == 'Track' && B.Type == 'Track'")
+  (constraint clearance (min 0.10199878mm)))
+(rule "Source default zone clearance"
+  (condition "A.Type == 'Zone' || B.Type == 'Zone'")
+  (constraint clearance (min 0.254mm)))
