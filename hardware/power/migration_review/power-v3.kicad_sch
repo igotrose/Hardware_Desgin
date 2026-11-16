@@ -23367,9 +23367,4 @@
 	)
 	(embedded_fonts no)
 
-(label "USB_DP" (at 368.3 102.87 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "42247065-d9ff-4c03-a00c-44fce9635d1d"))
-(label "USB_DM" (at 368.3 105.41 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "112bca14-1c9b-4302-be6c-26b2c0cb00c6"))
-(label "GND" (at 368.3 107.95 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f5da3fe9-0233-4452-9e88-a346ed0f33ac"))
-(label "USB_3V3_AUX" (at 368.3 110.49 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "72d16a34-c4df-4e12-96bc-53a33e8114fd"))
-(label "GND" (at 375.92 53.34 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ab9015a1-be6c-4849-a93d-18ecfe43a670"))
 )
