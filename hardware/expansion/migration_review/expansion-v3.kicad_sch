@@ -14796,7 +14796,7 @@
 		(uuid "0caac32f-ffb3-4f16-b441-b68aef15f689")
 	)
 	(label "SYS_EN"
-		(at 160.02 147.32 0)
+		(at 165.1 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14996,7 +14996,7 @@
 		(uuid "2f69c81d-0ca9-440f-8406-986a156ea848")
 	)
 	(label "USB_SERVO_RX"
-		(at 311.15 241.3 90)
+		(at 311.15 233.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15246,7 +15246,7 @@
 		(uuid "50b8e329-1bcb-443b-b96b-a2298adbf0f8")
 	)
 	(label "SERVO_DATA"
-		(at 228.6 237.49 180)
+		(at 224.79 240.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15366,7 +15366,7 @@
 		(uuid "5d16c710-80b9-45c4-a28e-86a6989c71a8")
 	)
 	(label "SYS_EN"
-		(at 77.47 124.46 90)
+		(at 78.74 119.38 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15376,7 +15376,7 @@
 		(uuid "60460dea-34a2-4eef-a444-0d47fe7d5ffb")
 	)
 	(label "USB_3V3_AUX"
-		(at 295.91 228.6 270)
+		(at 298.45 226.06 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15426,7 +15426,7 @@
 		(uuid "66854147-8bb6-4e1b-8bca-77bcad72314e")
 	)
 	(label "VCC_3V3"
-		(at 372.11 261.62 180)
+		(at 367.03 264.16 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15496,7 +15496,7 @@
 		(uuid "71c72ff7-d36b-4708-8f81-890897abb33c")
 	)
 	(label "SERVO_CTRL_SEL"
-		(at 360.68 185.42 0)
+		(at 368.3 185.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15776,7 +15776,7 @@
 		(uuid "969093e9-5801-4aa5-984c-93ad5d4c3c32")
 	)
 	(label "SERVO_TX_EN"
-		(at 135.89 207.01 0)
+		(at 142.24 207.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15896,7 +15896,7 @@
 		(uuid "a97db714-b493-4159-b455-9e78e861a415")
 	)
 	(label "SERVO_DATA"
-		(at 228.6 228.6 180)
+		(at 222.25 231.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15906,7 +15906,7 @@
 		(uuid "a990380c-e867-45a9-a3c6-13dd9de46797")
 	)
 	(label "VCC_3V3"
-		(at 124.46 220.98 180)
+		(at 121.92 223.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16086,7 +16086,7 @@
 		(uuid "c5c83f98-bc42-4c25-8b1b-658a4f3fda7a")
 	)
 	(label "VCC_3V3"
-		(at 104.14 195.58 90)
+		(at 105.41 191.77 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16096,7 +16096,7 @@
 		(uuid "c5e225d1-0f50-4e06-ad61-2b02d91c1571")
 	)
 	(label "SERVO_TX"
-		(at 125.73 201.93 90)
+		(at 125.73 200.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16166,7 +16166,7 @@
 		(uuid "cde45237-f2ed-42fd-90ab-25c1a344c7fd")
 	)
 	(label "VIN"
-		(at 64.77 153.67 0)
+		(at 63.5 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16306,7 +16306,7 @@
 		(uuid "e1edeeab-a967-4d11-90b3-32ffc6797daf")
 	)
 	(label "VCC_3V3"
-		(at 393.7 201.93 0)
+		(at 397.51 203.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16336,7 +16336,7 @@
 		(uuid "e4bcc4c3-46a2-4298-bb32-5c85ea62dd9c")
 	)
 	(label "VIN"
-		(at 62.23 116.84 270)
+		(at 66.04 119.38 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16346,7 +16346,7 @@
 		(uuid "e678189b-e3d5-4d37-99ab-ed1facca6136")
 	)
 	(label "USB_SERVO_TX_EN"
-		(at 328.93 208.28 0)
+		(at 322.58 209.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)

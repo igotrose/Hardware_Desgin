@@ -621,7 +621,7 @@
 			(drill 1.3)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "VIN")
+			(net "/VIN")
 			(thermal_bridge_angle 90)
 			(uuid "fe5a3383-0317-489f-a8d1-2628087b0668")
 		)

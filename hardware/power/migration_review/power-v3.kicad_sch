@@ -12141,7 +12141,7 @@
 		(uuid "f184fd5e-7dd8-4378-a54d-1b1f7712dcc7")
 	)
 	(label "VIN"
-		(at 386.08 55.118 0)
+		(at 384.81 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
