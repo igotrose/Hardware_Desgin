@@ -65253,8 +65253,8 @@
 		)
 		(min_thickness 0.25)
 		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
+			(thermal_gap 0.254)
+			(thermal_bridge_width 0.254)
 			(island_removal_mode 0)
 		)
 		(polygon
