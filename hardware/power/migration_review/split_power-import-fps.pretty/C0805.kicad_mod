@@ -292,4 +292,9 @@
 		(uuid "2f23a2f7-18f0-4e34-a7a1-67f490b18006")
 	 (solder_mask_margin 0.0508))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/CAO1.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

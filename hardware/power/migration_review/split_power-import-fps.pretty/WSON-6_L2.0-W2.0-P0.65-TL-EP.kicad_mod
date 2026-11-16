@@ -294,4 +294,9 @@
 		(uuid "976f84dd-7c6e-4502-b9f9-18b58cc20d40")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/UAUX1.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

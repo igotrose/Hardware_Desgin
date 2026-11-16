@@ -266,4 +266,9 @@
 		(uuid "f819581f-681d-4380-81a6-dbda01c9995b")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/CAI1.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

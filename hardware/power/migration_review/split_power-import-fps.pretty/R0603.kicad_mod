@@ -248,4 +248,9 @@
 		(uuid "856525be-c7f3-4b1b-945b-f82b0968bf45")
 	 (solder_mask_margin 0.0508))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/RAUX1.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

@@ -325,4 +325,9 @@
 		(uuid "a39b66d3-6f3b-4d67-8d7e-736983995bc8")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/JOUT1.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )
