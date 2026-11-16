@@ -28,8 +28,8 @@
 		(29 "B.CrtYd" user "B.Courtyard")
 		(35 "F.Fab" user "Component Marking Layer")
 		(33 "B.Fab" user "Bottom Assembly Layer")
-		(39 "User.1" user "Dielectric3")
-		(41 "User.2" user)
+		(39 "User.1" user "Pin Soldering Layer")
+		(41 "User.2" user "Pin Floating Layer")
 		(43 "User.3" user)
 		(45 "User.4" user "3D Shell Outline Layer")
 		(47 "User.5" user "3D Top Layer")
@@ -9874,7 +9874,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "7a9c2cf2-3f52-4417-82dc-0d0391e0523c")
 		)
 		(fp_poly
@@ -9886,7 +9886,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "71694eaa-fdc8-4c31-a67b-8b8c699ac2f1")
 		)
 		(fp_poly
@@ -9898,7 +9898,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "8b9f3b86-6b3b-4ce8-97ae-92cad4ef0f47")
 		)
 		(fp_poly
@@ -9910,7 +9910,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "6994345a-20a6-4a2c-a112-e4a1b7c2ae33")
 		)
 		(fp_poly
@@ -9934,7 +9934,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "282b4dc1-f138-43db-9810-9292923bbc45")
 		)
 		(fp_poly
@@ -9946,7 +9946,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "43c31fea-317a-466a-ab7f-63efcb174911")
 		)
 		(fp_poly
@@ -9958,7 +9958,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "b38ee328-be44-4364-bbe3-0556171b1397")
 		)
 		(fp_poly
@@ -9970,7 +9970,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "c7df161f-ef26-46dd-96a4-d5ddea563cf7")
 		)
 		(fp_poly
@@ -23912,7 +23912,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "fce1e25c-b7c3-4891-92ba-84bb608a9ce7")
 		)
 		(fp_poly
@@ -23924,7 +23924,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "ef58695a-4a37-4156-8782-b43fede3d887")
 		)
 		(fp_poly
@@ -23972,7 +23972,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "a264d742-f969-4236-9062-349df79e2070")
 		)
 		(fp_poly
@@ -23984,7 +23984,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "07ed60eb-214f-49c3-b707-fa0dfb952c2e")
 		)
 		(fp_poly
@@ -24020,7 +24020,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "da640692-a1b6-458b-8244-47ab8d5492a1")
 		)
 		(fp_poly
@@ -24032,7 +24032,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "00ab31be-51bf-4d75-b9eb-0137a89df99a")
 		)
 		(fp_poly
@@ -24068,7 +24068,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "ead1a791-aa04-45b9-bb37-f5a54aab3c41")
 		)
 		(fp_poly
@@ -24080,7 +24080,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "f69d0d98-06b8-47fb-9350-90b8e3dfcecd")
 		)
 		(fp_poly
@@ -27025,7 +27025,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "b4aed53a-e7ab-421a-b7a6-db868b0742bf")
 		)
 		(fp_poly
@@ -27037,7 +27037,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "9cd90fef-9430-4b16-96a2-3a34245e883c")
 		)
 		(fp_poly
@@ -27049,7 +27049,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "dbda7ce4-d70c-4ed4-a933-58cb2a10a66d")
 		)
 		(fp_poly
@@ -27061,7 +27061,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "0a744cd6-3271-4e71-b319-fa246013f3a3")
 		)
 		(fp_poly
@@ -27073,7 +27073,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "f8ec0df9-e0f0-466c-a6b7-81dd9f614cb9")
 		)
 		(fp_poly
@@ -29255,7 +29255,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "459b2f50-6128-4ebb-87a4-12b5226b74d3")
 		)
 		(fp_poly
@@ -29267,7 +29267,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "08ade69b-f949-4491-9faf-f68ea36ed45f")
 		)
 		(fp_poly
@@ -30151,7 +30151,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "b5e9a92a-fbf3-4712-a4d6-83174d8d7bcb")
 		)
 		(fp_poly
@@ -30163,7 +30163,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "b09a4a2b-9c4b-4a26-949e-d9edaa4b7e98")
 		)
 		(fp_poly
@@ -30175,7 +30175,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "813a5139-5ee0-49c8-9a3d-1ce5f059bbf4")
 		)
 		(fp_poly
@@ -30187,7 +30187,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "9670de28-460f-462e-810a-2df437fc3f8c")
 		)
 		(fp_poly
@@ -30199,7 +30199,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "c9eb9f49-cec5-4999-9adb-c2f09202b8b3")
 		)
 		(fp_poly
@@ -30211,7 +30211,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "b9ea461b-936f-4eb7-aec5-c2259e15cd1a")
 		)
 		(fp_poly
@@ -30223,7 +30223,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "81a2d8e5-b78f-44fa-970d-9d626ee4821b")
 		)
 		(fp_poly
@@ -30235,7 +30235,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "f0c0059c-38ac-495d-a09d-1dce19bf2cd9")
 		)
 		(fp_poly
@@ -30247,7 +30247,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "3b162286-ef47-44be-b7b6-4865ce76e609")
 		)
 		(fp_poly
@@ -30259,7 +30259,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "9e6745da-e20f-4a5f-83dc-ef38d9133f06")
 		)
 		(fp_poly
@@ -30271,7 +30271,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "bdf6777b-c749-4669-8d5b-c507df1bc356")
 		)
 		(fp_poly
@@ -30283,7 +30283,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "19adf9a3-e5ff-47cd-9a79-706ef4d7c70c")
 		)
 		(fp_poly
@@ -30295,7 +30295,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "98f71a44-0bfa-497b-9958-b49b0a63b68f")
 		)
 		(fp_poly
@@ -30307,7 +30307,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "093951af-d7f8-407d-8aca-54ea81fff379")
 		)
 		(fp_poly
@@ -30319,7 +30319,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "a0f6f2c5-a9ab-4f7d-9340-649e5f25686c")
 		)
 		(fp_poly
@@ -30331,7 +30331,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "d3d69e66-3397-45c0-b278-e2b4c5466cc7")
 		)
 		(fp_poly
@@ -32499,7 +32499,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "2f3d46d0-54cd-47ad-bb0f-75a3d701bc98")
 		)
 		(fp_poly
@@ -32511,7 +32511,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "8813e3b9-8aa9-459b-8dd0-50830c96b112")
 		)
 		(fp_poly
@@ -32523,7 +32523,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "37583c7c-e495-4cf7-bcdb-7215fc4d46ae")
 		)
 		(fp_poly
@@ -32571,7 +32571,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "73c21abb-737c-4737-9545-eb116656a425")
 		)
 		(fp_poly
@@ -32583,7 +32583,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "2ae01d5b-d5bf-4340-b487-a9838f20f876")
 		)
 		(fp_poly
@@ -32595,7 +32595,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "f118e5eb-bed7-450c-8773-91400ca9825a")
 		)
 		(fp_text user "${REFERENCE}"
@@ -33052,7 +33052,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "3e2b0f45-55e6-4505-b2b8-01dad99e5ea9")
 		)
 		(fp_poly
@@ -33064,7 +33064,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "03920e6f-b578-405d-8de0-34e5de70afca")
 		)
 		(fp_poly
@@ -33076,7 +33076,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "82bcd6ce-4ecf-4bae-8580-f06781b984a8")
 		)
 		(fp_poly
@@ -33088,7 +33088,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "3ec4aa51-d508-436d-8275-502bf93160b7")
 		)
 		(fp_poly
@@ -33100,7 +33100,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "a19bd4f4-2266-4bed-839a-7ef35a68b4c0")
 		)
 		(fp_poly
@@ -37075,7 +37075,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "5a24cd5c-8b21-4cbc-8b5f-49491b13deac")
 		)
 		(fp_poly
@@ -37087,7 +37087,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "76cab553-6be1-4b00-88f5-73bf9c2ab38e")
 		)
 		(fp_poly
@@ -37099,7 +37099,7 @@
 				(type default)
 			)
 			(fill yes)
-			(layer "User.1")
+			(layer "User.2")
 			(uuid "504fb9e2-ab62-45a3-a6b8-cb04a3b6a2c6")
 		)
 		(fp_poly
