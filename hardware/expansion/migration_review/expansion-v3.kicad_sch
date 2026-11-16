@@ -8375,7 +8375,7 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -20.32 5.08 0)
 				(length 2.54)
 				(name "EN/UVLO"
@@ -8393,7 +8393,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -20.32 2.54 0)
 				(length 2.54)
 				(name "OVLO/OVCSEL"
@@ -8411,7 +8411,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin open_collector line
 				(at -20.32 0 0)
 				(length 2.54)
 				(name "PG/AUXOFF"
@@ -8429,7 +8429,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -20.32 -2.54 0)
 				(length 2.54)
 				(name "FLT#/PGTH"
@@ -8447,7 +8447,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -20.32 -5.08 0)
 				(length 2.54)
 				(name "IN"
@@ -8465,7 +8465,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_out line
 				(at 17.78 -5.08 180)
 				(length 2.54)
 				(name "OUT"
@@ -8483,7 +8483,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 17.78 -2.54 180)
 				(length 2.54)
 				(name "DVDT"
@@ -8501,7 +8501,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 17.78 0 180)
 				(length 2.54)
 				(name "GND"
@@ -8519,7 +8519,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 17.78 2.54 180)
 				(length 2.54)
 				(name "ILM"
@@ -8537,7 +8537,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 17.78 5.08 180)
 				(length 2.54)
 				(name "ITIMER"
