@@ -8385,6 +8385,8 @@
 			(size 0.602 1.941)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(uuid "e59ac34a-40d9-4a4a-874e-28226c1cfae9")
+
+			(net "unconnected-(U1-PG-Pad4)")
 		)
 		(pad "5" smd oval
 			(at 1.905 -2.7205 90)
@@ -12028,7 +12030,9 @@
 			(size 0.25 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(uuid "efa2e27f-c711-444d-bf56-4d1d21f54fe5")
-		 (solder_mask_margin 0.05))
+		 (solder_mask_margin 0.05)
+			(net "unconnected-(U5-PG{slash}AUXOFF-Pad3)")
+		)
 		(pad "4" smd custom
 			(at -0.9055 0.9)
 			(size 0.000001 0.000001)
@@ -12120,7 +12124,9 @@
 				)
 			)
 			(uuid "047dfd84-f0e7-4b70-a3b3-b027d75121e0")
-		 (solder_mask_margin 0.05))
+		 (solder_mask_margin 0.05)
+			(net "unconnected-(U5-ITIMER-Pad10)")
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/models/U5.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
@@ -20843,6 +20849,8 @@
 			(size 0.602 1.941)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(uuid "f28392f1-0f41-42de-bb00-4364d441cc19")
+
+			(net "unconnected-(U10-PG-Pad4)")
 		)
 		(pad "5" smd oval
 			(at 1.905 -2.7205)
@@ -24479,6 +24487,8 @@
 			(size 0.3 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(uuid "41283e0b-398d-493b-927e-c0e4e7033140")
+
+			(net "unconnected-(U6-RI0-Pad1)")
 		)
 		(pad "2" smd rect
 			(at -1.8915 0.75 270)
@@ -24534,18 +24544,24 @@
 			(size 0.3 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(uuid "8371a4bb-e61d-4dcb-bf38-4d1be9bea729")
+
+			(net "unconnected-(U6-RST-Pad9)")
 		)
 		(pad "10" smd rect
 			(at 0.25 -1.8985 180)
 			(size 0.3 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(uuid "56f0166a-a34f-4009-8a9f-f3d1fb3d9154")
+
+			(net "unconnected-(U6-CTS1-Pad10)")
 		)
 		(pad "11" smd rect
 			(at 0.75 -1.8985 180)
 			(size 0.3 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(uuid "2c8974bf-afad-4f2e-aad6-2a38ee8289ef")
+
+			(net "unconnected-(U6-RTS1-Pad11)")
 		)
 		(pad "12" smd rect
 			(at 1.25 -1.8985 180)
@@ -24566,6 +24582,8 @@
 			(size 0.3 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(uuid "6effdfcf-13e0-49b9-9b90-bd78f0fb7ba5")
+
+			(net "unconnected-(U6-DSR1-Pad14)")
 		)
 		(pad "15" smd rect
 			(at 1.892 -0.25 90)
@@ -24579,24 +24597,32 @@
 			(size 0.3 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(uuid "5dedd44a-e239-48c9-9f8c-676279177ce6")
+
+			(net "unconnected-(U6-DCD1-Pad16)")
 		)
 		(pad "17" smd rect
 			(at 1.892 0.75 90)
 			(size 0.3 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(uuid "8c13b0f3-5f79-495a-88af-293c60c3dc3e")
+
+			(net "unconnected-(U6-RI1-Pad17)")
 		)
 		(pad "18" smd rect
 			(at 1.892 1.25 90)
 			(size 0.3 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(uuid "97dbf23a-06d3-4c0f-a548-361e09551738")
+
+			(net "unconnected-(U6-CTS0-Pad18)")
 		)
 		(pad "19" smd rect
 			(at 1.25 1.8985)
 			(size 0.3 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(uuid "14161b08-bf29-44e7-87f4-a8d6213d6e4f")
+
+			(net "unconnected-(U6-RTS0-Pad19)")
 		)
 		(pad "20" smd rect
 			(at 0.75 1.8985)
@@ -24617,18 +24643,24 @@
 			(size 0.3 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(uuid "64e11327-80db-45c7-9378-6ab5455c7854")
+
+			(net "unconnected-(U6-DSR0-Pad22)")
 		)
 		(pad "23" smd rect
 			(at -0.75 1.8985)
 			(size 0.3 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(uuid "6a2bced6-be16-4a4f-bbb2-cdfbe6fc3ee0")
+
+			(net "unconnected-(U6-DTR0-Pad23)")
 		)
 		(pad "24" smd rect
 			(at -1.25 1.8985)
 			(size 0.3 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(uuid "aeb77798-3ee8-4a5a-a708-6207894202aa")
+
+			(net "unconnected-(U6-DCD0-Pad24)")
 		)
 		(pad "25" smd rect
 			(at -0.001 -0.001)
