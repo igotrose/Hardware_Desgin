@@ -6,16 +6,16 @@
 
 **已建立两板转换审核草稿；尚未完成核对，不可用于生产。**
 
-- 扩展板迁移草稿入口：`hardware/expansion/migration_review/expansion-v3.kicad_pro`
-- 供电板迁移草稿入口：`hardware/power/migration_review/power-v3.kicad_pro`
-- `hardware/expansion/expansion.kicad_pro` 和 `hardware/power/power.kicad_pro` 是原有空模板，不包含迁移后的设计。
+- [扩展板 KiCad 工程](hardware/expansion/expansion-v3.kicad_pro)
+- [电源板 KiCad 工程](hardware/power/power-v3.kicad_pro)
+- 电源板现有 PD 输入、充电与电池原理图。12V 输出页已建立，升降压和硬开关电路待绘制，PCB 尚待同步。
 - 审核草稿已通过 KiCad 10 命令行读取；原理图、封装、PCB 和规则仍需复核。扩展板 84 个、供电板 12 个源 STEP 模型已接入并完成坐标比对。
-- 已修复导入导致的批注和部分网络问题；最近记录的 DRC 为扩展板 652 项、供电板 39 项，扩展板另有 1 项未连接。ERC 和设计规则仍需审核。
-- 两板当前源网表与草稿网表的已连接引脚分组已作比对，未发现拆网、合网或误接入；PCB、设计规则和器件选型仍需审核。供电板新增的 15 个候选封装须逐项核验尺寸、引脚、阻焊和钢网。
+- 已修复导入导致的批注和部分网络问题；迁移初版记录的 DRC 为扩展板 652 项、供电板 39 项，扩展板另有 1 项未连接。ERC 和设计规则仍需审核。
+- 迁移时两板源网表与草稿网表的已连接引脚分组已作比对，未发现拆网、合网或误接入；PCB、设计规则和器件选型仍需审核。供电板新增的 15 个候选封装须逐项核验尺寸、引脚、阻焊和钢网。
 
 ## 器件资料
 
-器件资料见 [docs](docs/README.md)。不收录立创 EDA 工程、原生库或快照；原设计保留在独立的本地原工程目录。
+设计方案、接口约定及审核记录见 [硬件资料库](hardware_library/README.md)，器件规格书见 [器件资料索引](docs/README.md)。不收录立创 EDA 工程、原生库或快照；原设计保留在独立的本地原工程目录。
 
 ## 迁移与验收
 
@@ -30,16 +30,9 @@
 修改前运行 `git status`；按电路功能拆分提交，提交前检查 `git diff`。
 使用 `git switch -c design/<主题>` 建立设计分支。发布制造版本前创建明确版本标签。
 
-## 后续上传 GitHub
+## GitHub
 
-先在 GitHub 建立空仓库，再在本目录执行（替换 OWNER）：
-
-```powershell
-git remote add origin https://github.com/OWNER/xingtun-rock4d-expansion-power.git
-git push -u origin main
-```
-
-当前未配置远端、未上传。公开前核查源库授权、项目元数据及公开范围；许可证待项目所有者确定。
+仓库地址见 [igotrose/Hardware_Desgin](https://github.com/igotrose/Hardware_Desgin)。许可证待项目所有者确定。
 
 ## 独立副本核对
 
@@ -49,11 +42,9 @@ git push -u origin main
 
 已将当前本地源工程索引、扩展板与供电板各自的原理图及 PCB 文件，与迁移时使用的隔离快照逐文件作 SHA-256 比较，五个文件均一致。当前源工程索引包含两块 PCB、各一张原理图；源面板仅包含默认画布元数据，没有板件或图形对象。此检查只说明迁移基准与当前本地源文件一致，不替代设计审查。
 
-## 本机硬件库入口
+## KiCad 和资料库目录
 
-本机的 `hardware_library/xingtun_rock4d/boards/expansion/kicad/` 和 `boards/power/kicad/` 是指向本仓库相应板目录的 Windows 目录联接。请从其中的 `migration_review/` 打开对应的 `*-v3.kicad_pro`；同一文件也可以直接从本仓库打开，两个入口不是两份副本。目录联接属于本机工作区配置，不随本 Git 仓库克隆；其他电脑可直接打开本仓库内的工程。
-
-从硬件库入口用 KiCad 10 导出网表，与仓库工程的网络名称及引脚集合一致；扩展板和供电板的 ERC 分别为 69 和 80 项。两板符号库、封装库和 146 个 PCB/封装 3D 模型引用均为工程相对路径且目标存在。这些检查只验证入口和引用，不代表电路或 PCB 已完成设计审核。
+工程与项目专用库位于 [hardware](hardware/)，设计资料位于 [hardware_library](hardware_library/README.md)。克隆后可直接打开对应板目录里的工程文件。
 
 ## 器件、符号与封装迁移交接
 

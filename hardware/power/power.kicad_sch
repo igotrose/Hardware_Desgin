@@ -1,4 +1,0 @@
-(kicad_sch (version 20231120) (generator "eeschema")
- (uuid "a1adda9b-ee84-4d24-9805-686450e6ad5e") (paper "A4") (lib_symbols)
- (text "MIGRATION PENDING - EMPTY TEMPLATE" (at 30 30 0) (effects (font (size 1.27 1.27))) (uuid "f8fc5fe8-e2d0-4931-8cad-289165aa0488"))
-)

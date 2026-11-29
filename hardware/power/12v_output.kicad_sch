@@ -1,0 +1,37 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "223f3af8-fffa-4a73-93da-a3ff88f99a48")
+	(paper "A4")
+	(lib_symbols)
+	(global_label "CHG_SYS"
+		(shape input)
+		(at 60.96 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "76a7086b-edbb-46d4-a38d-6235371322cb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 72.2909 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "3")
+		)
+	)
+)

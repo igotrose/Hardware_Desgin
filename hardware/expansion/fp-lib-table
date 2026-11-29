@@ -1,0 +1,4 @@
+(fp_lib_table
+  (lib (name "split_expansion-import-fps") (type "KiCad") (uri "${KIPRJMOD}/split_expansion-import-fps.pretty") (options "") (descr "Migration review"))
+  (lib (name "split_expa-easyedapro") (type "KiCad") (uri "${KIPRJMOD}/split_expansion-import-fps.pretty") (options "") (descr "Migration review"))
+)

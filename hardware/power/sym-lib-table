@@ -1,0 +1,3 @@
+(sym_lib_table (lib (name "split_power-import-syms") (type "KiCad") (uri "${KIPRJMOD}/split_power-import-syms.kicad_sym") (options "") (descr "Migration review")) (lib (name "TPS25980_candidate") (type "KiCad") (uri "${KIPRJMOD}/TPS25980_candidate.kicad_sym") (options "") (descr "")) (lib (name "power_audit_fixed") (type "KiCad") (uri "${KIPRJMOD}/power_audit_fixed.kicad_sym") (options "") (descr "Audit candidate"))  (lib (name "lcsc_reference")(type "KiCad")(uri "${KIPRJMOD}/lcsc_reference.kicad_sym")(options "")(descr "Imported LCSC reference; verify pin mapping and footprint"))
+  (lib (name "TPS552892") (type "KiCad") (uri "${KIPRJMOD}/TPS552892.kicad_sym") (options "") (descr "TI TPS552892 buck-boost converter"))
+)
