@@ -2002,7 +2002,7 @@
 		(uuid "2a2eee19-1616-444b-b9b7-bc27c365bb92")
 	)
 	(junction
-		(at 232.41 120.65)
+		(at 232.41 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "04f43af4-143f-4b88-93f2-01e4ac03a7be")
@@ -2068,13 +2068,13 @@
 		(uuid "547ce2f5-56f7-4f76-a10b-4c2396725547")
 	)
 	(junction
-		(at 195.58 107.95)
+		(at 195.58 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "58c40f40-81fd-4c78-9391-52fed248fa41")
 	)
 	(junction
-		(at 232.41 107.95)
+		(at 232.41 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b253aa4-019f-42bb-9db8-50dc5214f786")
@@ -2098,13 +2098,13 @@
 		(uuid "6ca94c4c-e5ef-40e4-891f-bb1e36572c00")
 	)
 	(junction
-		(at 182.88 107.95)
+		(at 182.88 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "74b1ad7c-bb6c-4bad-9548-1b5ae8e64cb9")
 	)
 	(junction
-		(at 219.71 120.65)
+		(at 219.71 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8253f386-52c9-4bf8-ac1d-d6478a704e79")
@@ -2140,7 +2140,7 @@
 		(uuid "a4b40052-4450-4117-9370-17f8345d3ae4")
 	)
 	(junction
-		(at 195.58 120.65)
+		(at 195.58 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aa53044d-5888-40d4-8a99-8b95ddd78707")
@@ -2164,13 +2164,13 @@
 		(uuid "cc31c60a-b2c1-46da-86d9-0faaa279d775")
 	)
 	(junction
-		(at 208.28 120.65)
+		(at 208.28 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cebb94c8-b8d0-4089-907b-6f9d1709eec6")
 	)
 	(junction
-		(at 245.11 107.95)
+		(at 245.11 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cf0c1965-e451-42f6-a3fb-65fbedaf2d0a")
@@ -2182,7 +2182,7 @@
 		(uuid "d8df6cfd-1415-42cb-b1e8-28fe6de5ceab")
 	)
 	(junction
-		(at 208.28 107.95)
+		(at 208.28 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "da2c57bc-13ab-419b-9b08-ab1ee0f55da7")
@@ -2194,13 +2194,13 @@
 		(uuid "e9d7c9cc-3b7d-4b34-913d-f7401f98c3d1")
 	)
 	(junction
-		(at 245.11 120.65)
+		(at 245.11 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eb19b34b-c6d4-4429-baa4-2276bb4d32e6")
 	)
 	(junction
-		(at 219.71 107.95)
+		(at 219.71 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f102ef59-c99f-46de-a3d2-493b687371bb")
@@ -2237,7 +2237,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 107.95) (xy 245.11 110.49)
+			(xy 245.11 109.22) (xy 245.11 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2397,7 +2397,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 107.95) (xy 195.58 107.95)
+			(xy 182.88 109.22) (xy 195.58 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2487,7 +2487,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 120.65) (xy 219.71 120.65)
+			(xy 208.28 121.92) (xy 219.71 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2497,7 +2497,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 120.65) (xy 232.41 120.65)
+			(xy 219.71 121.92) (xy 232.41 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2547,7 +2547,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 127) (xy 245.11 120.65)
+			(xy 245.11 128.27) (xy 245.11 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2597,7 +2597,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 118.11) (xy 208.28 120.65)
+			(xy 208.28 119.38) (xy 208.28 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2647,16 +2647,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 107.95) (xy 137.16 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "576530dc-fa95-4042-bd8f-da6dcd0e1a65")
-	)
-	(wire
-		(pts
 			(xy 149.86 137.16) (xy 149.86 119.38)
 		)
 		(stroke
@@ -2667,7 +2657,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 118.11) (xy 219.71 120.65)
+			(xy 219.71 119.38) (xy 219.71 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2687,7 +2677,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 107.95) (xy 182.88 107.95)
+			(xy 137.16 109.22) (xy 182.88 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2727,7 +2717,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 107.95) (xy 219.71 110.49)
+			(xy 219.71 109.22) (xy 219.71 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2837,7 +2827,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 118.11) (xy 245.11 120.65)
+			(xy 245.11 119.38) (xy 245.11 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2917,7 +2907,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 107.95) (xy 245.11 107.95)
+			(xy 250.19 109.22) (xy 245.11 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2947,7 +2937,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 107.95) (xy 208.28 107.95)
+			(xy 195.58 109.22) (xy 208.28 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2957,7 +2947,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 107.95) (xy 232.41 110.49)
+			(xy 232.41 109.22) (xy 232.41 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2967,7 +2957,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 118.11) (xy 232.41 120.65)
+			(xy 232.41 119.38) (xy 232.41 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3007,7 +2997,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 118.11) (xy 195.58 120.65)
+			(xy 195.58 119.38) (xy 195.58 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3097,7 +3087,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 107.95) (xy 232.41 107.95)
+			(xy 219.71 109.22) (xy 232.41 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3107,7 +3097,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 120.65) (xy 208.28 120.65)
+			(xy 195.58 121.92) (xy 208.28 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3117,7 +3107,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 110.49) (xy 195.58 107.95)
+			(xy 195.58 111.76) (xy 195.58 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3127,7 +3117,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 120.65) (xy 245.11 120.65)
+			(xy 232.41 121.92) (xy 245.11 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3147,7 +3137,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 107.95) (xy 245.11 107.95)
+			(xy 232.41 109.22) (xy 245.11 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3157,7 +3147,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 110.49) (xy 182.88 107.95)
+			(xy 182.88 111.76) (xy 182.88 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3207,7 +3197,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 107.95) (xy 219.71 107.95)
+			(xy 208.28 109.22) (xy 219.71 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3297,7 +3287,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 120.65) (xy 195.58 120.65)
+			(xy 182.88 121.92) (xy 195.58 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3417,7 +3407,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 107.95) (xy 208.28 110.49)
+			(xy 208.28 109.22) (xy 208.28 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3437,7 +3427,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 118.11) (xy 182.88 120.65)
+			(xy 182.88 119.38) (xy 182.88 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3671,7 +3661,7 @@
 	)
 	(global_label "CHG_SYS"
 		(shape output)
-		(at 250.19 107.95 0)
+		(at 250.19 109.22 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3681,7 +3671,7 @@
 		)
 		(uuid "3c57e26c-0f93-4a1e-b287-51249a885136")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 261.5209 107.95 0)
+			(at 261.5209 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4706,7 +4696,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 219.71 114.3 0)
+		(at 219.71 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4717,7 +4707,7 @@
 		(fields_autoplaced yes)
 		(uuid "223b8e40-81e9-4fb1-8ac0-5ab631d717a0")
 		(property "Reference" "C9"
-			(at 223.52 113.03 0)
+			(at 223.52 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4728,7 +4718,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 223.52 115.57 0)
+			(at 223.52 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4739,7 +4729,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_reference:C1206"
-			(at 220.98 118.11 0)
+			(at 220.98 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4750,7 +4740,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 114.3 0)
+			(at 219.71 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4761,7 +4751,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 219.71 114.3 0)
+			(at 219.71 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4772,7 +4762,7 @@
 			)
 		)
 		(property "Candidate_MPN" "CL31B106KAHNNNE"
-			(at 219.71 114.3 0)
+			(at 219.71 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4783,7 +4773,7 @@
 			)
 		)
 		(property "Candidate_LCSC" "C14860"
-			(at 219.71 114.3 0)
+			(at 219.71 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4810,7 +4800,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 245.11 127 0)
+		(at 245.11 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4821,7 +4811,7 @@
 		(fields_autoplaced yes)
 		(uuid "2315f197-9278-4d52-be4a-92cd096ccf79")
 		(property "Reference" "#PWR04"
-			(at 245.11 133.35 0)
+			(at 245.11 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4832,7 +4822,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 247.65 128.27 0)
+			(at 247.65 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4843,7 +4833,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 245.11 127 0)
+			(at 245.11 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4854,7 +4844,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 127 0)
+			(at 245.11 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4865,7 +4855,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 245.11 127 0)
+			(at 245.11 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5787,7 +5777,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 182.88 114.3 180)
+		(at 182.88 115.57 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5798,7 +5788,7 @@
 		(fields_autoplaced yes)
 		(uuid "89095bb3-f5b6-4e34-8200-cc1fa3a33603")
 		(property "Reference" "C6"
-			(at 186.69 113.03 0)
+			(at 186.69 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5809,7 +5799,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 186.69 115.57 0)
+			(at 186.69 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5820,7 +5810,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_reference:C0603"
-			(at 181.61 110.49 0)
+			(at 181.61 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5831,7 +5821,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 114.3 0)
+			(at 182.88 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5842,7 +5832,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 182.88 114.3 0)
+			(at 182.88 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5853,7 +5843,7 @@
 			)
 		)
 		(property "Candidate_MPN" "C0603X104K050T"
-			(at 182.88 114.3 0)
+			(at 182.88 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5864,7 +5854,7 @@
 			)
 		)
 		(property "Candidate_LCSC" "C187860"
-			(at 182.88 114.3 0)
+			(at 182.88 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6628,7 +6618,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 232.41 114.3 0)
+		(at 232.41 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6639,7 +6629,7 @@
 		(fields_autoplaced yes)
 		(uuid "b5673046-e13e-4819-959b-fa7e00364b14")
 		(property "Reference" "C10"
-			(at 236.22 113.03 0)
+			(at 236.22 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6650,7 +6640,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 236.22 115.57 0)
+			(at 236.22 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6661,7 +6651,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_reference:C1206"
-			(at 233.68 118.11 0)
+			(at 233.68 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6672,7 +6662,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 114.3 0)
+			(at 232.41 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6683,7 +6673,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 232.41 114.3 0)
+			(at 232.41 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6694,7 +6684,7 @@
 			)
 		)
 		(property "Candidate_MPN" "CL31B106KAHNNNE"
-			(at 232.41 114.3 0)
+			(at 232.41 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6705,7 +6695,7 @@
 			)
 		)
 		(property "Candidate_LCSC" "C14860"
-			(at 232.41 114.3 0)
+			(at 232.41 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7335,7 +7325,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 245.11 114.3 0)
+		(at 245.11 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7346,7 +7336,7 @@
 		(fields_autoplaced yes)
 		(uuid "d1c8161d-f4fc-4656-ae94-aa0276b5148c")
 		(property "Reference" "C11"
-			(at 248.92 113.03 0)
+			(at 248.92 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7357,7 +7347,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 248.92 115.57 0)
+			(at 248.92 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7368,7 +7358,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_reference:C1206"
-			(at 246.38 118.11 0)
+			(at 246.38 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7379,7 +7369,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 114.3 0)
+			(at 245.11 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7390,7 +7380,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 245.11 114.3 0)
+			(at 245.11 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7401,7 +7391,7 @@
 			)
 		)
 		(property "Candidate_MPN" "CL31B106KAHNNNE"
-			(at 245.11 114.3 0)
+			(at 245.11 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7412,7 +7402,7 @@
 			)
 		)
 		(property "Candidate_LCSC" "C14860"
-			(at 245.11 114.3 0)
+			(at 245.11 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7439,7 +7429,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 195.58 114.3 0)
+		(at 195.58 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7450,7 +7440,7 @@
 		(fields_autoplaced yes)
 		(uuid "d59cbac1-9bdc-439d-a8ea-4c08abbdddf8")
 		(property "Reference" "C7"
-			(at 199.39 113.03 0)
+			(at 199.39 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7461,7 +7451,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 199.39 115.57 0)
+			(at 199.39 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7472,7 +7462,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_reference:C1206"
-			(at 196.85 118.11 0)
+			(at 196.85 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7483,7 +7473,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 114.3 0)
+			(at 195.58 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7494,7 +7484,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 195.58 114.3 0)
+			(at 195.58 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7505,7 +7495,7 @@
 			)
 		)
 		(property "Candidate_MPN" "CL31B106KAHNNNE"
-			(at 195.58 114.3 0)
+			(at 195.58 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7516,7 +7506,7 @@
 			)
 		)
 		(property "Candidate_LCSC" "C14860"
-			(at 195.58 114.3 0)
+			(at 195.58 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8347,7 +8337,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 208.28 114.3 0)
+		(at 208.28 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8358,7 +8348,7 @@
 		(fields_autoplaced yes)
 		(uuid "fca80abc-2ede-4ac5-9dbe-e904b4ee920d")
 		(property "Reference" "C8"
-			(at 212.09 113.03 0)
+			(at 212.09 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8369,7 +8359,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 212.09 115.57 0)
+			(at 212.09 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8380,7 +8370,7 @@
 			)
 		)
 		(property "Footprint" "lcsc_reference:C1206"
-			(at 209.55 118.11 0)
+			(at 209.55 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8391,7 +8381,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 114.3 0)
+			(at 208.28 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8402,7 +8392,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 208.28 114.3 0)
+			(at 208.28 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8413,7 +8403,7 @@
 			)
 		)
 		(property "Candidate_MPN" "CL31B106KAHNNNE"
-			(at 208.28 114.3 0)
+			(at 208.28 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8424,7 +8414,7 @@
 			)
 		)
 		(property "Candidate_LCSC" "C14860"
-			(at 208.28 114.3 0)
+			(at 208.28 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
