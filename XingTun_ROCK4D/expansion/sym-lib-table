@@ -1,0 +1,4 @@
+(sym_lib_table
+  (lib (name "split_expansion-import-syms") (type "KiCad") (uri "${KIPRJMOD}/split_expansion-import-syms.kicad_sym") (options "") (descr "Migration review"))
+  (lib (name "HardwareDesign_Shared") (type "KiCad") (uri "${KIPRJMOD}/../../libraries/symbols/HardwareDesign_Shared.kicad_sym") (options "") (descr "Hardware Design shared library"))
+)

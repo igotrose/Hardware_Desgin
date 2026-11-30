@@ -248,7 +248,7 @@
 		(uuid "0c79b64b-aeaa-4167-9634-74801e5ddd88")
 	 (solder_mask_margin 0.0508))
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../../../libraries/3dmodels/HardwareDesign_Shared.3dshapes/R0603.step"
+	(model "${KIPRJMOD}/../../libraries/3dmodels/HardwareDesign_Shared.3dshapes/R0603.step"
 		(offset (xyz 0 0 0))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

@@ -3,8 +3,8 @@
 KiCad hardware project for the ROCK 4D expansion board and power board.
 
 ## Project entry points
-- [Expansion review draft](../../hardware/expansion/expansion-v3.kicad_pro)
-- [Power review draft](../../hardware/power/power-v3.kicad_pro)
+- [Expansion review draft](../../expansion/expansion-v3.kicad_pro)
+- [Power review draft](../../power/power-v3.kicad_pro)
 - [Component datasheets](../../docs/README.md)
 
 ## Status

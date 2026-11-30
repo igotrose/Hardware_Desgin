@@ -6,8 +6,8 @@
 
 **已建立两板转换审核草稿；尚未完成核对，不可用于生产。**
 
-- [扩展板 KiCad 工程](hardware/expansion/expansion-v3.kicad_pro)
-- [电源板 KiCad 工程](hardware/power/power-v3.kicad_pro)
+- [扩展板 KiCad 工程](expansion/expansion-v3.kicad_pro)
+- [电源板 KiCad 工程](power/power-v3.kicad_pro)
 - 电源板现有 PD 输入、充电与电池原理图。12V 输出页已建立，升降压和硬开关电路待绘制，PCB 尚待同步。
 - 审核草稿已通过 KiCad 10 命令行读取；原理图、封装、PCB 和规则仍需复核。扩展板 84 个、供电板 12 个源 STEP 模型已接入并完成坐标比对。
 - 已修复导入导致的批注和部分网络问题；迁移初版记录的 DRC 为扩展板 652 项、供电板 39 项，扩展板另有 1 项未连接。ERC 和设计规则仍需审核。
@@ -44,7 +44,7 @@
 
 ## KiCad 和资料库目录
 
-工程与项目专用库位于 [hardware](hardware/)，设计资料位于 [hardware_library](hardware_library/README.md)。克隆后可直接打开对应板目录里的工程文件。
+工程与板级专用库分别位于 [扩展板](expansion/)和[电源板](power/)目录，设计资料位于 [hardware_library](hardware_library/README.md)。克隆后可直接打开对应板目录里的工程文件。
 
 跨项目使用的符号、封装和 3D 模型见[仓库公用 KiCad 库](../libraries/README.md)。
 
