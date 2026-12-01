@@ -2,18 +2,21 @@
 
 主控平台为乐鑫 ESP32-C6，板卡为 Olimex 的 ESP32-C6-DevKit-Lipo Rev.B。ESP32-C6 于 2023 年 1 月上市，本次选用的 Rev.B 板图日期为 2025-10-17。板上使用 ESP32-C6-MINI-1-N4 模组，练习范围为模组载板。基板为 1.6 mm 双层板，板框中心线尺寸 25.40 × 44.45 mm。当前状态为学习参考，制造审核待完成。[乐鑫芯片上市公告](https://www.espressif.com/en/news/ESP32-C6_Available)
 
-[打开中文 Layout 手册（13 页）](tutorial/ESP32-C6-Layout-Handbook.pdf) · [下载未布线练习包](tutorial/ESP32-C6-Layout-Practice.zip)
+[打开中文 Layout 手册（15 页）](tutorial/ESP32-C6-Layout-Handbook.pdf) · [下载未布线练习包](tutorial/ESP32-C6-Layout-Practice.zip)
 
 ## 做第一遍练习
 
-把练习 ZIP 解压到新目录，在 KiCad 10 打开其中的工程。保留原版摆件，按手册第 2 页将稳压器 U2 的 3 号焊盘连接到电感 L1 的 1 号焊盘；原版的这条线在顶层，中心线总长约 1.97 mm。另开[已布线参考工程](upstream/ESP32-C6-DevKit-Lipo_Rev_B.kicad_pro)，查看该网络的实际拐点和线宽。
+把练习 ZIP 解压到一个新文件夹。将 `board-outline-start/ESP32-C6-DevKit-Lipo_Rev_B.kicad_pcb` 复制到这个新文件夹根目录，覆盖刚解压的同名 PCB，然后用 KiCad 10 打开根目录的工程。按第 2–3 页在空白 Edge.Cuts 层画出 25.40 × 44.45 mm 的闭合板框，用 DRC 和 3D 视图检查轮廓、天线及接口位置。[板框重建的检查记录](checks/board-outline.md)
+
+只练布线时，可以直接使用新解压的根目录工程，从第 5 页开始。另开[已布线参考工程](upstream/ESP32-C6-DevKit-Lipo_Rev_B.kicad_pro)核对元件位置与铜线走向。
 
 | 页码 | 练习内容 |
 | --- | --- |
-| 1–3 | 工程入口、第一根铜线、模组天线伸出板边的摆法 |
-| 4–5 | 3.3 V 开关电源与模组去耦、原生 USB 与 CH340X 串口桥 |
-| 6–8 | 用户按键与指示灯、扩展接口、换层回流、DRC 验收 |
-| 9–13 | 从原理图导出的完整网络表，76 个网络与 270 个端点 |
+| 1–3 | 从空白 Edge.Cuts 画板框，量尺寸，检查闭合、孔位与接口对位 |
+| 4–5 | 摆放模组与接口，完成第一条短线 |
+| 6–7 | 3.3 V 开关电源与去耦、两组 USB-C 数据线 |
+| 8–10 | 用户按键与指示灯、换层回流、DRC 验收 |
+| 11–15 | 全板 76 个网络与 270 个端点的对照表 |
 
 ## 原版与练习版
 
