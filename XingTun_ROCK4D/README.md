@@ -47,9 +47,11 @@ KiCad 10.0.8 独立副本中，原理图 ERC 为 0 错误、11 项警告。PCB �
 
 ## 拓展板走线审阅
 
-[打开拓展板 PCB](expansion/expansion-v3.kicad_pcb)。CN4、CN5 由 F1 后的高压舵机支路供电，CN6、CN7 由 L2 后的 6 V 支路供电。已调整 CN6、CN7 的位置，将每对插座之间的电源、地和数据线拉直。四个 JST PH 插座的 12 个通孔按厂家尺寸改为标称 Ø0.75 mm。CN1 与 CN10、CN1 与 L2 的两处装配间距仍待调整。[舵机接口检查记录](expansion/migration_review/README.md#四个舵机接口的安装间距与回流) · [JST PH 通孔与额定值](https://www.jst-mfg.com/product/pdf/eng/ePH.pdf#page=1)
+[打开拓展板 PCB](expansion/expansion-v3.kicad_pcb)。CN4、CN5 由 F1 后的高压舵机支路供电，CN6、CN7 由 L2 后的 6 V 支路供电。已调整 CN6、CN7 的位置，将每对插座之间的电源、地和数据线拉直。四个 JST PH 插座的 12 个通孔按厂家尺寸改为标称 Ø0.75 mm。CN1 保留原安装位置，CN10 和 L2 各自向外移 0.55 mm，CN1 两侧的庭院净距约为 0.21 mm 和 0.23 mm。[舵机接口检查记录](expansion/migration_review/README.md#四个舵机接口的安装间距与回流) · [JST PH 通孔与额定值](https://www.jst-mfg.com/product/pdf/eng/ePH.pdf#page=1)
 
-工作板保存为未铺铜状态，保留原有铜区边界。此状态下 DRC 有 122 项未连接，全部在 GND 网络。独立副本回填后保存并重新打开，DRC 为上述 2 处装配间距错误、0 警告、0 未连接，原理图与 PCB 一致性差异为 0。原理图 ERC 为 0 错误、6 警告。
+L2 至两个 6 V 舵机座的供电线依次经过 C26、C27 的正端焊盘。ROCK 5 V 稳压器的输入支路经过 C29、C3、C11 的正端焊盘。逐个扣除这些焊盘的铜，分别验证了两路供电的走线。[电容与信号线检查记录](expansion/migration_review/README.md#cn1-周围的装配间距与供电走线)
+
+工作板保存为未铺铜状态，保留原有铜区边界。此状态下 DRC 有 122 项未连接，全部在 GND 网络。独立副本回填后保存并重新打开，按当前工程规则检查，DRC 为 0 错误、0 警告、0 未连接，原理图与 PCB 一致性差异为 0。原理图 ERC 为 0 错误、6 警告。
 
 ## 布线基线与拓展板
 
