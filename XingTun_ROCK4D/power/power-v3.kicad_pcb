@@ -5792,7 +5792,7 @@
 	(footprint "lcsc_reference:C0603"
 		(layer "F.Cu")
 		(uuid "6ab95c9c-bdfe-4308-adde-d8227bb6f0d8")
-		(at 109.4 101.84 180)
+		(at 109.68 101.68 180)
 		(property "Reference" "C20"
 			(at 0 0 180)
 			(layer "F.SilkS")
@@ -12655,11 +12655,11 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "1724adfe-7f06-4e84-ac36-ab6a6198bee3")
-		(at 107.465 102.435079)
+		(at 121.0154 114.78 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R19"
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "5aeebc29-2265-42be-9132-04a88b7a208c")
@@ -12672,7 +12672,7 @@
 			)
 		)
 		(property "Value" "TBD"
-			(at 0 -1.43 180)
+			(at 0 -1.43 270)
 			(layer "B.Fab")
 			(uuid "f205eb79-46a9-4cc7-abc1-871896620e3b")
 			(effects
@@ -12684,7 +12684,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 180)
+			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "09cc1148-12a6-4d07-85f0-cb1d26f341db")
@@ -12696,7 +12696,7 @@
 			)
 		)
 		(property "Description" "环路补偿电阻，阻值待按有效输出电容和负载范围核定"
-			(at 0 0 180)
+			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "1be45954-ffe1-4023-8c8d-2b3279b22aba")
@@ -12708,7 +12708,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
+			(at 0 0 270)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "2435b0b8-d858-412e-9c13-8c2a551ad007")
@@ -12768,7 +12768,7 @@
 			(uuid "79e2b53d-e0ed-4ee5-9ff5-cca47116579e")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 270)
 			(layer "B.Fab")
 			(uuid "1ba28328-6914-42cd-bf0d-2e9d9f59a10f")
 			(effects
@@ -12780,7 +12780,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
+			(at -0.825 0 90)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -12789,7 +12789,7 @@
 			(uuid "a05223e1-03ef-4ca1-a30d-de6d2c4a1c22")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
+			(at 0.825 0 90)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -14200,10 +14200,10 @@
 	(footprint "lcsc_reference:C1206"
 		(layer "B.Cu")
 		(uuid "35db2654-ee34-43d5-9138-cfcd04434719")
-		(at 111.735 102.275)
+		(at 107.99 102.6 180)
 		(descr "10uF (106) ±10% 25V")
 		(property "Reference" "C28"
-			(at 2.7 2.1 0)
+			(at 2.7 2.1 180)
 			(layer "B.SilkS")
 			(uuid "2d4a275b-0f36-4e36-bd43-74e61f7fcf15")
 			(effects
@@ -14215,7 +14215,7 @@
 			)
 		)
 		(property "Value" "4.7µF"
-			(at 0 -4 180)
+			(at 0 -4 0)
 			(layer "B.Fab")
 			(uuid "3214ac29-1186-4011-8ad7-0a9bd3642afc")
 			(effects
@@ -14227,7 +14227,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "9c0c4d5a-1c74-4fee-8e8b-113e4f294ee1")
@@ -14239,7 +14239,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "4fd23b53-450f-4a50-94ec-30d87a53b548")
@@ -14251,7 +14251,7 @@
 			)
 		)
 		(property "Candidate_MPN" "CL31B475KBHNNNE"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "124f102a-1593-4a85-ad48-93c0cb1864dc")
@@ -14264,7 +14264,7 @@
 			)
 		)
 		(property "Candidate_LCSC" "C51205"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "8d0e3e7f-919f-4d61-9022-5420c8ddffbd")
@@ -14282,44 +14282,14 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -2.56 -0.94)
-			(end -2.56 0.94)
+			(start 2.56 -0.94)
+			(end 2.56 0.94)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "f1fae71b-17d1-484f-aa86-46f7211eb30d")
-		)
-		(fp_line
-			(start -2.41 1.09)
-			(end -0.93 1.09)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "18543284-38d0-43d4-ba10-f502a0da88db")
-		)
-		(fp_line
-			(start -0.93 -1.09)
-			(end -2.41 -1.09)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "1d15784f-adbb-43dc-846a-8e301a4acd17")
-		)
-		(fp_line
-			(start 0.93 -1.09)
-			(end 2.41 -1.09)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "88dee88e-5b93-405d-a595-dc4e85281434")
+			(uuid "cb88c482-7c0d-4eb9-a2c4-f7bc79170a86")
 		)
 		(fp_line
 			(start 2.41 1.09)
@@ -14332,36 +14302,55 @@
 			(uuid "39f0a44c-c566-4e34-a0cf-e7a6f039d466")
 		)
 		(fp_line
-			(start 2.56 -0.94)
-			(end 2.56 0.94)
+			(start 0.93 -1.09)
+			(end 2.41 -1.09)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "cb88c482-7c0d-4eb9-a2c4-f7bc79170a86")
+			(uuid "88dee88e-5b93-405d-a595-dc4e85281434")
 		)
-		(fp_arc
-			(start -2.56 -0.94)
-			(mid -2.516066 -1.046066)
+		(fp_line
+			(start -0.93 -1.09)
 			(end -2.41 -1.09)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "b78f9ea9-704a-4fb3-8b32-6c651b4cbc10")
+			(uuid "1d15784f-adbb-43dc-846a-8e301a4acd17")
 		)
-		(fp_arc
+		(fp_line
 			(start -2.41 1.09)
-			(mid -2.516066 1.046066)
+			(end -0.93 1.09)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "18543284-38d0-43d4-ba10-f502a0da88db")
+		)
+		(fp_line
+			(start -2.56 -0.94)
 			(end -2.56 0.94)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "de749532-fc50-4e9e-98e0-c146788ad3e8")
+			(uuid "f1fae71b-17d1-484f-aa86-46f7211eb30d")
+		)
+		(fp_arc
+			(start 2.56 0.94)
+			(mid 2.516066 1.046066)
+			(end 2.41 1.09)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "d6993fc6-4095-463d-8bad-d0a821cd7624")
 		)
 		(fp_arc
 			(start 2.41 -1.09)
@@ -14375,15 +14364,26 @@
 			(uuid "7aec3827-8f47-4f66-924c-4e067d14edbe")
 		)
 		(fp_arc
-			(start 2.56 0.94)
-			(mid 2.516066 1.046066)
-			(end 2.41 1.09)
+			(start -2.41 1.09)
+			(mid -2.516066 1.046066)
+			(end -2.56 0.94)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "d6993fc6-4095-463d-8bad-d0a821cd7624")
+			(uuid "de749532-fc50-4e9e-98e0-c146788ad3e8")
+		)
+		(fp_arc
+			(start -2.56 -0.94)
+			(mid -2.516066 -1.046066)
+			(end -2.41 -1.09)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "b78f9ea9-704a-4fb3-8b32-6c651b4cbc10")
 		)
 		(fp_circle
 			(center -1.6 -0.8)
@@ -14408,7 +14408,7 @@
 			(uuid "3e15e59e-7151-4698-a7ea-c726c2be9689")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "7b03fab4-7eef-4d5e-8fef-4febc0833bfa")
 			(effects
@@ -14420,7 +14420,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -1.59 0)
+			(at -1.59 0 180)
 			(size 1.485 1.728)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "/Type-C 与 PD 输入/USB_VBUS")
@@ -14428,7 +14428,7 @@
 			(uuid "a9a7394b-89bf-4194-8a37-04927f6225e6")
 		)
 		(pad "2" smd rect
-			(at 1.59 0)
+			(at 1.59 0 180)
 			(size 1.485 1.728)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
@@ -21791,9 +21791,9 @@
 	(footprint "lcsc_reference:R0603"
 		(layer "B.Cu")
 		(uuid "ca6ced01-2a30-4620-b239-0b0a7c1c9e2e")
-		(at 121.0154 114.78 90)
+		(at 113.1 101.97)
 		(property "Reference" "R5"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "84a5e127-d032-43f6-9f87-c9ca67126f24")
@@ -21806,7 +21806,7 @@
 			)
 		)
 		(property "Value" "2.2kΩ"
-			(at 0 -4 270)
+			(at 0 -4 180)
 			(layer "B.Fab")
 			(uuid "def57e3e-9e44-4547-82b9-41d9129ca2b1")
 			(effects
@@ -21818,7 +21818,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "dd7b4098-f79e-4333-9c33-5bd9e02a376f")
@@ -21830,7 +21830,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "0951e98f-7c71-4c27-8795-0cceef199b6d")
@@ -21842,7 +21842,7 @@
 			)
 		)
 		(property "Candidate_MPN" "0603WAF2201T5E"
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2f27b2fe-1463-4fa6-8518-ed0baa68e7e5")
@@ -21855,7 +21855,7 @@
 			)
 		)
 		(property "Candidate_LCSC" "C4190"
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "414bbc74-9435-4cbd-902a-81195826263d")
@@ -21873,24 +21873,24 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 1.39 -0.66)
-			(end 1.39 0.66)
+			(start -1.39 -0.66)
+			(end -1.39 0.66)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "5ea101a4-1219-44ad-b642-d2f6134c2f2d")
+			(uuid "1dde09df-635e-43f1-8b3d-a85c3c1dd69a")
 		)
 		(fp_line
-			(start 0.43 -0.66)
-			(end 1.39 -0.66)
+			(start -1.39 0.66)
+			(end -0.43 0.66)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "76331bb7-a761-4e17-acd4-912a8f6761f0")
+			(uuid "233d3a64-c99d-4fb2-adda-e9e07856bba4")
 		)
 		(fp_line
 			(start -0.43 -0.66)
@@ -21903,14 +21903,24 @@
 			(uuid "7c69fef9-19ca-4a04-a9c4-ab9a252e53fa")
 		)
 		(fp_line
-			(start -1.39 -0.66)
-			(end -1.39 0.66)
+			(start 0.43 -0.66)
+			(end 1.39 -0.66)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "1dde09df-635e-43f1-8b3d-a85c3c1dd69a")
+			(uuid "76331bb7-a761-4e17-acd4-912a8f6761f0")
+		)
+		(fp_line
+			(start 1.39 -0.66)
+			(end 1.39 0.66)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "5ea101a4-1219-44ad-b642-d2f6134c2f2d")
 		)
 		(fp_line
 			(start 1.39 0.66)
@@ -21921,16 +21931,6 @@
 			)
 			(layer "B.SilkS")
 			(uuid "fb7e7e42-55d5-4a81-9eda-675d5156f470")
-		)
-		(fp_line
-			(start -1.39 0.66)
-			(end -0.43 0.66)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "233d3a64-c99d-4fb2-adda-e9e07856bba4")
 		)
 		(fp_circle
 			(center -0.8 -0.4)
@@ -21955,7 +21955,7 @@
 			(uuid "88c076cf-55c6-4bf1-a5ec-36e1fb9d31fd")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0 180)
 			(layer "B.Fab")
 			(uuid "ad2e5002-f344-4b69-92da-1e99eb493f13")
 			(effects
@@ -21967,7 +21967,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.75 0 90)
+			(at -0.75 0)
 			(size 0.806 0.864)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "PD_I2C_SDA")
@@ -21975,7 +21975,7 @@
 			(uuid "cb8215d1-6199-41f9-90d0-f370d88b46bf")
 		)
 		(pad "2" smd rect
-			(at 0.75 0 90)
+			(at 0.75 0)
 			(size 0.806 0.864)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "/Type-C 与 PD 输入/PD_LDO_3V3")
@@ -25348,22 +25348,6 @@
 		(net "/Type-C 与 PD 输入/USB_CC1")
 		(uuid "516c453d-408b-4b48-9ac3-3c3ce55a5357")
 	)
-	(segment
-		(start 110.1 101.6)
-		(end 110.67 101.03)
-		(width 0.26)
-		(layer "F.Cu")
-		(net "/Type-C 与 PD 输入/USB_CC2")
-		(uuid "f6b03496-6dc6-4854-86d7-70c7eac2fe6b")
-	)
-	(segment
-		(start 110.67 101.03)
-		(end 111.22 101.03)
-		(width 0.26)
-		(layer "F.Cu")
-		(net "/Type-C 与 PD 输入/USB_CC2")
-		(uuid "8fb1cf7f-8f80-412d-87a3-6169150dccb3")
-	)
 	(via
 		(at 111.22 101.03)
 		(size 0.55)
@@ -25469,22 +25453,6 @@
 		(uuid "e895cf84-5b7d-4ad1-8f91-bf0cd74159b6")
 	)
 	(segment
-		(start 113.325 102.335)
-		(end 113.59 102.6)
-		(width 0.45)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "ce6f121b-3d33-411e-9296-14a113fafc57")
-	)
-	(segment
-		(start 113.59 102.6)
-		(end 115.18 102.6)
-		(width 0.45)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "97cfc1fd-f0e7-40cf-97a3-78fd1b79c4cf")
-	)
-	(segment
 		(start 117.1 107.355)
 		(end 117.1 107.0)
 		(width 0.39)
@@ -25565,38 +25533,6 @@
 		(uuid "57ea64ef-55ed-4abc-a968-0d8063dcd502")
 	)
 	(segment
-		(start 115.18 102.6)
-		(end 114.52 103.26)
-		(width 0.6)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "0373125b-2137-4a30-be54-0d07d198d41d")
-	)
-	(segment
-		(start 114.52 103.26)
-		(end 113.45 103.26)
-		(width 0.6)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "0467a695-4a99-451b-95e2-6e8f5e8e988f")
-	)
-	(segment
-		(start 113.45 103.26)
-		(end 113.45 105.78)
-		(width 0.6)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "69197d6d-7f80-4f1c-8748-23f5276da0d5")
-	)
-	(segment
-		(start 113.45 105.78)
-		(end 114.45 106.78)
-		(width 0.6)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "2be73a06-444c-47d7-9ec7-3ba9338b5eca")
-	)
-	(segment
 		(start 114.45 106.78)
 		(end 115.18 106.78)
 		(width 0.6)
@@ -25606,7 +25542,7 @@
 	)
 	(segment
 		(start 116.34 104.31)
-		(end 113.51 104.31)
+		(end 114.76 104.31)
 		(width 1.1)
 		(layer "F.Cu")
 		(net "/Type-C 与 PD 输入/USB_VBUS")
@@ -25627,30 +25563,6 @@
 		(layer "F.Cu")
 		(net "/Type-C 与 PD 输入/USB_VBUS")
 		(uuid "50497d43-d996-4637-b01b-db9ddd569302")
-	)
-	(segment
-		(start 110.16 102.99)
-		(end 110.16 102.62)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/Type-C 与 PD 输入/USB_CC2")
-		(uuid "adfb0a1b-2ea5-42aa-bc1b-de229895fa35")
-	)
-	(segment
-		(start 110.16 102.62)
-		(end 110.16 101.9)
-		(width 0.26)
-		(layer "F.Cu")
-		(net "/Type-C 与 PD 输入/USB_CC2")
-		(uuid "e96ae4e2-f7d5-4254-8c71-c8ba9451080c")
-	)
-	(segment
-		(start 110.16 101.9)
-		(end 110.1 101.84)
-		(width 0.26)
-		(layer "F.Cu")
-		(net "/Type-C 与 PD 输入/USB_CC2")
-		(uuid "442224f0-106b-499f-b63c-c81ed3b58030")
 	)
 	(segment
 		(start 110.56 102.99)
@@ -25691,30 +25603,6 @@
 		(layer "F.Cu")
 		(net "/Type-C 与 PD 输入/USB_CC1")
 		(uuid "c005b56a-d59c-4def-b5e9-04eed918c773")
-	)
-	(segment
-		(start 108.7 101.84)
-		(end 107.7 101.84)
-		(width 0.32)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "096839a2-ab6f-4ccf-bcf5-3a2f3702018b")
-	)
-	(segment
-		(start 107.7 101.84)
-		(end 106.96 102.58)
-		(width 0.32)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "38733d38-5036-4431-be63-859c1ce8d820")
-	)
-	(segment
-		(start 106.96 102.58)
-		(end 106.96 103.23)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "8e3c931d-155c-47c7-ba2d-c9c41bb211ae")
 	)
 	(segment
 		(start 106.96 103.23)
@@ -25811,46 +25699,6 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "264c601a-895d-4548-9428-a2ebfa3b6783")
-	)
-	(segment
-		(start 108.855 105.155)
-		(end 108.855 103.9)
-		(width 0.41)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "5bf64214-7b88-437e-9785-45fdc01e377b")
-	)
-	(segment
-		(start 108.855 103.9)
-		(end 109.265 103.49)
-		(width 0.26)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "6ee26005-d448-4c5b-98c0-ce2ef5f37787")
-	)
-	(segment
-		(start 109.265 103.49)
-		(end 111.035 103.49)
-		(width 0.26)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "7b09b95b-684d-4f20-b006-3a312c69e47c")
-	)
-	(segment
-		(start 111.035 103.49)
-		(end 112.25 102.275)
-		(width 0.26)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "b780c68e-bbb8-4bac-9763-bba7972ee110")
-	)
-	(segment
-		(start 112.25 102.275)
-		(end 113.325 102.275)
-		(width 0.26)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "e994b115-81ed-4ce4-bfcc-3ed713ab8e69")
 	)
 	(segment
 		(start 113.29 105.71)
@@ -26344,4 +26192,425 @@
 (zone (net "") (layers "F&B.Cu") (uuid "11a58254-23f7-4e42-8ad1-5ed9acfd83f5") (name "M2 H2 copper clearance") (hatch edge 0.5) (connect_pads (clearance 0)) (min_thickness 0.25) (keepout (tracks not_allowed) (vias not_allowed) (pads allowed) (copperpour not_allowed) (footprints allowed)) (fill (thermal_gap 0.3) (thermal_bridge_width 0.3)) (polygon (pts (xy 138.655364 105.200000) (xy 138.633930 105.527016) (xy 138.569996 105.848436) (xy 138.464655 106.158761) (xy 138.319709 106.452682) (xy 138.137639 106.725169) (xy 137.921560 106.971560) (xy 137.675169 107.187639) (xy 137.402682 107.369709) (xy 137.108761 107.514655) (xy 136.798436 107.619996) (xy 136.477016 107.683930) (xy 136.150000 107.705364) (xy 135.822984 107.683930) (xy 135.501564 107.619996) (xy 135.191239 107.514655) (xy 134.897318 107.369709) (xy 134.624831 107.187639) (xy 134.378440 106.971560) (xy 134.162361 106.725169) (xy 133.980291 106.452682) (xy 133.835345 106.158761) (xy 133.730004 105.848436) (xy 133.666070 105.527016) (xy 133.644636 105.200000) (xy 133.666070 104.872984) (xy 133.730004 104.551564) (xy 133.835345 104.241239) (xy 133.980291 103.947318) (xy 134.162361 103.674831) (xy 134.378440 103.428440) (xy 134.624831 103.212361) (xy 134.897318 103.030291) (xy 135.191239 102.885345) (xy 135.501564 102.780004) (xy 135.822984 102.716070) (xy 136.150000 102.694636) (xy 136.477016 102.716070) (xy 136.798436 102.780004) (xy 137.108761 102.885345) (xy 137.402682 103.030291) (xy 137.675169 103.212361) (xy 137.921560 103.428440) (xy 138.137639 103.674831) (xy 138.319709 103.947318) (xy 138.464655 104.241239) (xy 138.569996 104.551564) (xy 138.633930 104.872984))))
 (zone (net "") (layers "F&B.Cu") (uuid "77f75512-8028-4200-b76c-3d114accc87a") (name "M2 H3 copper clearance") (hatch edge 0.5) (connect_pads (clearance 0)) (min_thickness 0.25) (keepout (tracks not_allowed) (vias not_allowed) (pads allowed) (copperpour not_allowed) (footprints allowed)) (fill (thermal_gap 0.3) (thermal_bridge_width 0.3)) (polygon (pts (xy 105.355364 125.350000) (xy 105.333930 125.677016) (xy 105.269996 125.998436) (xy 105.164655 126.308761) (xy 105.019709 126.602682) (xy 104.837639 126.875169) (xy 104.621560 127.121560) (xy 104.375169 127.337639) (xy 104.102682 127.519709) (xy 103.808761 127.664655) (xy 103.498436 127.769996) (xy 103.177016 127.833930) (xy 102.850000 127.855364) (xy 102.522984 127.833930) (xy 102.201564 127.769996) (xy 101.891239 127.664655) (xy 101.597318 127.519709) (xy 101.324831 127.337639) (xy 101.078440 127.121560) (xy 100.862361 126.875169) (xy 100.680291 126.602682) (xy 100.535345 126.308761) (xy 100.430004 125.998436) (xy 100.366070 125.677016) (xy 100.344636 125.350000) (xy 100.366070 125.022984) (xy 100.430004 124.701564) (xy 100.535345 124.391239) (xy 100.680291 124.097318) (xy 100.862361 123.824831) (xy 101.078440 123.578440) (xy 101.324831 123.362361) (xy 101.597318 123.180291) (xy 101.891239 123.035345) (xy 102.201564 122.930004) (xy 102.522984 122.866070) (xy 102.850000 122.844636) (xy 103.177016 122.866070) (xy 103.498436 122.930004) (xy 103.808761 123.035345) (xy 104.102682 123.180291) (xy 104.375169 123.362361) (xy 104.621560 123.578440) (xy 104.837639 123.824831) (xy 105.019709 124.097318) (xy 105.164655 124.391239) (xy 105.269996 124.701564) (xy 105.333930 125.022984))))
 (zone (net "") (layers "F&B.Cu") (uuid "6dc723ca-5c8c-4a2d-8f12-b9acd9d7129d") (name "M2 H4 copper clearance") (hatch edge 0.5) (connect_pads (clearance 0)) (min_thickness 0.25) (keepout (tracks not_allowed) (vias not_allowed) (pads allowed) (copperpour not_allowed) (footprints allowed)) (fill (thermal_gap 0.3) (thermal_bridge_width 0.3)) (polygon (pts (xy 138.655364 125.350000) (xy 138.633930 125.677016) (xy 138.569996 125.998436) (xy 138.464655 126.308761) (xy 138.319709 126.602682) (xy 138.137639 126.875169) (xy 137.921560 127.121560) (xy 137.675169 127.337639) (xy 137.402682 127.519709) (xy 137.108761 127.664655) (xy 136.798436 127.769996) (xy 136.477016 127.833930) (xy 136.150000 127.855364) (xy 135.822984 127.833930) (xy 135.501564 127.769996) (xy 135.191239 127.664655) (xy 134.897318 127.519709) (xy 134.624831 127.337639) (xy 134.378440 127.121560) (xy 134.162361 126.875169) (xy 133.980291 126.602682) (xy 133.835345 126.308761) (xy 133.730004 125.998436) (xy 133.666070 125.677016) (xy 133.644636 125.350000) (xy 133.666070 125.022984) (xy 133.730004 124.701564) (xy 133.835345 124.391239) (xy 133.980291 124.097318) (xy 134.162361 123.824831) (xy 134.378440 123.578440) (xy 134.624831 123.362361) (xy 134.897318 123.180291) (xy 135.191239 123.035345) (xy 135.501564 122.930004) (xy 135.822984 122.866070) (xy 136.150000 122.844636) (xy 136.477016 122.866070) (xy 136.798436 122.930004) (xy 137.108761 123.035345) (xy 137.402682 123.180291) (xy 137.675169 123.362361) (xy 137.921560 123.578440) (xy 138.137639 123.824831) (xy 138.319709 124.097318) (xy 138.464655 124.391239) (xy 138.569996 124.701564) (xy 138.633930 125.022984))))
+
+	(segment
+		(start 110.16 102.99)
+		(end 110.16 102.62)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_CC2")
+		(uuid "c190c025-32cd-49c5-bd66-1433820ff05e")
+	)
+
+	(segment
+		(start 110.16 102.62)
+		(end 110.16 102.0)
+		(width 0.26)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_CC2")
+		(uuid "579e77d3-f6a7-4f9d-92b7-0af4dc2c0ff5")
+	)
+
+	(segment
+		(start 110.16 102.0)
+		(end 110.38 101.78)
+		(width 0.26)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_CC2")
+		(uuid "a7c9ac6f-06cc-4a20-9c88-1b36016acbc8")
+	)
+
+	(segment
+		(start 110.42 101.55)
+		(end 110.94 101.03)
+		(width 0.26)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_CC2")
+		(uuid "9c8f67ff-38c8-4fff-9b14-15c590775bec")
+	)
+
+	(segment
+		(start 110.94 101.03)
+		(end 111.22 101.03)
+		(width 0.26)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_CC2")
+		(uuid "7f0d44d3-348e-41e9-b95d-7f4cc4e05be4")
+	)
+
+	(via
+		(at 108.09 101.47)
+		(size 0.55)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "2c3654c4-3110-43b2-b656-be3a4788edfe")
+	)
+
+	(via
+		(at 107.67 101.945)
+		(size 0.55)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "41990def-ac77-43af-bc77-315a50248cc4")
+	)
+
+	(via
+		(at 108.09 102.42)
+		(size 0.55)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "5d88a74b-900f-4115-a37b-525c8aee276e")
+	)
+
+	(segment
+		(start 108.09 101.47)
+		(end 108.09 102.42)
+		(width 0.52)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "3f011301-d1df-4b92-a575-c24084be3658")
+	)
+
+	(segment
+		(start 107.67 101.945)
+		(end 108.09 101.945)
+		(width 0.52)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "6ae77e1a-9013-4c63-b1eb-b7792c02b02d")
+	)
+
+	(segment
+		(start 108.09 101.47)
+		(end 108.09 102.42)
+		(width 0.52)
+		(layer "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "b0708aff-a3ec-4201-ab39-70cf34275123")
+	)
+
+	(segment
+		(start 107.67 101.945)
+		(end 108.09 101.945)
+		(width 0.52)
+		(layer "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "58a4f89a-bb2c-4ced-b080-e591ece5604e")
+	)
+
+	(segment
+		(start 108.09 102.42)
+		(end 108.29 102.42)
+		(width 0.38)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "9a625feb-5a7f-44ca-aa8c-53037362aeff")
+	)
+
+	(segment
+		(start 108.29 102.42)
+		(end 108.76 102.80)
+		(width 0.38)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "61e7ac98-af47-4578-8b35-cb636953e5e5")
+	)
+
+	(segment
+		(start 108.76 102.80)
+		(end 108.76 103.2)
+		(width 0.38)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "1b5f02f9-eb2a-43ec-a2d7-ba58b74e8616")
+	)
+
+	(segment
+		(start 108.09 101.945)
+		(end 108.465 101.945)
+		(width 0.7)
+		(layer "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "51e38baf-cc3b-4fcc-a4ce-2ae615ee93f4")
+	)
+
+	(segment
+		(start 108.465 101.945)
+		(end 109.02 102.5)
+		(width 0.7)
+		(layer "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "e6270e9f-a6dc-4972-b021-b9736160f0c7")
+	)
+
+	(segment
+		(start 106.4 102.6)
+		(end 106.4 103.82)
+		(width 0.74)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "246ff872-5398-41e6-93e9-b2287f83acf8")
+	)
+
+	(segment
+		(start 106.4 103.82)
+		(end 106.885 104.305)
+		(width 0.74)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "b736cbad-0096-4beb-bb6a-7ce60f7ac2dc")
+	)
+
+	(segment
+		(start 106.885 104.305)
+		(end 106.885 105.155)
+		(width 0.74)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "81d2a8a6-1dfe-4b7a-b59d-ee5c3f52f182")
+	)
+
+	(segment
+		(start 108.855 105.155)
+		(end 108.855 106.23)
+		(width 0.43)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "3b14d6b3-dd88-4ed8-a1ff-75aedc03cc76")
+	)
+
+	(segment
+		(start 108.855 106.23)
+		(end 109.58 106.955)
+		(width 0.43)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "84ec9599-0993-497f-90b7-e220cb92fe3a")
+	)
+
+	(segment
+		(start 109.58 106.955)
+		(end 112.955 106.955)
+		(width 0.43)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "d90125c6-dce3-41e2-8694-75bc0ad2fd8e")
+	)
+
+	(segment
+		(start 112.955 106.955)
+		(end 113.29 106.62)
+		(width 0.43)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "c0408a8b-277e-41ba-8244-103c1a48dae5")
+	)
+
+
+	(segment
+		(start 109.13 101.75)
+		(end 109.375 101.995)
+		(width 0.32)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "227806bf-427d-4431-a507-a082850ef4b8")
+	)
+
+	(segment
+		(start 109.375 101.995)
+		(end 109.375 102.63)
+		(width 0.32)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "21d44f5b-0ee8-46cc-9672-60397fcc022e")
+	)
+
+	(segment
+		(start 109.375 102.63)
+		(end 109.375 103.125)
+		(width 0.16)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "dba55f98-7592-4e3f-937c-81a94dbc6eb4")
+	)
+
+
+	(segment
+		(start 115.18 102.6)
+		(end 115.18 103.32)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "9c26322e-8d50-495f-8713-9d76f164c2da")
+	)
+
+	(segment
+		(start 115.18 103.32)
+		(end 113.54 104.96)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "dc2c841b-890e-44e9-ad00-e13111bd01bd")
+	)
+
+	(segment
+		(start 113.54 104.96)
+		(end 113.54 105.87)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "ff5b89c8-e550-47bd-9a94-6facbb3f9687")
+	)
+
+	(segment
+		(start 113.54 105.87)
+		(end 114.45 106.78)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "c08c3013-d7fb-4f73-b81d-85c9ea7e54da")
+	)
+
+
+	(via
+		(at 113.25 103.43)
+		(size 0.55)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "e61da727-0eba-4068-be08-a7e5daabcb30")
+	)
+
+	(via
+		(at 113.88 103.43)
+		(size 0.55)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "4f1fe8e9-fe90-4fa2-8f02-421814484db5")
+	)
+
+	(via
+		(at 114.15 102.88)
+		(size 0.55)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "cf537719-635f-424e-94d6-cf7556a58d1a")
+	)
+
+	(segment
+		(start 113.25 103.43)
+		(end 113.88 103.43)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "8fc65645-be24-4c2e-9870-689f778d2e81")
+	)
+
+	(segment
+		(start 113.88 103.43)
+		(end 114.15 103.16)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "9e8251dd-15aa-454f-bf93-2a681ae3076b")
+	)
+
+	(segment
+		(start 114.15 103.16)
+		(end 114.15 102.88)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "8f9c6fc7-0f83-4ec1-9536-4e447571824d")
+	)
+
+	(segment
+		(start 113.25 103.43)
+		(end 113.88 103.43)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "317ad50a-3966-4557-aa1b-9bffd82191e3")
+	)
+
+	(segment
+		(start 113.88 103.43)
+		(end 114.15 103.16)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "edd202d0-fecc-4f40-b856-59543042f9b9")
+	)
+
+	(segment
+		(start 114.15 103.16)
+		(end 114.15 102.88)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "ff84b070-8639-4b4e-bc1c-b18dfd1f1be2")
+	)
+
+
+	(segment
+		(start 114.76 104.31)
+		(end 113.88 103.43)
+		(width 0.64)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "8050583f-38a7-4b3f-abcc-b1885a24e4ab")
+	)
+
+
+	(segment
+		(start 113.25 103.43)
+		(end 112.84 103.02)
+		(width 0.62)
+		(layer "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "62879d78-1e7f-4552-a041-33a774805b66")
+	)
+
+	(segment
+		(start 112.84 103.02)
+		(end 110.68 103.02)
+		(width 0.62)
+		(layer "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "e116eee1-5e4e-4102-a37a-0171f2ad643f")
+	)
+
+	(segment
+		(start 110.68 103.02)
+		(end 110.24 102.58)
+		(width 0.62)
+		(layer "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "2b1ca410-64e9-4e2a-8cb7-f372e7b75ef1")
+	)
+
+	(segment
+		(start 110.24 102.58)
+		(end 110.1 102.58)
+		(width 0.62)
+		(layer "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "379bd846-158f-401c-8354-955c05e590e0")
+	)
+
+
+	(segment
+		(start 114.76 104.31)
+		(end 113.51 104.31)
+		(width 1.1)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_VBUS")
+		(uuid "b6b4965e-b023-461d-8463-1eb20551908e")
+	)
+
 )
