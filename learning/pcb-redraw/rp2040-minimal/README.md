@@ -1,25 +1,19 @@
-# 第一块临摹板 · RP2040 最小系统
+# RP2040 双层板 Layout 学习手册
 
-Raspberry Pi 的 R3-S1 参考设计把 USB 输入、3.3 V 稳压、主控、晶振和外部 Flash 放在一块双层板上。第一次练习可以只画 USB 与稳压部分，在原理图、BOM 和 PCB 三处用同一位号找到同一个器件，再逐步补全整板。
+用 Raspberry Pi 的 RP2040 最小系统板练习摆件、走线、铺铜与 DRC。先通读一页，再在未布线副本上完成这一页的过关检查。
 
-## PCB Layout 实操
+[打开学习手册（PDF，13 页）](tutorial/RP2040-KiCad-Handbook.pdf) · [下载配套 KiCad 10 未布线工程](tutorial/RP2040-Layout-Practice.zip)
 
-先打开[双层 PCB Layout 教程（PDF）](tutorial/RP2040-Layout.pdf)，解压[配套未布线练习板（KiCad 10）](tutorial/RP2040-Layout-Practice.zip)，从第 2 页开始操作。练习板保留原理图、封装、板框和六个铜区边界，适合先用原版摆位练布线，再复制一份练摆件。KiCad CLI 10.0.8 检查初始练习板得到 150 项未连接、0 项原理图一致性差异。完成布线后可与下方原版检查基线对照。
+| 页码 | 练习 |
+| --- | --- |
+| 1–3 | 按目录选择章节，打开副本，走通第一条短线，比较摆件朝向。 |
+| 4–8 | 依次处理供电与去耦、晶振、QSPI、USB、GPIO 和底层地铜。 |
+| 9–10 | 定位 DRC 问题、对照原版，并任选一个电路从 PCB 读回原理图。 |
+| 11–13 | 按网络和引脚查电源、地、关键信号和扩展接口。 |
 
-## 原理图与整板临摹
+练习包保留封装、铜区边界和原理图。KiCad CLI 10.0.8 检查初始未布线板得到 150 项未连接、0 项原理图一致性差异。已布线原版和资料可从以下入口打开。
 
-用 KiCad 10 打开 [工程](upstream/RPI-RP2040-MINIMAL_R3-S1.kicad_pro)。初读时可对照[官方原理图 PDF](upstream/RPI-RP2040-MINIMAL_R3-S1.pdf) 与[原版 BOM](upstream/RPI-RP2040-MINIMAL_R3-S1_BOM.xlsx)。upstream/ 收录官方发布包的全部六个文件，保留原版作为比对基线。
-
-[打开完整中文 PDF 教程](tutorial/RP2040-KiCad-Tutorial.pdf)。第 2–9 页为八课实操，第 10 页给出练习答案，第 11–13 页按网络列出整板引脚，供闭卷重画后比对。
-
-## 从 PCB 反推原理图
-
-1. **先认电源。** 在 PCB 中找到 USB 插座 J1 和稳压器 U1，高亮 VBUS，再高亮 +3V3。记录这两条网络经过的焊盘和电容，在空白原理图画出电源部分。用 PDF 核对 U1 的 2 脚和 4 脚各接到哪里。
-2. **再追数据线。** 从 J1 的 D+、D− 焊盘沿铜线追到两颗 27 Ω 电阻 R3、R4，再追到主控 U3。写下两条路径的引脚号，打开原理图核对正负线以及串联电阻的对应关系。
-3. **补齐最小系统。** 分别临摹 U2 Flash、12 MHz 晶振和主控去耦。每画完一组，就回 PCB 找到对应器件，比较器件与主控的相对位置、连接走哪一层，以及哪里换层。
-4. **闭卷重布。** 在自己的练习副本中保留板框、连接器位置和安装孔，重新摆放元件和布线。运行 ERC、DRC 和原理图一致性检查，与下面的原版记录逐项比较。先看有没有新增漏连、错连，再比较两种布局。
-
-配套设计指南讲解了电源、时钟、Flash 和 USB 的选型及布局，可按当前正在临摹的电路查阅。[Raspberry Pi 官方设计指南与下载页](https://pip.raspberrypi.com/categories/814-rp2040)
+[已布线 KiCad 工程](upstream/RPI-RP2040-MINIMAL_R3-S1.kicad_pro) · [官方原理图 PDF](upstream/RPI-RP2040-MINIMAL_R3-S1.pdf) · [官方 BOM](upstream/RPI-RP2040-MINIMAL_R3-S1_BOM.xlsx)
 
 ## 来源与检查基线
 
