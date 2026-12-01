@@ -4777,7 +4777,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL1010-XXX"
+		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL7070-XXX"
 			(at 173.99 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4788,7 +4788,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal7070/xal7070-472/"
 			(at 173.99 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4799,7 +4799,18 @@
 				)
 			)
 		)
-		(property "Description" "功率电感，候选 Coilcraft XAL1010-472MED，装配高度和温升待核"
+		(property "Description" "功率电感，候选 Coilcraft XAL7070-472MEC，装配高度和温升待核"
+			(at 173.99 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Candidate_MPN" "XAL7070-472MEC"
 			(at 173.99 48.26 0)
 			(hide yes)
 			(show_name no)
