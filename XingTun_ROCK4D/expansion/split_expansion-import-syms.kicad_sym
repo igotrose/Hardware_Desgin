@@ -10416,7 +10416,7 @@
 				)
 			)
 		)
-		(property "Footprint" "split_expa-easyedapro:CONN-TH_7P-P2.54_XH2.54-7P"
+		(property "Footprint" "split_expansion-import-fps:XUNPU_WAFER-XH2.54-7PZZ_1x07_P2.50mm_Vertical"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
