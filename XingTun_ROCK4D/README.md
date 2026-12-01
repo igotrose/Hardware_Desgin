@@ -6,7 +6,7 @@
 
 [打开电源板工程](power/power-v3.kicad_pro) · [打开紧凑 PCB](power/power-v3.kicad_pcb) · [四分之一面积的目标轮廓](power/mechanical/power-compact-target.dxf)
 
-当前紧凑 PCB 为双面布局草稿，103 个电气器件全部入框，顶面 34 个，底面 69 个。USB-C（J2）封装的推荐板边线中点与整端外凸圆弧的弧顶重合。两版圆弧弓高均为 2.70 mm。面积按外轮廓计算。
+当前紧凑 PCB 为双面布局草稿，103 个电气器件全部入框，顶面 37 个，底面 66 个。USB-C（J2）封装的推荐板边线中点与整端外凸圆弧的弧顶重合。两版圆弧弓高均为 2.70 mm。面积按外轮廓计算。
 
 | 项目 | 目标轮廓 DXF | 全器件试排 PCB |
 | --- | --- | --- |
@@ -35,11 +35,13 @@ C32（10 nF）位于 J2 触点排内侧的顶层。A4/B9 的共用焊盘经 0.38
 
 C49 候选为 TDK 1 µF、50 V、X7R、0805。C48 候选为 TDK 4.7 µF、16 V、X5R、0603，原理图和 PCB 均已写入候选料号。TI 对 3.3 V 输出要求有效电容至少 1.5 µF，实际容量受直流偏压、温度和容差影响。两板联接后的负载阶跃和稳压器温升待测。本次同时移位 R21（12 V 反馈）、C43（12 V 输出）和 C5（充电芯片 REGN），这三个器件的走线仍待完成。[TI TPS709 第 8.1.1 节](https://www.ti.com/lit/ds/symlink/tps709.pdf#page=14) · [TDK C49 规格](https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R1H105K125AB) · [TDK C48 直流偏压曲线](https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c1608x5r1c475k080ac.pdf)
 
-为排入 C32，C41 已从顶层移到 12 V 转换器 U5 同侧。C41 跨接 BOOT1/SW1，C40 跨接 BOOT2/SW2。四条底层连线的中心线长度为 1.33–1.49 mm，均无换层。C45 在底层平移约 0.64 mm，PD 3.3 V 测试点 TP3 移至 U2 旁，两者走线待完成。12 V 开关功率回路及实测波形仍待审核。[TI TPS552892 功能框图，第 13 页](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=13)
+为排入 C32，C41 已从顶层移到 12 V 转换器 U5 同侧。C41 跨接 BOOT1/SW1，C40 跨接 BOOT2/SW2。四条底层连线的中心线长度为 1.33–1.49 mm，均无换层。PD 3.3 V 测试点 TP3 位于 U2 旁，走线待完成。12 V 开关功率回路及实测波形仍待审核。[TI TPS552892 功能框图，第 13 页](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=13)
 
-紧凑版 L2 采用 TI 应用示例中的 4.7 µH 电感系列，候选料号为 Coilcraft XAL7070-472MEC。U5 的 SW1、SW2 从底层接到 L2 的 1、2 脚，电感侧主段宽 1.12 mm，两条线均无过孔。从芯片焊盘内的起线点量到电感焊盘内的收线点，中心线长度分别为 2.88 mm 和 5.48 mm。独立副本分开检查了电感主线和 C41、C40 的自举支线，六个焊盘均接对。C5、C36 分别侧移约 0.24、0.26 mm，为电感留出空间。[TI 推荐电感，表 8-2](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=24) · [Coilcraft XAL7070-472 规格](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal7070/xal7070-472/)
+紧凑版 L2 采用 TI 应用示例中的 4.7 µH 电感系列，候选料号为 Coilcraft XAL7070-472MEC。U5 的 SW1、SW2 从底层接到 L2 的 1、2 脚，电感侧主段宽 1.12 mm，两条线均无过孔。从芯片焊盘内的起线点量到电感焊盘内的收线点，中心线长度分别为 3.99 mm 和 6.40 mm。独立副本分开检查了电感主线和 C41、C40 的自举支线，六个焊盘均接对。C5、C36 分别侧移约 0.24、0.26 mm，为电感留出空间。[TI 推荐电感，表 8-2](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=24) · [Coilcraft XAL7070-472 规格](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal7070/xal7070-472/)
 
-U5 的 PGND（9 脚）旁有一枚 Ø0.30 mm 钻孔的回流过孔，实铜接到顶层 C26 的地焊盘。C26 和 C14 分别平移 0.255 mm 和 0.155 mm，过孔避开 C26 的焊盘。U5 的输入、输出高频去耦电容 C35、C45 及其回流仍待接入。电感底面装配高度、整板接地回路和 12 V / 3 A 工况下的温升待核。[TI 布局指南](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=29)
+U5 输入由顶层 C47（22 µF）经 C35 的 1 脚焊盘接 VIN（7 脚）。输出由 VOUT（11 脚）经 C45 的 2 脚、C39（22 µF）的 2 脚接到电流采样电阻 R20 的 2 脚。C35 和 C45 同为 100 nF / 25 V / X7R / 0402，候选料号为村田 GRM155R71E104KE14D。两条主线在芯片端均使用两个并联过孔换层。在独立副本中逐一扣除 C35、C45、C39 的电源焊盘铜，对应的两端均随之断开。采样电阻的 ISP 和 ISN 独立取样线待布。[TI 推荐电容与布局](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=24) · [村田电容规格](https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/dynamic-model/component-list-d-mlcc-2506.ashx?cvid=20250805040419000000&la=en#page=25)
+
+两只 100 nF 电容的地端经 U5 旁的一枚 Ø0.30 mm 钻孔过孔接回 PGND。C39、C47 的地端另外从底层功率地引出两个并联过孔回顶层。为给这条回流留出空间，L2 沿板长方向移动 1.46 mm。C26 位于 C25 的背面，两只 PD 输入电容的正端和地端各经三个并联过孔连接，两只电容并接在 PD_PPHV 与 GND 之间。C15、C18、C37 和 R21 已移位。走线连接检查覆盖上版全部已接焊盘，并确认新增过孔均在贴片焊盘铜之外。电感装配高度、有效电容量、铜厚、回路阻抗以及 12 V / 3 A 工况下的温升仍待核。[TI 功率级布局说明](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=29)
 
 U2 向左移动 1.58 mm，为 C29 的顶层位置留出空间。R7、R12 移到底层，C33 置于 EEPROM U4 旁。已复核 CC1、CC2 的焊盘直通路径、D+/D− 保护路径以及 U2 至插座的接地回路。C29 的位号可在顶面装配图层查看。USB-C 仍位于板端弧顶，四个 M2 安装孔的双面禁布区均保留。
 
@@ -47,7 +49,7 @@ TVS2200（D1）位于 USB-C 触点排背面。两组 VBUS 触点在通往 C29 �
 
 为让 D1 贴近插座，调整了 C30、C31、TP3、R24 的位置，以及周围的 C4、C9、C27 和 R5。C27 的接地端转向左侧回流。所有器件仍在原板框内，安装孔区域继续禁布铜。
 
-KiCad 10.0.8 独立副本中，原理图 ERC 为 0 错误、11 项警告。PCB 有 243 段直线、5 段圆弧和 27 个过孔，190 项未连接，原理图一致性差异、封装庭院冲突和铜到板边违规均为 0。沿用封装的 33 项铜间距和钻孔错误仍待处理，丝印间距警告为 12 项。紧凑版的充电、12 V 输出和整板制造审核尚待完成。
+KiCad 10.0.8 独立副本中，原理图 ERC 为 0 错误、11 项警告。PCB 有 310 段直线、5 段圆弧和 43 个过孔，178 项未连接，原理图一致性差异、封装庭院冲突和铜到板边违规均为 0。沿用封装的 33 项铜间距和钻孔错误仍待处理，丝印间距警告为 12 项。紧凑版的充电、12 V 输出和整板制造审核尚待完成。
 
 ## 拓展板走线审阅
 

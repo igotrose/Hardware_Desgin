@@ -2892,7 +2892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM155R71E104KE14D%22%5D&partnumbers=%5B%22GRM155R71E104KE14%22%5D&rgear=zzo&rgearinfo=eu-en"
 			(at 218.44 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2903,7 +2903,18 @@
 				)
 			)
 		)
-		(property "Description" "高频旁路陶瓷电容，25 V，X7R，候选"
+		(property "Description" "输出高频旁路陶瓷电容，25 V，X7R，±10%，候选 GRM155R71E104KE14D"
+			(at 218.44 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Candidate_MPN" "GRM155R71E104KE14D"
 			(at 218.44 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3451,7 +3462,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM155R71E104KE14D%22%5D&partnumbers=%5B%22GRM155R71E104KE14%22%5D&rgear=zzo&rgearinfo=eu-en"
 			(at 66.04 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3462,7 +3473,18 @@
 				)
 			)
 		)
-		(property "Description" "输入高频旁路陶瓷电容，25 V，X7R，候选"
+		(property "Description" "输入高频旁路陶瓷电容，25 V，X7R，±10%，候选 GRM155R71E104KE14D"
+			(at 66.04 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Candidate_MPN" "GRM155R71E104KE14D"
 			(at 66.04 54.61 0)
 			(hide yes)
 			(show_name no)
