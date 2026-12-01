@@ -6,7 +6,7 @@
 
 [打开电源板工程](power/power-v3.kicad_pro) · [打开紧凑 PCB](power/power-v3.kicad_pcb) · [四分之一面积的目标轮廓](power/mechanical/power-compact-target.dxf)
 
-当前紧凑 PCB 为双面布局草稿，103 个电气器件全部入框，顶面 36 个，底面 67 个。USB-C（J2）封装的推荐板边线中点与整端外凸圆弧的弧顶重合。两版圆弧弓高均为 2.70 mm。面积按外轮廓计算。
+当前紧凑 PCB 为双面布局草稿，103 个电气器件全部入框，顶面 35 个，底面 68 个。USB-C（J2）封装的推荐板边线中点与整端外凸圆弧的弧顶重合。两版圆弧弓高均为 2.70 mm。面积按外轮廓计算。
 
 | 项目 | 目标轮廓 DXF | 全器件试排 PCB |
 | --- | --- | --- |
@@ -45,11 +45,22 @@ R20 改用四端采样电阻，候选为 Vishay WSK2512R0100FEA（10 mΩ、±1%�
 
 输出保护开关 U6（TPS259474L）移到 JOUT1 背面。R20.1 经 C50.1 接 U6 的 IN（5 脚），OUT（6 脚）经 C52.1 和三个并联的 Ø0.30 mm 钻孔过孔接到 JOUT1.1。两路分别扣除旁路电容的电源焊盘后，相应的主铜路均断开。三孔中单独保留任一孔均能接到端子。JOUT1.2 新增 1.40 mm 宽的顶层回流线，接回 C39 的地焊盘和 U5 的功率地。
 
-U6 的 IN、OUT 长焊盘均从两端接入。每个网络用三个 Ø0.30 mm 钻孔过孔连接顶底铜路，辅助导热和分流。独立副本分别断开各自的顶层并联走线或底层主线，另一支均能连接芯片与对应的电容。新增过孔的铜环均在贴片焊盘外。按 U6 最大 2.10 mm 方形本体投影计算，壳体到 JOUT1 两个通孔铜焊盘的最近距离约 0.48 mm，端子引脚的实际焊锡外形仍待装配核对。U6 的欠压和过压分压器仍待布线，3 A 温升、铜厚和保护动态尚待验证。[TI 输出保护布局要求](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=62) · [TI 封装外形](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=72)
+U6 的 IN、OUT 长焊盘均从两端接入。每个网络用三个 Ø0.30 mm 钻孔过孔连接顶底铜路，辅助导热和分流。独立副本分别断开各自的顶层并联走线或底层主线，另一支均能连接芯片与对应的电容。新增过孔的铜环均在贴片焊盘外。按 U6 最大 2.10 mm 方形本体投影计算，壳体到 JOUT1 两个通孔铜焊盘的最近距离约 0.48 mm，端子引脚的实际焊锡外形仍待装配核对。3 A 温升、铜厚和保护动态尚待验证。[TI 输出保护布局要求](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=62) · [TI 封装外形](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=72)
 
 C50、C52 都改为 4.7 µF / 50 V / X7R，候选 TDK C2012X7R1H475K125AE。按厂家的回流焊尺寸采用 0.85 × 1.15 mm 铜焊盘，内间隙 1.05 mm。直流偏压会降低有效电容，厂家典型曲线在 12 V 附近约为 3 µF，实际容量和输出负载瞬变待核。为给 U6 两侧电容和回流线腾出空间，调整了 C6、C8、C9、C22、C42、R7、R9 及 TP2、TP3 的位置，C22 的地端接回 U2。[TDK 器件与回流焊尺寸](https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R1H475K125AE) · [TDK 直流偏压曲线](https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x7r1h475k125ae.pdf#page=1)
 
 U6 的 ILM（9 脚）接 750 Ω / 1% 的 R29，dV/dt（7 脚）接 1.5 nF / 5% 的 C51。两只器件均改用 0402 并放在底层。两根 0.18 mm 信号线的中心线长度分别为 2.03 mm 和 1.81 mm，全程无过孔。按顶底铜的平面投影计算，两条控制网络的走线及焊盘分别距 U1、U5 的开关节点铜至少 7.69 mm 和 5.44 mm。R29 的地端单独走到 C51 的地端，再经一个局部过孔接回 U6 地脚。在独立副本中扣去 JOUT1.2 地焊盘和端子的大电流回流线，两只器件仍与 U6.4 连通。实际跳闸电流、启动斜率和负载突变时两级保护的动作顺序待验证。[TI 保护控制脚布局](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=63) · [松下 R29 候选料](https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF7500X) · [村田 C51 候选料](https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM1555C1H152JA01-01A.pdf)
+
+U6 欠压分压器 R25/R26 为 80.6 kΩ / 10 kΩ，过压分压器 R27/R28 为 21.5 kΩ / 2.32 kΩ。四只 0402 电阻排在底层，取样线从 R20、C50 之后的 U6 输入铜引出。两组分压中点在底层直接接到 U6.1、U6.2，芯片至最近电阻的走线分别长 1.70 mm、4.03 mm。两组地端经独立过孔接回 C50 地端。在独立副本中断开端子 JOUT1.2 和大电流回流线，两组分压器仍能接回 U6.4。为放下四只电阻，调整了 Q1、R17、R23 的位置。[TI 布局说明](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=63)
+
+| U6 输入电压变化 | 典型门限 | 估算范围（含电阻温漂） |
+| --- | ---: | ---: |
+| 上升，解除欠压 | 10.87 V | 10.64–11.16 V |
+| 下降，欠压关断 | 9.88 V | 9.68–10.18 V |
+| 上升，过压关断 | 12.32 V | 12.07–12.64 V |
+| 下降，解除过压 | 11.19 V | 10.98–11.53 V |
+
+范围计入 TI 的芯片门限及输入漏电，电阻按初始 ±0.1%、温度系数 ±25 ppm/K、相对 25 °C 的温差最多 100 °C 计算。过压门限下界约 12.068 V。与下文 U5 静态上界估算 12.061 V 相比只差约 7 mV，后者尚未计入 U5 反馈电阻温漂、纹波和过冲。三只舵机同时动作时，12 V 电源与保护之间的余量仍待解决。[TI 门限，第 6.5 节](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=9) · [松下 R25](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB8062X) · [松下 R26](https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/36034/model/44240) · [松下 R27](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB2152X) · [松下 R28](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB2321X)
 
 JOUT1 沿板宽向内移动 0.42 mm，C52 向板边移动 0.54 mm，R4、R7 同步移位。C52 的地端通过两个并联过孔在顶层接回 JOUT1.2。已重新验证 C50、C52 的电源焊盘直通、U6 两个功率焊盘的并联路径，以及 C52 到 JOUT1.1 的三个换层过孔。端子引脚和焊锡所需的装配空间仍待实物核对。
 
@@ -63,7 +74,7 @@ TVS2200（D1）位于 USB-C 触点排背面。两组 VBUS 触点在通往 C29 �
 
 为让 D1 贴近插座，调整了 C30、C31、TP3、R24 的位置，以及周围的 C4、C9、C27 和 R5。C27 的接地端转向左侧回流。所有器件仍在原板框内，安装孔区域继续禁布铜。
 
-KiCad 10.0.8 独立副本中，原理图 ERC 为 0 错误、11 项警告。PCB 有 410 段直线、5 段圆弧和 56 个过孔，159 项未连接，原理图一致性差异、封装庭院冲突和铜到板边违规均为 0。沿用封装的 33 项铜间距和钻孔错误仍待处理，丝印间距警告为 8 项。紧凑版的充电、12 V 输出和整板制造审核尚待完成。
+KiCad 10.0.8 独立副本中，原理图 ERC 为 0 错误、11 项警告。PCB 有 433 段直线、5 段圆弧和 57 个过孔，151 项未连接，原理图一致性差异、封装庭院冲突和铜到板边违规均为 0。沿用封装的 33 项铜间距和钻孔错误仍待处理，丝印间距警告为 8 项。紧凑版的充电、12 V 输出和整板制造审核尚待完成。
 
 ## 拓展板走线审阅
 
