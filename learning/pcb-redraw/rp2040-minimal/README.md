@@ -4,6 +4,8 @@ Raspberry Pi 的 R3-S1 参考设计把 USB 输入、3.3 V 稳压、主控、晶�
 
 用 KiCad 10 打开 [工程](upstream/RPI-RP2040-MINIMAL_R3-S1.kicad_pro)。初读时可对照[官方原理图 PDF](upstream/RPI-RP2040-MINIMAL_R3-S1.pdf) 与[原版 BOM](upstream/RPI-RP2040-MINIMAL_R3-S1_BOM.xlsx)。upstream/ 收录官方发布包的全部六个文件，保留原版作为比对基线。
 
+[打开完整中文 PDF 教程](tutorial/RP2040-KiCad-Tutorial.pdf)。第 2–9 页为八课实操，第 10 页给出练习答案，第 11–13 页按网络列出整板引脚，供闭卷重画后比对。
+
 ## 从 PCB 反推原理图
 
 1. **先认电源。** 在 PCB 中找到 USB 插座 J1 和稳压器 U1，高亮 VBUS，再高亮 +3V3。记录这两条网络经过的焊盘和电容，在空白原理图画出电源部分。用 PDF 核对 U1 的 2 脚和 4 脚各接到哪里。
