@@ -41,7 +41,13 @@ C49 候选为 TDK 1 µF、50 V、X7R、0805。C48 候选为 TDK 4.7 µF、16 V�
 
 U5 输入由顶层 C47（22 µF）经 C35 的 1 脚焊盘接 VIN（7 脚）。输出由 VOUT（11 脚）经 C45 的 2 脚、C39（22 µF）的 2 脚接到电流采样电阻 R20 的 4 脚。C35 和 C45 同为 100 nF / 25 V / X7R / 0402，候选料号为村田 GRM155R71E104KE14D。两条主线在芯片端均使用两个并联过孔换层。在独立副本中逐一扣除 C35、C45、C39 的电源焊盘铜，对应的两端均随之断开。[TI 推荐电容与布局](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=24) · [村田电容规格](https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/dynamic-model/component-list-d-mlcc-2506.ashx?cvid=20250805040419000000&la=en#page=25)
 
-R20 改用四端采样电阻，候选为 Vishay WSK2512R0100FEA（10 mΩ、±1%、1 W）。4、1 脚承载输出电流，分别位于转换器侧与负载侧。U5 的 ISP（12 脚）、ISN（13 脚）分别以 0.18 mm 底层走线接到 R20 的 3、2 脚，长度分别为 8.52 mm 与 7.73 mm，全程无过孔。独立网表核对了每条采样线的两个端点。R20 的 1 脚至保护开关 U6 输入的铜路待布，差分滤波、输出限流响应与采样精度待核。板级封装引用厂家的 5–200 mΩ 版本 STEP 模型。[Vishay 封装与尺寸](https://www.vishay.com/docs/30108/wsk2512.pdf#page=2) · [Vishay 3D 模型](https://www.vishay.com/docs/30323/_wsk2512_3dmodel.zip) · [TI 采样与布局](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=29)
+R20 改用四端采样电阻，候选为 Vishay WSK2512R0100FEA（10 mΩ、±1%、1 W）。4、1 脚承载输出电流，分别位于转换器侧与负载侧。U5 的 ISP（12 脚）、ISN（13 脚）分别以 0.18 mm 底层走线接到 R20 的 3、2 脚，长度分别为 8.52 mm 与 7.73 mm，全程无过孔。独立网表核对了每条采样线的两个端点。差分滤波、输出限流响应与采样精度待核。板级封装引用厂家的 5–200 mΩ 版本 STEP 模型。[Vishay 封装与尺寸](https://www.vishay.com/docs/30108/wsk2512.pdf#page=2) · [Vishay 3D 模型](https://www.vishay.com/docs/30323/_wsk2512_3dmodel.zip) · [TI 采样与布局](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=29)
+
+输出保护开关 U6（TPS259474L）移到 JOUT1 背面。R20.1 经 C50.1 接 U6 的 IN（5 脚），OUT（6 脚）经 C52.1 和三个并联的 Ø0.30 mm 钻孔过孔接到 JOUT1.1。两路分别扣除旁路电容的电源焊盘后，相应的主铜路均断开。三孔中单独保留任一孔均能接到端子。JOUT1.2 新增 1.40 mm 宽的顶层回流线，接回 C39 的地焊盘和 U5 的功率地。
+
+U6 的 IN、OUT 长焊盘均从两端接入。每个网络用三个 Ø0.30 mm 钻孔过孔连接顶底铜路，辅助导热和分流。独立副本分别断开各自的顶层并联走线或底层主线，另一支均能连接芯片与对应的电容。新增过孔的铜环均在贴片焊盘外。按 U6 最大 2.10 mm 方形本体投影计算，壳体到 JOUT1 两个通孔铜焊盘的最近距离约 0.48 mm，端子引脚的实际焊锡外形仍待装配核对。U6 的限流、欠压、过压及软启动外围仍待布线，3 A 温升、铜厚和保护动态尚待验证。[TI 输出保护布局要求](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=62) · [TI 封装外形](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=72)
+
+C50、C52 都改为 4.7 µF / 50 V / X7R，候选 TDK C2012X7R1H475K125AE。按厂家的回流焊尺寸采用 0.85 × 1.15 mm 铜焊盘，内间隙 1.05 mm。直流偏压会降低有效电容，厂家典型曲线在 12 V 附近约为 3 µF，实际容量和输出负载瞬变待核。为给 U6 两侧电容和回流线腾出空间，调整了 C6、C8、C9、C22、C42、R7、R9 及 TP2、TP3 的位置，C22 的地端接回 U2。[TDK 器件与回流焊尺寸](https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R1H475K125AE) · [TDK 直流偏压曲线](https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x7r1h475k125ae.pdf#page=1)
 
 充电电感 L1 的候选料改为较小的 Coilcraft XAL5030-102MEC（1 µH、±20%）。U1 的 SW1、SW2 到 L1 各走 2.06 mm 顶层铜，电感端线宽 1.00 mm，两路均无过孔。按两面铜的投影核对，充电开关节点至背面采样线和采样焊盘的最近距离为 0.24 mm。开关噪声和电感温升待验证。BQ25798 在 1.5 MHz 时推荐 1 µH，在 750 kHz 时推荐 2.2 µH，充电配置需与装配电感对应。[TI 充电级电感选择](https://www.ti.com/lit/ds/symlink/bq25798.pdf#page=133) · [Coilcraft XAL5030-102 规格](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal50xx/xal5030-102/)
 
@@ -53,7 +59,7 @@ TVS2200（D1）位于 USB-C 触点排背面。两组 VBUS 触点在通往 C29 �
 
 为让 D1 贴近插座，调整了 C30、C31、TP3、R24 的位置，以及周围的 C4、C9、C27 和 R5。C27 的接地端转向左侧回流。所有器件仍在原板框内，安装孔区域继续禁布铜。
 
-KiCad 10.0.8 独立副本中，原理图 ERC 为 0 错误、11 项警告。PCB 有 335 段直线、5 段圆弧和 43 个过孔，174 项未连接，原理图一致性差异、封装庭院冲突和铜到板边违规均为 0。沿用封装的 33 项铜间距和钻孔错误仍待处理，丝印间距警告为 12 项。紧凑版的充电、12 V 输出和整板制造审核尚待完成。
+KiCad 10.0.8 独立副本中，原理图 ERC 为 0 错误、11 项警告。PCB 有 387 段直线、5 段圆弧和 53 个过孔，163 项未连接，原理图一致性差异、封装庭院冲突和铜到板边违规均为 0。沿用封装的 33 项铜间距和钻孔错误仍待处理，丝印间距警告为 8 项。紧凑版的充电、12 V 输出和整板制造审核尚待完成。
 
 ## 拓展板走线审阅
 
