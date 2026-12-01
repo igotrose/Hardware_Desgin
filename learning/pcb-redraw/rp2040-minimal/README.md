@@ -2,6 +2,12 @@
 
 Raspberry Pi 的 R3-S1 参考设计把 USB 输入、3.3 V 稳压、主控、晶振和外部 Flash 放在一块双层板上。第一次练习可以只画 USB 与稳压部分，在原理图、BOM 和 PCB 三处用同一位号找到同一个器件，再逐步补全整板。
 
+## PCB Layout 实操
+
+先打开[双层 PCB Layout 教程（PDF）](tutorial/RP2040-Layout.pdf)，解压[配套未布线练习板（KiCad 10）](tutorial/RP2040-Layout-Practice.zip)，从第 2 页开始操作。练习板保留原理图、封装、板框和六个铜区边界，适合先用原版摆位练布线，再复制一份练摆件。KiCad CLI 10.0.8 检查初始练习板得到 150 项未连接、0 项原理图一致性差异。完成布线后可与下方原版检查基线对照。
+
+## 原理图与整板临摹
+
 用 KiCad 10 打开 [工程](upstream/RPI-RP2040-MINIMAL_R3-S1.kicad_pro)。初读时可对照[官方原理图 PDF](upstream/RPI-RP2040-MINIMAL_R3-S1.pdf) 与[原版 BOM](upstream/RPI-RP2040-MINIMAL_R3-S1_BOM.xlsx)。upstream/ 收录官方发布包的全部六个文件，保留原版作为比对基线。
 
 [打开完整中文 PDF 教程](tutorial/RP2040-KiCad-Tutorial.pdf)。第 2–9 页为八课实操，第 10 页给出练习答案，第 11–13 页按网络列出整板引脚，供闭卷重画后比对。
