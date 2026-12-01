@@ -1,0 +1,180 @@
+ERC report (2026-12-01T21:56:59, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(58.42 mm, 231.14 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(58.42 mm, 233.68 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(58.42 mm, 236.22 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(58.42 mm, 238.76 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(58.42 mm, 241.30 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(58.42 mm, 243.84 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(58.42 mm, 246.38 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(58.42 mm, 248.92 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(58.42 mm, 251.46 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(134.62 mm, 231.14 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(134.62 mm, 233.68 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(134.62 mm, 236.22 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(134.62 mm, 238.76 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(134.62 mm, 241.30 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(134.62 mm, 243.84 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(134.62 mm, 246.38 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(134.62 mm, 248.92 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(134.62 mm, 251.46 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(134.62 mm, 254.00 mm): 水平线, 长度 30.48 mm
+[lib_symbol_mismatch]: 符号 'Q_NPN_BEC' 与来源库 'OLIMEX_Transistors' 中的符号存在差异
+    ; warning
+    @(152.40 mm, 167.64 mm): 符号 Q1 [Q_NPN_BEC]
+[lib_symbol_mismatch]: 符号 'Q_NPN_BEC' 与来源库 'OLIMEX_Transistors' 中的符号存在差异
+    ; warning
+    @(152.40 mm, 185.42 mm): 符号 Q2 [Q_NPN_BEC]
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(154.94 mm, 154.94 mm): 水平线, 长度 25.40 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(134.62 mm, 157.48 mm): 水平线, 长度 45.72 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(172.72 mm, 40.64 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(172.72 mm, 60.96 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(175.26 mm, 160.02 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(180.34 mm, 198.12 mm): 水平线, 长度 25.40 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(220.98 mm, 254.00 mm): 水平线, 长度 25.40 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(220.98 mm, 256.54 mm): 水平线, 长度 25.40 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(220.98 mm, 259.08 mm): 水平线, 长度 25.40 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(220.98 mm, 261.62 mm): 水平线, 长度 25.40 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(226.06 mm, 71.12 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(226.06 mm, 73.66 mm): 水平线, 长度 22.86 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(254.00 mm, 40.64 mm): 水平线, 长度 27.94 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(254.00 mm, 43.18 mm): 水平线, 长度 27.94 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(254.00 mm, 48.26 mm): 水平线, 长度 27.94 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(254.00 mm, 50.80 mm): 水平线, 长度 27.94 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(254.00 mm, 53.34 mm): 水平线, 长度 27.94 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(254.00 mm, 55.88 mm): 水平线, 长度 27.94 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(254.00 mm, 160.02 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(254.00 mm, 167.64 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(261.62 mm, 254.00 mm): 水平线, 长度 27.94 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(261.62 mm, 256.54 mm): 水平线, 长度 27.94 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(261.62 mm, 259.08 mm): 水平线, 长度 27.94 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(261.62 mm, 261.62 mm): 水平线, 长度 27.94 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(353.06 mm, 66.04 mm): 水平线, 长度 22.86 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(353.06 mm, 71.12 mm): 水平线, 长度 22.86 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(353.06 mm, 73.66 mm): 水平线, 长度 22.86 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(353.06 mm, 76.20 mm): 水平线, 长度 22.86 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(353.06 mm, 78.74 mm): 水平线, 长度 22.86 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(353.06 mm, 81.28 mm): 水平线, 长度 22.86 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(353.06 mm, 83.82 mm): 水平线, 长度 22.86 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(353.06 mm, 88.90 mm): 水平线, 长度 22.86 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(353.06 mm, 91.44 mm): 水平线, 长度 22.86 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(350.52 mm, 152.40 mm): 水平线, 长度 30.48 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(349.25 mm, 195.58 mm): 水平线, 长度 31.75 mm
+
+ ** ERC messages: 56  Errors 0  Warnings 56
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

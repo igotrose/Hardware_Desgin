@@ -6,4 +6,4 @@
 
 ## PCB 临摹练习
 
-[RP2040 双层板 Layout 学习手册（PDF）](pcb-redraw/rp2040-minimal/tutorial/RP2040-KiCad-Handbook.pdf) 从第一条短线开始，练习摆件、差分布线、铺铜与设计规则检查。[配套练习板、官方工程和检查报告](pcb-redraw/rp2040-minimal/README.md)
+当前主练板是 **Olimex ESP32-C6-DevKit-Lipo Rev.B**。用新版手册从降压电源的第一条短线开始，再练模组天线摆位、双 USB-C 布线、过孔与回流。[学习手册（PDF）](pcb-redraw/esp32-c6-devkit-lipo/tutorial/ESP32-C6-Layout-Handbook.pdf) · [未布线练习包](pcb-redraw/esp32-c6-devkit-lipo/tutorial/ESP32-C6-Layout-Practice.zip) · [原版工程与检查报告](pcb-redraw/esp32-c6-devkit-lipo/README.md)
