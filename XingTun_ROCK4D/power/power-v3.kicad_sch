@@ -33,7 +33,7 @@
   (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61" (page "4"))))
  )
  (text "PD_PPHV 由 PD 控制器送至充电器输入。CHG_SYS 从充电器系统端送至 12 V 稳压级。" (at 32 123 0) (effects (font (size 1.6 1.6)) (justify left)) (uuid "4f2ecea0-c73d-5c32-a9f7-06e4f744d6c4"))
- (text "12V_REG 至 12V_OUT 的输出保护电路待设计。" (at 32 132 0) (effects (font (size 1.6 1.6)) (justify left)) (uuid "a4c77658-3d48-5623-8358-f4a6026a7465"))
+ (text "12V_REG 经 U6 电子保险丝送至 12V_OUT；保护阈值与舵机瞬态待审核。" (at 32 132 0) (effects (font (size 1.6 1.6)) (justify left)) (uuid "a4c77658-3d48-5623-8358-f4a6026a7465"))
  (sheet_instances (path "/" (page "1")))
  (embedded_fonts no)
 )
