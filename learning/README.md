@@ -6,4 +6,6 @@
 
 ## PCB 临摹练习
 
-当前主练板是 **Olimex ESP32-C6-DevKit-Lipo Rev.B**。从空白 Edge.Cuts 画板框，核对机械尺寸和接口位置，再把模组、电源、USB 串阻和其他板外器件分组摆回板内，比较焊盘朝向后开始布线。[学习手册（PDF）](pcb-redraw/esp32-c6-devkit-lipo/tutorial/ESP32-C6-Layout-Handbook.pdf) · [未布线练习包](pcb-redraw/esp32-c6-devkit-lipo/tutorial/ESP32-C6-Layout-Practice.zip) · [原版工程与检查报告](pcb-redraw/esp32-c6-devkit-lipo/README.md)
+[开始 ESP32-C6 双层板 Layout 练习（含中文 PDF 和 KiCad 工程）](pcb-redraw/esp32-c6-devkit-lipo/tutorial/ESP32-C6-Layout-Practice.zip)
+
+打开工程，从原理图同步 76 个封装，自己画板框、摆件、布线和铺铜，最后检查电气连接并预览制板文件。
