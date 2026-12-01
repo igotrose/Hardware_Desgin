@@ -6,7 +6,7 @@
 
 [打开电源板工程](power/power-v3.kicad_pro) · [打开紧凑 PCB](power/power-v3.kicad_pcb) · [四分之一面积的目标轮廓](power/mechanical/power-compact-target.dxf)
 
-当前紧凑 PCB 为双面布局草稿，103 个电气器件全部入框，顶面 35 个，底面 68 个。USB-C（J2）封装的推荐板边线中点与整端外凸圆弧的弧顶重合。两版圆弧弓高均为 2.70 mm。面积按外轮廓计算。
+当前紧凑 PCB 为双面布局草稿，103 个电气器件全部入框，顶面 36 个，底面 67 个。USB-C（J2）封装的推荐板边线中点与整端外凸圆弧的弧顶重合。两版圆弧弓高均为 2.70 mm。面积按外轮廓计算。
 
 | 项目 | 目标轮廓 DXF | 全器件试排 PCB |
 | --- | --- | --- |
@@ -60,7 +60,13 @@ U6 欠压分压器 R25/R26 为 80.6 kΩ / 10 kΩ，过压分压器 R27/R28 为 2
 | 上升，过压关断 | 12.32 V | 12.07–12.64 V |
 | 下降，解除过压 | 11.19 V | 10.98–11.53 V |
 
-范围计入 TI 的芯片门限及输入漏电，电阻按初始 ±0.1%、温度系数 ±25 ppm/K、相对 25 °C 的温差最多 100 °C 计算。过压门限下界约 12.068 V。与下文 U5 静态上界估算 12.061 V 相比只差约 7 mV，后者尚未计入 U5 反馈电阻温漂、纹波和过冲。三只舵机同时动作时，12 V 电源与保护之间的余量仍待解决。[TI 门限，第 6.5 节](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=9) · [松下 R25](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB8062X) · [松下 R26](https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/36034/model/44240) · [松下 R27](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB2152X) · [松下 R28](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB2321X)
+范围计入 TI 的芯片门限及输入漏电，电阻按初始 ±0.1%、温度系数 ±25 ppm/K、相对 25 °C 的温差最多 100 °C 计算。过压门限下界约 12.068 V。紧凑板 U5 的静态上界估算为 11.958 V，两级之间约有 109 mV 的静态余量。舵机动作时的输出纹波、过冲及回生响应仍待验证。[TI 门限，第 6.5 节](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=9) · [松下 R25](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB8062X) · [松下 R26](https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/36034/model/44240) · [松下 R27](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB2152X) · [松下 R28](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB2321X)
+
+紧凑板 U5 的反馈上臂 R21 为 100 kΩ，下臂 R22 为 11.4 kΩ，分别采用 Vishay TNPW0402100KBEED、TNPW040211K4BEED（0402、±0.1%、±25 ppm/K）作为候选。R20.1 负载侧单独引线给 R21，取样点位于 U6 输入之前。两只电阻放在 U5 反馈脚旁的顶层，分压中点至 U5.14 的平面走线长 1.34 mm，经过一个过孔。此网络的铜与两级转换器开关节点的最近投影净距为 0.81 mm。R7、R14 和 C4 的位置相应调整，C4 的充电级自举线待接。[TI 反馈取样，第 17–18 页](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=17) · [Vishay 电阻规格](https://www.vishay.com/docs/28758/tnpw_e3.pdf)
+
+U5 在 R20 负载侧的标称值为 11.726 V。估算采用 FB 基准 1.188–1.212 V、反馈漏电按 ±0.1 µA、两只电阻各自的公差和温漂，并按同上 100 °C 温差计算。另把 CDC 悬空、采样压差 50 mV 时的 0–0.3 µA FB 下拉电流保守叠加，算得 11.526–11.958 V。此范围用于比较两个芯片的静态门限。舵机插座电压还受 U6 导通压降、线束与负载瞬变影响。微雪 ST3215 的 12 V 款工作范围为 6–12.6 V，实装舵机后缀仍待核对。[TI 电气参数，第 6–7 页](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=6) · [微雪 ST3215 型号及规格](https://docs.waveshare.com/ST3215_Servo)
+
+U5 的 VCC（18 脚）经 1.98 mm 底层走线接 C36。C36 候选为 TDK C2012X7S1A226M125AC（22 µF、10 V、X7S），与 C50、C52 共用 TDK 0805 回流焊封装。R22 的地端接 AGND（17 脚），经 C36.2 旁横排的三个 Ø0.30 mm 钻孔连接 PGND（9 脚）。独立副本中扣除 C36.2 铜后，R22 和 AGND 仍互通，两者到 PGND 的铜路均断开。三个过孔分别单独保留时均可接回 PGND。C36 在 5.2 V 偏压、温度及初始容差下的最低有效容量仍需核对，TI 要求大于 4.7 µF。R19、C38 的补偿参数及闭环响应待审核。U5 封装尚无 3D 模型。[TI 去耦及接地布局](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=29) · [TDK C36 规格](https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1A226M125AC)
 
 JOUT1 沿板宽向内移动 0.42 mm，C52 向板边移动 0.54 mm，R4、R7 同步移位。C52 的地端通过两个并联过孔在顶层接回 JOUT1.2。已重新验证 C50、C52 的电源焊盘直通、U6 两个功率焊盘的并联路径，以及 C52 到 JOUT1.1 的三个换层过孔。端子引脚和焊锡所需的装配空间仍待实物核对。
 
@@ -74,7 +80,7 @@ TVS2200（D1）位于 USB-C 触点排背面。两组 VBUS 触点在通往 C29 �
 
 为让 D1 贴近插座，调整了 C30、C31、TP3、R24 的位置，以及周围的 C4、C9、C27 和 R5。C27 的接地端转向左侧回流。所有器件仍在原板框内，安装孔区域继续禁布铜。
 
-KiCad 10.0.8 独立副本中，原理图 ERC 为 0 错误、11 项警告。PCB 有 433 段直线、5 段圆弧和 57 个过孔，151 项未连接，原理图一致性差异、封装庭院冲突和铜到板边违规均为 0。沿用封装的 33 项铜间距和钻孔错误仍待处理，丝印间距警告为 8 项。紧凑版的充电、12 V 输出和整板制造审核尚待完成。
+KiCad 10.0.8 独立副本中，原理图 ERC 为 0 错误、11 项警告。PCB 有 468 段直线、5 段圆弧和 63 个过孔，144 项未连接，原理图一致性差异、封装庭院冲突和铜到板边违规均为 0。沿用封装的 33 项铜间距和钻孔错误仍待处理，丝印间距警告为 8 项。紧凑版的充电、12 V 输出和整板制造审核尚待完成。
 
 ## 拓展板走线审阅
 
@@ -105,7 +111,7 @@ L2 至两个 6 V 舵机座的供电线依次经过 C26、C27 的正端焊盘。R
 - U1 的 SW2（26 脚）和 SW1（28 脚）分别接到 L1 的 1、2 脚。两条电感主线全程在顶层，靠近电感处宽 1.22 mm。两只自举电容 C3、C4 移到底层，分别接 SW1/BTST1 和 SW2/BTST2。在审核副本中断开两条开关网络的底层走线及过孔后，U1 两个开关引脚仍分别连通正确的电感焊盘。C6 旁的系统电源过孔已移出贴片焊盘。自举回路的寄生参数、开关振铃、热表现及底面装配空间待核。
 - C12 和 C13–C15 已移至 U1 的 PMID 脚旁。U1.29 经 C12 正端接至三只储能电容，电容排正端的顶层铜线宽 1.42 mm。C12 的地端通过邻近过孔及底层铜线接回 U1.27。已沿走线和过孔核对 PMID 的全部 5 个焊盘、C12 的回流及 STAT 指示灯线路。
 - 电池温度输入 J3.1 已接至 R11、R12 的分压节点和 U1 的 TS 引脚。C5 移到 U1 的 REGN 旁，REGN 至 C5 的直接顶层连线约 2.5 mm；C5 地端另接两个过孔。KiCad 实际铜连接核对覆盖 TS 的 4 个焊盘、REGN 的 6 个焊盘，以及充电使能的 3 个焊盘。电池热敏电阻的实际阻值曲线和充电温度门限仍待验证。
-- R21/R22 取 98.8 kΩ / 11.1 kΩ，使 U5 稳态标称输出为 11.881 V。按两只电阻各 ±0.1%、手册 FB 基准和漏电界限，计算范围为 11.731–12.032 V。U6 输入过压切断使用 21.5 kΩ / 2.32 kΩ，按相同电阻精度及 OVLO 规格计算，上升门限为 12.122–12.582 V。CDC 悬空、采样压差 50 mV 时，手册另列最高 0.3 µA 的 FB 下拉电流。保守叠加约 30 mV 后，稳压静态上界升至约 12.061 V，距最早过压切断只余约 61 mV。还需计入温漂、纹波、过冲和关断延时。过压消除后，下降到典型约 11.19 V 才能解除 OVLO。欠压开启典型为 10.87 V。[U5 数据手册](https://www.ti.com/lit/ds/symlink/tps552892.pdf) · [U6 数据手册，第 6.5 节](https://www.ti.com/lit/ds/symlink/tps25947.pdf)
+- 先前大板基线的 R21/R22 取 98.8 kΩ / 11.1 kΩ，U5 稳态标称输出为 11.881 V。紧凑板的现用值和门限见页首。按两只电阻各 ±0.1%、手册 FB 基准和漏电界限，计算范围为 11.731–12.032 V。U6 输入过压切断使用 21.5 kΩ / 2.32 kΩ，按相同电阻精度及 OVLO 规格计算，上升门限为 12.122–12.582 V。CDC 悬空、采样压差 50 mV 时，手册另列最高 0.3 µA 的 FB 下拉电流。保守叠加约 30 mV 后，稳压静态上界升至约 12.061 V，距最早过压切断只余约 61 mV。还需计入温漂、纹波、过冲和关断延时。过压消除后，下降到典型约 11.19 V 才能解除 OVLO。欠压开启典型为 10.87 V。[U5 数据手册](https://www.ti.com/lit/ds/symlink/tps552892.pdf) · [U6 数据手册，第 6.5 节](https://www.ti.com/lit/ds/symlink/tps25947.pdf)
 - U6 的 R29 暂取 750 Ω / 1%。手册在 750 Ω 条件下列出 3.960–4.840 A 过流门限，外部电阻公差另计。C51 为 1.5 nF，典型输出上升速率约 1.33 V/ms。ITIMER 留空选择最快响应。两级保护的动作顺序、三个舵机并发时的峰值及回生电压仍待确认。板间电源不能直接保证 ST3215 支路满足 12.0 V 上限，也未验证整板连续 5 A 能力。U6 的 RPW0010A 铜焊盘及分窗钢网按 TI 封装图绘制，尚待板厂工艺审核。[TI 封装及应用资料](https://www.ti.com/lit/ds/symlink/tps25947.pdf)
 - 电源板 ERC 有 11 个活动警告，含未用 GPIO 接地和单引脚标签。两条已有豁免已补写依据并迁移到新图纸路径。U2 的 38 脚在只受电模式下省略外部 3.3 V，10 脚作为未用的目标端中断接地。EEPROM 的端口角色与 GPIO 配置仍需与硬件核对。[TI 参考设计第 2.4.4 节](https://www.ti.com/lit/ug/tiduey1c/tiduey1c.pdf#page=7) · [TPS25751D 引脚定义](https://www.ti.com/lit/ds/symlink/tps25751.pdf#page=5)
 - 拓展板的 ROCK 5 V 稳压器 U1 输入走线依次经过 C3（22 µF）和 C11（100 nF）的电源焊盘。分别扣去这两个焊盘区域时，F1 到 U1 的输入铜路均断开。拓展板已区分 ROCK 5 V 和舵机 6 V 的电源符号，核对 CH342F 串口控制脚，并修复电源输入端、40 针排座和 CN1 的地回流。独立副本在 KiCad 10.0.8 中重填地铜后，PCB 未连接项和原理图一致性差异均为 0。ERC 有 6 个活动警告和 2 项自举电源引脚豁免。C3、C10、C16、R16、R17、R28、R41、R42 的位置已调整，CN10 位号已移出接口轮廓。C23 已移到底层并接回 U10 的 VREG5，U9 周边的 R23、R30、C18 已错开。C11 与 U1 错开，C24 移到底层避开 L2。U1 的反馈电阻 R1、R2 与前馈电容 C6 已错开，DRC 余 4 个封装庭院冲突，丝印告警为 0。接口方向和修改依据见 [拓展板审核记录](expansion/migration_review/README.md)。

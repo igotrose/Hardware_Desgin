@@ -1,8 +1,8 @@
-(footprint "C_TDK_C2012X7R1H475K_0805_Reflow"
+(footprint "C_TDK_C2012_0805_Reflow_1.05mm_Gap"
 	(version 20260206)
 	(generator "kicad-footprint-generator")
 	(layer "F.Cu")
-	(descr "TDK C2012 reflow land pattern for C2012X7R1H475K125AE, pads 0.85 x 1.15 mm, gap 1.05 mm")
+	(descr "TDK C2012 0805 reflow land pattern, pads 0.85 x 1.15 mm, gap 1.05 mm")
 	(tags "capacitor")
 	(property "Reference" "REF**"
 		(at 0 -1.68 0)
