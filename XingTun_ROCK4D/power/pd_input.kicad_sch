@@ -9225,7 +9225,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc_reference:C0603"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 109.22 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -9236,7 +9236,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R71H103KA88-01A.pdf"
 			(at 109.22 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9258,7 +9258,7 @@
 				)
 			)
 		)
-		(property "Candidate_MPN" "CC0603KRX7R9BB103"
+		(property "Candidate_MPN" "GRM155R71H103KA88J"
 			(at 109.22 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9269,7 +9269,7 @@
 				)
 			)
 		)
-		(property "Candidate_LCSC" "C100042"
+		(property "Candidate_LCSC" "C2840480"
 			(at 109.22 91.44 0)
 			(hide yes)
 			(show_name no)
