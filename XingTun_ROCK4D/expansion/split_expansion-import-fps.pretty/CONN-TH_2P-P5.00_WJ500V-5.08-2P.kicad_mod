@@ -112,7 +112,7 @@
 	)
 	(fp_line
 		(start -5.08 4.52)
-		(end -5.08 -5.64)
+		(end -5.08 -5.15)
 		(stroke
 			(width 0.254)
 			(type default)
@@ -121,8 +121,8 @@
 		(uuid "afb83522-12e9-448a-a0c7-1cf6c98325b5")
 	)
 	(fp_line
-		(start 5.08 -5.6375)
-		(end -5.054 -5.6375)
+		(start 5.08 -5.15)
+		(end -5.054 -5.15)
 		(stroke
 			(width 0.254)
 			(type default)
@@ -142,7 +142,7 @@
 	)
 	(fp_line
 		(start 5.08 4.5225)
-		(end 5.08 -5.6375)
+		(end 5.08 -5.15)
 		(stroke
 			(width 0.254)
 			(type default)

@@ -263,7 +263,16 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "power_pin_not_driven|2895600|1346200|ce826f26-78ee-4bae-94e1-84927113cf15|00000000-0000-0000-0000-000000000000|/3063df60-e5a4-460d-9f72-ba0b07a8b3d5|/3063df60-e5a4-460d-9f72-ba0b07a8b3d5|",
+        "U1.7 VBST is supplied by the internal bootstrap circuit; C2 = 100 nF connects directly to U1.6 SW per TI TPS56528, Bootstrap Capacitor Selection."
+      ],
+      [
+        "power_pin_not_driven|4102100|1346200|f867ac10-ba3d-4d8c-829e-e100b935355b|00000000-0000-0000-0000-000000000000|/3063df60-e5a4-460d-9f72-ba0b07a8b3d5|/3063df60-e5a4-460d-9f72-ba0b07a8b3d5|",
+        "U10.7 VBST is supplied by the internal bootstrap circuit; C24 = 100 nF connects directly to U10.6 SW per TI TPS56528, Bootstrap Capacitor Selection."
+      ]
+    ],
     "meta": {
       "version": 0
     },

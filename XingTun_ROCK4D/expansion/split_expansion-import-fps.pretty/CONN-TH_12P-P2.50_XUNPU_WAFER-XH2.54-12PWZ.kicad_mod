@@ -52,7 +52,7 @@
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -16.25 0)
-		(end -16.25 7.32)
+		(end -16.25 6.8)
 		(stroke
 			(width 0.254)
 			(type default)
@@ -61,8 +61,8 @@
 		(uuid "9132e818-4cc1-4dbd-8e4d-f2ed95d6fd5d")
 	)
 	(fp_line
-		(start -16.25 7.32)
-		(end 16.25 7.32)
+		(start -16.25 6.8)
+		(end 16.25 6.8)
 		(stroke
 			(width 0.254)
 			(type default)
@@ -91,7 +91,7 @@
 		(uuid "5382817e-21e5-42a2-9cda-d64e76909858")
 	)
 	(fp_line
-		(start 16.25 7.32)
+		(start 16.25 6.8)
 		(end 16.25 0)
 		(stroke
 			(width 0.254)
