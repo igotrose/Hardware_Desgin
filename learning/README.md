@@ -6,4 +6,4 @@
 
 ## PCB 临摹练习
 
-[01 · Raspberry Pi RP2040 最小系统](pcb-redraw/rp2040-minimal/README.md) 从 USB 供电开始，练习从双层 PCB 追线、重画原理图，并用官方源工程核对结果。
+[RP2040 双层板 Layout 学习手册（PDF）](pcb-redraw/rp2040-minimal/tutorial/RP2040-KiCad-Handbook.pdf) 从第一条短线开始，练习摆件、差分布线、铺铜与设计规则检查。[配套练习板、官方工程和检查报告](pcb-redraw/rp2040-minimal/README.md)
