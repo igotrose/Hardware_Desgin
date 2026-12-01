@@ -24548,7 +24548,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_expansion-import-fps:CONN-TH_4P-P2.54_6173868"
+		(property "Footprint" "HardwareDesign_Shared:XUNPU_WAFER-XH2.54-4PZZ_1x04_P2.50mm_Vertical"
 			(at 85.09 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -28074,7 +28074,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_expansion-import-fps:CONN-TH_4P-P2.54_6173868_2"
+		(property "Footprint" "HardwareDesign_Shared:XUNPU_WAFER-XH2.54-4PZZ_1x04_P2.50mm_Vertical"
 			(at 55.88 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -32013,7 +32013,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_expansion-import-fps:CONN-TH_4P-P2.54_6173868_2"
+		(property "Footprint" "HardwareDesign_Shared:XUNPU_WAFER-XH2.54-4PZZ_1x04_P2.50mm_Vertical"
 			(at 55.88 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -32421,7 +32421,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_expansion-import-fps:CONN-TH_4P-P2.54_6173868_2"
+		(property "Footprint" "HardwareDesign_Shared:XUNPU_WAFER-XH2.54-4PZZ_1x04_P2.50mm_Vertical"
 			(at 78.74 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -32965,7 +32965,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "split_expansion-import-fps:CONN-TH_4P-P2.54_6173868"
+		(property "Footprint" "HardwareDesign_Shared:XUNPU_WAFER-XH2.54-4PZZ_1x04_P2.50mm_Vertical"
 			(at 85.09 219.71 0)
 			(hide yes)
 			(show_name no)
