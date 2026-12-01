@@ -8,9 +8,9 @@ BQ25798 的 `AUTO_INDET_EN` 启用时，完成输入源检测后会根据结果�
 
 后续台架记录应分别覆盖首次接入 5V、合同建立及降档、拔插、PD 控制器复位和充电芯片看门狗复位，记录 `AUTO_INDET_EN`、`EN_EXTILIM`、`IINDPM`、VBUS、输入电流、SYS 负载及 I²C 写入时序；验证每阶段均不超出当时允许的输入能力。TI 参考设计展示了特定配置下 5V 和 20V 合同后的充电器配置，不证明本工程在弱电源下已经兼容。来源：[BQ25798 数据手册](https://www.ti.com/lit/ds/symlink/bq25798.pdf) 7.3.4.5 节、[TIDA-050047 设计指南](https://www.ti.com/lit/ug/tiduey1c/tiduey1c.pdf) 3.4 节。
 
-### GPIO4/5 的 ERC 待处理项
+### GPIO4/5 的复用约束
 
-2026-11-17 的磁盘网表中 `UPD1.26`（GPIO4/USB_P/LD1）及 `.27`（GPIO5/USB_N/LD2）未连接。TI TPS25751D 引脚表明确规定这两个引脚**未使用时接地**；它们也可按配置用于 BC1.2 D+/D− 或液体检测，所以应先确定 USB 数据、BC1.2 与液体检测方案，再按最终功能处理。不能用 KiCad 的无连接标记代替厂家要求的实际接地，也不能在尚需上述功能时直接接地。当前未修改原理图。来源：[TPS25751 数据手册第 5 节](https://www.ti.com/lit/ds/symlink/tps25751.pdf)。
+2026-11-17 的磁盘网表中 `UPD1.26`（GPIO4/USB_P/LD1）及 `.27`（GPIO5/USB_N/LD2）未连接。TI TPS25751D 引脚表明确规定这两个引脚**未使用时接地**；它们也可按配置用于 BC1.2 D+/D− 或液体检测，所以应先确定 USB 数据、BC1.2 与液体检测方案，再按最终功能处理。不能用 KiCad 的无连接标记代替厂家要求的实际接地，也不能在尚需上述功能时直接接地。2026-12-01 复查 `power-v3`，U2.26 和 U2.27 均已接地。配置应关闭这两个引脚的 BC1.2、液体检测及输出功能。来源：[TPS25751 数据手册第 5 节](https://www.ti.com/lit/ds/symlink/tps25751.pdf)。
 
 同一次网表核对：Type-C 的 `A6/B6` 在 `/USB_DP`，连接 `DUSB1.1` 与 `JDATA1.1`；`A7/B7` 在 `/USB_DM`，连接 `DUSB1.2` 与 `JDATA1.2`。所以这两条数据线已引出到现有接口，但尚未连接 UPD1 的 26/27 或 BQ25798 的 D+/D−。若将来添加 BC1.2 检测，需按 TI 的应用电路核对数据通路、控制时序和不同供电状态，不能未经验证直接将多个检测／驱动端并到现有数据线上。此检查仅反映磁盘原理图逻辑网络，未验证实物连线或协议。参考：[TPS25751 数据手册 BC1.2 应用](https://www.ti.com/lit/ds/symlink/tps25751.pdf) 9.2.2.3 节。
 
@@ -35,7 +35,7 @@ PP5V 供电可行性方向：可评估从主输出硬开关**之前**的 `CHG_SY
 | 端口方向 | 本板 Type-C 只作为受电端 | 需生成受电配置；PP5V/VCONN 能力另核实 |
 | 电池 | 用户给出 3 串，满充 12.6V、5000mAh；原项目记录 1.9A 充电器 | RPROG 对应 3S 默认值；电芯许可电流未确认，不把 1.9A 当作保证值 |
 | 输入合同 | 手机充电器型号及 PDO 未知 | 列出实际 PDO，配置每档限流；无 PD / 默认电流和上电顺序仍待验证 |
-| I2C | I2Cc 接 EEPROM 与 BQ；10kΩ 上拉至 CHG_LOGIC_3V3 | EEPROM 7 位地址 0x50 已按接线核对；供电时序、总线电容和编程方式待验证 |
+| I2C | U2 的 I2Cc 接 U4 与 U1，R5、R6 各 2.2 kΩ，上拉至 PD_LDO_3V3 | EEPROM 7 位地址 0x50 已按接线核对；供电时序、总线电容和编程方式待验证 |
 | 充电控制 | UPD1 GPIO0 经 QCE 控制 BQ CE# | 配置 GPIO 功能和极性；复位、故障状态需实测 |
 | 电池温度 | 用户当前无传感器，JNTC1 预留 | 保持温度检测；开路预计停充，传感器及阈值待定 |
 | 充电器 D+/D− | 两引脚未连接，外部 USB 数据另行接出 | 配置自动检测处理，核实每种启动/复位下的输入限流 |
@@ -74,11 +74,11 @@ UPD1 GPIO1/2/3/6/7/11（6、7、19、37、36、13脚）已接地；所有这些�
 
 ## EEPROM 地址核对
 
-UEEP1 CAT24C512 的 A0/A1/A2（1/2/3 脚）均接 GND，其 7 位 I²C 地址为二进制 1010000，即 0x50；TPS25751 从 I2Cc 外接 EEPROM 加载时使用的目标地址也是 0x50。网表同时确认 SDA/SCL 分别与 UPD1 的 I2Cc_SDA/SCL 同网，WP 接地，VCC 接 UPD1 的 LDO_3V3 网络。这说明地址及逻辑连线具备加载路径，并不证明 EEPROM 已写入有效镜像、供电时序正确或实际启动成功。参考 https://www.onsemi.com/pdf/datasheet/cat24c512-d.pdf 与 https://www.ti.com/lit/ds/symlink/tps25751.pdf 。
+2026-12-01 从 `power-v3.kicad_sch` 导出的网表显示，U4（CAT24C512WI-GT3）的 A0、A1、A2 分别经 R7、R8、R9 下拉至 GND，每只为 10 kΩ，对应 7 位地址 0x50。U4.5/U4.6 和 BQ25798 的 U1.15/U1.14 分别接 U2.16（I2Cc_SDA）和 U2.17（I2Cc_SCL）。R5、R6 分别将 SDA、SCL 上拉至给 U4.8 供电的 PD_LDO_3V3。中断线为 U1.21 至 U2.18。总线时序、镜像内容和实际加载仍待确认。[TPS25751 手册第 8.3.11 节](https://www.ti.com/lit/ds/symlink/tps25751.pdf#page=42) · [CAT24C512 数据手册](https://www.onsemi.com/pdf/datasheet/cat24c512-d.pdf)
 
 ## EEPROM 容量比较
 
-UEEP1 型号 CAT24C512 的标称容量为 512 kbit，即 64 KiB。TI TPS25751 EVM 原理图使用 CAT24C256（256 kbit，即 32 KiB）；从容量数量级和同系列器件角度看，现有 512 kbit 有参考依据，但更大容量不单独证明完整兼容。还需核对 TPS25751 使用的存储器地址长度、页写入、镜像区域布局、编程工具及实际生成文件，验证读取与更新。参考 https://www.onsemi.com/pdf/datasheet/cat24c512-d.pdf 与 https://www.ti.com/lit/ug/slvucp9b/slvucp9b.pdf 。
+U4 的容量为 64 KiB，满足 TI 对启动 EEPROM 至少 36 kB 的要求。CAT24C512 采用两字节存储地址和 128 字节写入页。固件配置文件、镜像大小与区域布局、更新方式和启动结果仍待核对。[TPS25751 手册第 8.3.11 节](https://www.ti.com/lit/ds/symlink/tps25751.pdf#page=42) · [CAT24C512 存储组织](https://www.onsemi.com/pdf/datasheet/cat24c512-d.pdf#page=7)
 
 ## 配置写入接口的限制
 
@@ -86,7 +86,7 @@ UEEP1 型号 CAT24C512 的标称容量为 512 kbit，即 64 KiB。TI TPS25751 EV
 
 单独编程 EEPROM 后装板、或使用隔离/受控供电的板内直接编程方式，可以作为后续研究方向；两种方式都需要检查是否与 UPD1 产生总线竞争、未供电器件通过信号反向供电、编程电压、EEPROM 页写入和镜像格式，并验证读回。当前没有定好编程工装或已验证步骤，不应直接在运行中接入外部 I²C 主机。参考 https://www.ti.com/lit/an/slvafl1/slvafl1.pdf 。
 
-UEEP1 的 WP（7脚）当前直接接 GND。CAT24C512 手册说明 WP 为高时禁止写入；因此该图接法不启用硬件写保护，支持后续采用合适的编程流程，但也意味着不能靠 WP 防止误写。若将来希望可配置写保护，应重新设计 WP 接法并兼顾固件更新与启动；本次不改线。来源：https://www.onsemi.com/pdf/datasheet/cat24c512-d.pdf 。
+U4 的 WP（7 脚）由 R10（10 kΩ）下拉至 GND。CAT24C512 手册说明 WP 为高时禁止写入；因此该图接法不启用硬件写保护，支持后续采用合适的编程流程，但也意味着不能靠 WP 防止误写。若将来希望可配置写保护，应重新设计 WP 接法并兼顾固件更新与启动；本次不改线。来源：https://www.onsemi.com/pdf/datasheet/cat24c512-d.pdf 。
 
 UEEP1 的 CAT24C512 一页为 128 字节，而 EVM 的 CAT24C256 一页为 64 字节；两者均用两个字节的存储地址。自行编程时需要按目标器件的页边界拆分写入、等待内部写入完成并完整读回比较；跨页连续写入可能在页内回绕覆盖。用 64 字节分块并不能脱离起始地址对齐检查自动保证正确。TI 控制器在线更新流程与直接写 EEPROM 是两套流程，不能未经确认混用。参考 https://www.onsemi.com/pdf/datasheet/cat24c512-d.pdf 和 https://www.onsemi.com/pdf/datasheet/cat24c256-d.pdf 。
 
@@ -94,7 +94,7 @@ UEEP1 的 CAT24C512 一页为 128 字节，而 EVM 的 CAT24C256 一页为 64 �
 
 输入检测复位补充：BQ25798 的 AUTO_INDET_EN 位在 WATCHDOG 或 REG_RST 后恢复为 1；如果未来配置把它关闭，不能假设这一设置永久保持。即使该位被关闭，IINDPM 只保持先前寄存器值，并不会自动变成某个安全限值。应核实看门狗策略、复位后 PD 控制器重新配置的时序、外部 ILIM 与端口辅助支路；未确认前不能宣称满足所有 Type-C 输入电流限制。参考 https://www.ti.com/lit/ds/symlink/bq25798.pdf 7.3.4.5 和 REG11。
 
-UPD1 的 26/27 脚补充核验：TPS25751D 手册表 5-1 指出 GPIO4/USB_P/LD1 与 GPIO5/USB_N/LD2 未使用时应接 GND；它们也可参与 BC1.2 或液体检测。当前 USB 数据线被用于外部数据接口，充电控制功能和对应 PD 配置尚未确定，因此目前不能将“未使用”当作已确认，也不能只为消除 ERC 就直接接地或接 D+/D−。若确定禁用这些功能并保证复位/配置全过程不驱动接地脚，按手册接地；否则按最终复用功能设计，避免总线冲突。来源：https://www.ti.com/lit/ds/symlink/tps25751.pdf 。
+2026-11-17 迁移稿的 UPD1 复用脚审核记录（当前 U2 接法见文首）：TPS25751D 手册表 5-1 指出 GPIO4/USB_P/LD1 与 GPIO5/USB_N/LD2 未使用时应接 GND；它们也可参与 BC1.2 或液体检测。当前 USB 数据线被用于外部数据接口，充电控制功能和对应 PD 配置尚未确定，因此目前不能将“未使用”当作已确认，也不能只为消除 ERC 就直接接地或接 D+/D−。若确定禁用这些功能并保证复位/配置全过程不驱动接地脚，按手册接地；否则按最终复用功能设计，避免总线冲突。来源：https://www.ti.com/lit/ds/symlink/tps25751.pdf 。
 
 TI SLVAFL1 的在线更新示例使用低/高两个区域和区域指针，示例数据块不超过 32 字节；不能把它等同于 CAT24C512 的 128 字节物理页大小，也不能因为电源板 EEPROM 是 64KiB 就自行把高区域放在容量中点。实际区域位置、指针及镜像格式须按所用 TPS25751 工具版本的导出结果与官方流程确认。当前 I2Ct 接地，文中在线更新接口尚未引出。来源 https://www.ti.com/lit/an/slvafl1/slvafl1.pdf 。
 
