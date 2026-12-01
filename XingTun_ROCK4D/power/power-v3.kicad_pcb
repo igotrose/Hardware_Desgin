@@ -7224,7 +7224,7 @@
 			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "Net-(U5-ISP)")
+			(net "/12V 输出/12V_PRE_SENSE")
 			(pintype "passive")
 			(uuid "315cf4c3-dc9b-402f-a3dc-a2b1339e2f72")
 		)
@@ -7244,7 +7244,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "8eee8cbb-36f4-49cd-a8b8-f2102c587e25")
-		(at 114.96 117.89 180)
+		(at 114.96 118.03 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C45"
@@ -7300,6 +7300,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7387,7 +7388,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U5-ISP)")
+			(net "/12V 输出/12V_PRE_SENSE")
 			(pintype "passive")
 			(uuid "b144443f-88c4-4ceb-91cd-3bbb7161af06")
 		)
@@ -9778,7 +9779,7 @@
 	(footprint "lcsc_reference:C1210"
 		(layer "B.Cu")
 		(uuid "d3e71162-b7aa-4563-b494-4ba5abac3d64")
-		(at 108.35 120.8 90)
+		(at 108.35 121.61 90)
 		(property "Reference" "C15"
 			(at 0 0 90)
 			(layer "B.SilkS")
@@ -10026,25 +10027,26 @@
 			)
 		)
 	)
-	(footprint "power_audit_fixed:SPM6530T_1R0M120_TDK"
+	(footprint "Inductor_SMD:L_Coilcraft_XAL5030-XXX"
 		(layer "F.Cu")
 		(uuid "e3b72c0a-a475-474e-85d4-0c09e8521c7f")
-		(at 114.4959 112.575 90)
-		(descr "1.0uH ±20%")
+		(at 114.96 112.2541 -90)
+		(descr "Inductor, Coilcraft, XAL5030-XXX, 5.48x5.68x3.1mm, (https://www.coilcraft.com/getmedia/49bc46c8-4b2c-45b9-9b6c-2eaa235ea698/xal50xx.pdf)")
+		(tags "xal")
 		(property "Reference" "L1"
-			(at 0 0 90)
+			(at 0 -3.79 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "a968bff8-9f1b-47bb-b0cb-c04a89b29412")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.13)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "1uH"
-			(at 0 4 90)
+			(at 0 3.79 270)
 			(layer "F.Fab")
 			(uuid "515474af-990a-466d-a12c-350d22b67e8d")
 			(effects
@@ -10054,8 +10056,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 0 0 90)
+		(property "Datasheet" "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal50xx/xal5030-102/"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "94506a62-494b-40a0-8933-24ab98233786")
@@ -10065,8 +10067,8 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
-			(at 0 0 90)
+		(property "Description" "充电级屏蔽电感，1 µH，±20%，候选 XAL5030-102MEC"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3c2447e8-66be-4d14-b862-b10ddc47d64b")
@@ -10076,26 +10078,25 @@
 				)
 			)
 		)
-		(property "Candidate_MPN" "SPM6530T-1R0M120"
-			(at 0 0 90)
+		(property "Candidate_MPN" "XAL5030-102MEC"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e713a005-b3a1-4897-a621-6e5a957e4271")
+			(uuid "891891d1-6bb2-40af-831b-d3464b6cac57")
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
-		(property "Candidate_LCSC" "C87572"
-			(at 0 0 90)
-			(layer "F.Fab")
+		(property "KiLib_Generator" "inductor/SMD"
+			(at 0 0 270)
+			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c4e32b53-1451-4901-94fa-4f276458d421")
+			(uuid "571dc1c5-fbd1-414b-81d0-c6847253c66e")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -10105,32 +10106,72 @@
 		(sheetfile "充电与电池.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.85 2.95)
+			(end -2.85 -2.95)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0dbf070a-1e2d-4c82-9ce1-15551a0d1ea9")
+		)
+		(fp_line
+			(start 2.85 2.95)
+			(end -2.85 2.95)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cda04638-a92e-4496-bf7f-02f65866cc22")
+		)
+		(fp_line
+			(start -2.85 -2.95)
+			(end 2.85 -2.95)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ccb51bfc-e2ba-41af-b2bd-cbe6213ea1c3")
+		)
+		(fp_line
+			(start 2.85 -2.95)
+			(end 2.85 2.95)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "943b1a24-3515-4e4b-8c87-3af943a9fb9d")
+		)
 		(fp_rect
-			(start -3.95 -3.5)
-			(end 3.95 3.5)
+			(start -2.99 -3.09)
+			(end 2.99 3.09)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "93f8ec63-8d1c-4a84-9a38-16fef4471b6e")
+			(uuid "13ba3479-ca65-4a64-b75f-f949bd6ac302")
 		)
 		(fp_rect
-			(start -3.55 -3.25)
-			(end 3.55 3.25)
+			(start -2.74 -2.84)
+			(end 2.74 2.84)
 			(stroke
 				(width 0.1)
-				(type default)
+				(type solid)
 			)
 			(fill no)
 			(layer "F.Fab")
-			(uuid "b3bc6751-c94d-4e95-a3f1-112b9abd0ab7")
+			(uuid "7903d4a7-efde-4f80-a20d-9d43cd2485d3")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
-			(uuid "b62da677-16f2-4f88-ab74-552823d3c29e")
+			(uuid "55be5881-10c3-4078-ad4e-b165f32560fc")
 			(effects
 				(font
 					(size 1 1)
@@ -10138,25 +10179,38 @@
 				)
 			)
 		)
-		(pad "1" smd rect
-			(at -2.775 0 90)
-			(size 1.85 3.4)
+		(pad "1" smd roundrect
+			(at -1.655 0 270)
+			(size 1.18 4.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.211864)
 			(net "/充电与电池/SW2")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "5cba0651-f3b7-4279-899e-1f1e83f12529")
 		)
-		(pad "2" smd rect
-			(at 2.775 0 90)
-			(size 1.85 3.4)
+		(pad "2" smd roundrect
+			(at 1.655 0 270)
+			(size 1.18 4.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.211864)
 			(net "/充电与电池/SW1")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "12b16d20-4e64-4216-9263-6564c12cfe50")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Coilcraft_XAL5030-XXX.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "lcsc_reference:C1206"
 		(layer "F.Cu")
@@ -11865,7 +11919,7 @@
 			(size 1.15 2.7)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.217391)
-			(net "Net-(U5-ISP)")
+			(net "/12V 输出/12V_PRE_SENSE")
 			(pintype "passive")
 			(uuid "6d12a2ab-811c-4d9d-8fb2-fd4d2386ddd1")
 		)
@@ -13621,27 +13675,27 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_2512_6332Metric"
+	(footprint "power_audit_fixed:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm"
 		(layer "B.Cu")
 		(uuid "2ed0e427-ef0d-43eb-abcb-c7a69f73b8bf")
-		(at 110.2054 114.855)
-		(descr "Resistor SMD 2512 (6332 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
-		(tags "resistor")
+		(at 110.72 114.37 -90)
+		(descr "Vishay WSK2512 four-terminal shunt, 5 to 200 mOhm, T = 1.19 mm (https://www.vishay.com/docs/30108/wsk2512.pdf)")
+		(tags "resistor shunt WSK2512")
 		(property "Reference" "R20"
-			(at 0 0 90)
+			(at 0 2.65 90)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "4231c824-bfbb-443b-bac6-f6ca40b4d53b")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.13)
+					(size 1 1)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
 		(property "Value" "10mΩ"
-			(at 0 -2.63 0)
+			(at 0 -2.65 90)
 			(layer "B.Fab")
 			(uuid "a39669fd-12f9-42c9-b4ef-2785280da71b")
 			(effects
@@ -13652,38 +13706,43 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
-			(at 0 0 0)
+		(property "Datasheet" "https://www.vishay.com/docs/30108/wsk2512.pdf"
+			(at 0 0 90)
+			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "1ef26d1e-de6b-44f1-befd-61f8a9919b6b")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
-		(property "Description" "电流采样电阻，1%，1 W，候选"
-			(at 0 0 0)
+		(property "Description" "四端电流采样电阻，10 mΩ，±1%，1 W，候选 WSK2512R0100FEA"
+			(at 0 0 90)
+			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "03d68708-295c-434f-9568-a879f2899910")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
+		(property "Candidate_MPN" "WSK2512R0100FEA"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "88bb7c45-9688-435b-acca-cf38802b45f2")
+			(uuid "8072e853-26d7-4e75-927a-0faf409b763f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -13695,51 +13754,189 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -2.177064 -1.71)
-			(end 2.177064 -1.71)
+			(start -1.67 1.7)
+			(end 2.53 1.7)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "93bc861d-9b62-49a3-9aea-c52e57915919")
+			(uuid "4b1f44de-3738-470b-bae8-2f390f172da0")
 		)
 		(fp_line
-			(start -2.177064 1.71)
-			(end 2.177064 1.71)
+			(start -2.5 -1.7)
+			(end 1.67 -1.7)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "da07400d-8d00-4651-ab72-7e3e3e14f372")
+			(uuid "180b15ac-c891-4b40-9bab-3c91f0500a78")
 		)
-		(fp_rect
-			(start -3.83 1.93)
-			(end 3.83 -1.93)
+		(fp_line
+			(start -4.38 1.9)
+			(end 4.38 1.9)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
-			(fill no)
 			(layer "B.CrtYd")
-			(uuid "aa3fd862-2621-4db0-a5a7-9ed7201cf661")
+			(uuid "e1cf30f1-c645-41af-a6cb-bd3f094b1aaa")
 		)
-		(fp_rect
-			(start -3.15 1.6)
-			(end 3.15 -1.6)
+		(fp_line
+			(start 4.38 1.9)
+			(end 4.38 -1.9)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "aa8a5af6-f7de-46d6-a768-f837221113ca")
+		)
+		(fp_line
+			(start -4.38 -1.9)
+			(end -4.38 1.9)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "02966dba-f30e-4709-a251-fc442810a17d")
+		)
+		(fp_line
+			(start 4.38 -1.9)
+			(end -4.38 -1.9)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "48f80659-38ea-41f1-86cc-a94161d78251")
+		)
+		(fp_line
+			(start -3.175 1.59)
+			(end 3.175 1.59)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(fill no)
 			(layer "B.Fab")
-			(uuid "7f82d941-b824-44a2-ad72-e2d5dcd55341")
+			(uuid "c4623e31-87e6-40f9-911f-06db0cfcc65a")
+		)
+		(fp_line
+			(start 2.79 0.94)
+			(end 3.17 0.94)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "a935d6ae-910f-4740-a7be-58745dcc1fc7")
+		)
+		(fp_line
+			(start 3.175 0.94)
+			(end 3.175 1.59)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "2b55f7e7-04a6-4f7d-8eeb-7f1defb154a3")
+		)
+		(fp_line
+			(start 2.79 0.32)
+			(end 2.79 0.94)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "7d669e9a-01b0-4a7e-9149-2f72b793bc25")
+		)
+		(fp_line
+			(start 2.79 0.32)
+			(end 3.17 0.32)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "a2bfa070-9f4a-4edc-9643-8516180aeb16")
+		)
+		(fp_line
+			(start 3.175 0.32)
+			(end 3.175 -1.59)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "1e4aa495-6337-4be2-b154-cd6c72532b61")
+		)
+		(fp_line
+			(start -3.175 -0.32)
+			(end -3.175 1.59)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "8a88c8ec-3e01-4bcf-875b-cb53f059ef73")
+		)
+		(fp_line
+			(start -3.175 -0.32)
+			(end -2.795 -0.32)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "f71ef1f1-3139-4819-b8be-0e18fd5f83de")
+		)
+		(fp_line
+			(start -3.175 -0.94)
+			(end -2.795 -0.94)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "ce17c21c-7dae-43ce-b5a2-3f021c4a71e2")
+		)
+		(fp_line
+			(start -3.175 -0.94)
+			(end -3.175 -1.59)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "da980189-4205-42b6-a81a-24b7b298dd4c")
+		)
+		(fp_line
+			(start -2.795 -0.94)
+			(end -2.795 -0.32)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "d23a1780-dcc8-4500-9b20-b1b528e700a9")
+		)
+		(fp_line
+			(start 3.175 -1.59)
+			(end -3.175 -1.59)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "08216a95-22e4-4dd6-93f3-caafc672c1a7")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "B.Fab")
-			(uuid "9c387fa3-0a8d-49ca-9116-208b0aa33de0")
+			(uuid "13d8496d-db05-4048-8fbf-a356ac45cd8a")
 			(effects
 				(font
 					(size 1 1)
@@ -13749,25 +13946,43 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -2.9625 0)
-			(size 1.225 3.35)
+			(at -2.985 0.635 270)
+			(size 2.29 2.03)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.204082)
+			(roundrect_rratio 0.12)
 			(net "/12V 输出/12V_REG")
 			(pintype "passive")
 			(uuid "e713c850-e660-454a-95ff-7545e8fe3b92")
 		)
 		(pad "2" smd roundrect
-			(at 2.9625 0)
-			(size 1.225 3.35)
+			(at -3.43 -1.27 270)
+			(size 1.4 0.76)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.204082)
-			(net "Net-(U5-ISP)")
+			(roundrect_rratio 0.12)
+			(net "/12V 输出/ISENSE_N")
+			(pintype "passive")
+			(uuid "efbb3bcb-4511-475e-9e1d-fabb8d11d44e")
+		)
+		(pad "3" smd roundrect
+			(at 3.43 1.27 270)
+			(size 1.4 0.76)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
+			(net "/12V 输出/ISENSE_P")
+			(pintype "passive")
+			(uuid "f81b72d7-a0a5-4f8f-91e3-57b892c1aded")
+		)
+		(pad "4" smd roundrect
+			(at 2.985 -0.635 270)
+			(size 2.29 2.03)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.12)
+			(net "/12V 输出/12V_PRE_SENSE")
 			(pintype "passive")
 			(uuid "39266683-3b9e-448c-a426-f975e601120e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_2512_6332Metric.step"
+		(model "${KIPRJMOD}/models/WSK2512_5mR_to_200mR.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15666,7 +15881,7 @@
 			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "Net-(U5-ISP)")
+			(net "/12V 输出/12V_PRE_SENSE")
 			(pintype "passive")
 			(uuid "5aa4ae61-2250-4a00-b1af-7e758e22d6c8")
 		)
@@ -16183,7 +16398,7 @@
 			(size 1.15 2.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "Net-(U5-ISP)")
+			(net "/12V 输出/12V_PRE_SENSE")
 			(pintype "passive")
 			(uuid "84b345ec-ad56-4866-a088-57bcd4cbddfb")
 		)
@@ -18718,7 +18933,7 @@
 	(footprint "lcsc_reference:R0603"
 		(layer "B.Cu")
 		(uuid "9d2c63f1-8a7c-4814-afc1-b02a77711bb2")
-		(at 111.6854 111.285 90)
+		(at 107.48 116.9 90)
 		(property "Reference" "R4"
 			(at 0 0 90)
 			(layer "B.SilkS")
@@ -20569,7 +20784,7 @@
 	(footprint "lcsc_reference:R0603"
 		(layer "B.Cu")
 		(uuid "b68cbb77-3329-457d-af55-d14d9dd0ef21")
-		(at 110.0954 111.0624 90)
+		(at 107.48 113.7 90)
 		(property "Reference" "R9"
 			(at 0 0 90)
 			(layer "B.SilkS")
@@ -23488,7 +23703,7 @@
 			(size 0.25 3.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.2)
-			(net "Net-(U5-ISP)")
+			(net "/12V 输出/12V_PRE_SENSE")
 			(pinfunction "VOUT_11")
 			(pintype "power_out")
 			(uuid "d652320d-5b89-4a4b-b5e0-d6a091808470")
@@ -23498,7 +23713,7 @@
 			(size 0.25 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
-			(net "Net-(U5-ISP)")
+			(net "/12V 输出/ISENSE_P")
 			(pinfunction "ISP_12")
 			(pintype "input")
 			(uuid "2ebecf37-d9d4-44db-9c1e-3b690a761bbb")
@@ -23508,7 +23723,7 @@
 			(size 0.25 0.65)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
-			(net "/12V 输出/12V_REG")
+			(net "/12V 输出/ISENSE_N")
 			(pinfunction "ISN_13")
 			(pintype "input")
 			(uuid "9a0d6cd0-cbf0-40eb-b004-e6e6cd0c3168")
@@ -24595,7 +24810,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
 		(uuid "ff64d8d9-0370-42e9-9b91-209dbf005f51")
-		(at 113.3054 111.255 90)
+		(at 113.42 112.78 90)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R14"
@@ -27141,32 +27356,8 @@
 		(uuid "d3976bad-ebe5-418a-bfc6-adce062a0332")
 	)
 
-	(segment
-		(start 115.44 117.89)
-		(end 115.44 118.0)
-		(width 0.39)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "6409e0c2-ce20-4481-bfa3-3679e21a03e2")
-	)
 
-	(segment
-		(start 115.44 118.0)
-		(end 114.755 118.685)
-		(width 0.39)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "2b6a88c7-c0c9-48bb-a445-f930fad3b713")
-	)
 
-	(segment
-		(start 114.755 118.685)
-		(end 114.755 120.31)
-		(width 0.22)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "49813a09-11b7-4369-8786-4116d781cf83")
-	)
 
 	(segment
 		(start 114.755 120.31)
@@ -27195,14 +27386,6 @@
 		(uuid "ff492ac3-1e45-48a7-b38b-cf4b43d71ea2")
 	)
 
-	(segment
-		(start 115.44 117.89)
-		(end 116.5354 117.89)
-		(width 0.42)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "c1d1f82a-1e33-4e08-8b0d-239b90534a42")
-	)
 
 	(segment
 		(start 116.5354 117.89)
@@ -27299,81 +27482,17 @@
 		(end 116.1354 116.71)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "Net-(U5-ISP)")
+		(net "/12V 输出/12V_PRE_SENSE")
 		(uuid "a186e05a-6edb-4bcc-96c4-128255ac8b5b")
 	)
 
-	(segment
-		(start 116.1354 116.71)
-		(end 115.7454 117.1)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "c53e2729-e49b-4976-88de-d8fe9521c263")
-	)
 
-	(segment
-		(start 115.7454 117.1)
-		(end 115.3 117.1)
-		(width 0.44)
-		(layer "B.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "9caa90be-d5b8-4c68-966e-3a9f97dcca38")
-	)
 
-	(segment
-		(start 115.3 117.1)
-		(end 114.58 117.1)
-		(width 0.44)
-		(layer "B.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "17b32b1d-6476-4454-a89b-16d4ebc1e972")
-	)
 
-	(via
-		(at 115.3 117.1)
-		(size 0.54)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "d7b48dd6-6b66-46a8-be1b-cf413661c028")
-	)
 
-	(via
-		(at 114.58 117.1)
-		(size 0.54)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "1cd0c338-8690-416f-bb4b-900411f2ec95")
-	)
 
-	(segment
-		(start 115.3 117.1)
-		(end 114.58 117.1)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "c069ea82-a5bc-4bef-b9fa-c3e598cb498f")
-	)
 
-	(segment
-		(start 114.58 117.1)
-		(end 114.58 117.7)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "c1f97d8f-6bf9-4207-b22b-a1c54f684f07")
-	)
 
-	(segment
-		(start 114.58 117.7)
-		(end 114.48 117.8)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "18fc9188-5829-41c6-a1ca-89aa2ef42dda")
-	)
 
 	(segment
 		(start 117.4 118.1)
@@ -27407,7 +27526,7 @@
 		(end 114.29 118.18)
 		(width 0.52)
 		(layer "F.Cu")
-		(net "Net-(U5-ISP)")
+		(net "/12V 输出/12V_PRE_SENSE")
 		(uuid "7769c67c-4535-4655-b3ad-8cf0af4dd594")
 	)
 
@@ -27416,7 +27535,7 @@
 		(end 113.005 119.465)
 		(width 0.52)
 		(layer "F.Cu")
-		(net "Net-(U5-ISP)")
+		(net "/12V 输出/12V_PRE_SENSE")
 		(uuid "0eb32650-9393-44dd-8381-80ab0d522938")
 	)
 
@@ -27659,72 +27778,16 @@
 		(end 111.76 119.215)
 		(width 0.85)
 		(layer "F.Cu")
-		(net "Net-(U5-ISP)")
+		(net "/12V 输出/12V_PRE_SENSE")
 		(uuid "b64934dd-5f3b-4984-a340-4742a8fac988")
 	)
 
-	(segment
-		(start 111.76 119.215)
-		(end 111.76 117.9)
-		(width 0.85)
-		(layer "F.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "3ef78464-cb24-42c4-8b2e-d0cb4630503b")
-	)
 
-	(via
-		(at 111.76 117.9)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "0528eea4-7e5f-45d7-8d91-37fd30fd4df5")
-	)
 
-	(via
-		(at 112.5 117.9)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "639c3c6d-0d16-4cf0-8fee-4272ab6fddc1")
-	)
 
-	(segment
-		(start 111.76 117.9)
-		(end 112.5 117.9)
-		(width 0.69)
-		(layer "F.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "846cc94c-1f05-4369-8109-cc232828f054")
-	)
 
-	(segment
-		(start 111.76 117.9)
-		(end 112.5 117.9)
-		(width 0.79)
-		(layer "B.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "4bc5308b-24dc-4e8a-9328-1453801fd184")
-	)
 
-	(segment
-		(start 112.5 117.9)
-		(end 113.1679 117.2321)
-		(width 0.79)
-		(layer "B.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "40be9ea0-a1ab-46d7-af67-c672ea1fdb2a")
-	)
 
-	(segment
-		(start 113.1679 117.2321)
-		(end 113.1679 116.25)
-		(width 0.79)
-		(layer "B.Cu")
-		(net "Net-(U5-ISP)")
-		(uuid "0ccc510a-ac8b-4615-ae58-2710871964d5")
-	)
 
 	(segment
 		(start 124.0 118.725)
@@ -27922,6 +27985,403 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "dfc4c8ea-8004-4658-bc18-dbd372d5c044")
+	)
+
+
+	(segment
+		(start 111.76 119.215)
+		(end 112.665 118.31)
+		(width 0.85)
+		(layer "F.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "5508de78-cf8d-463e-8852-c4ef165543a0")
+	)
+
+	(segment
+		(start 112.665 118.31)
+		(end 113.04 118.31)
+		(width 0.85)
+		(layer "F.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "acc9261f-fe06-48db-96af-a987b3651c67")
+	)
+
+	(via
+		(at 113.04 118.31)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "1129ad64-acb2-46dc-8273-6a32f4acc74d")
+	)
+
+	(via
+		(at 113.04 117.58)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "90559a5f-a5a6-4a1d-8e50-91c58e459dee")
+	)
+
+	(segment
+		(start 113.04 118.31)
+		(end 113.04 117.58)
+		(width 0.75)
+		(layer "F.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "95a9998e-b79e-4745-98f8-16b95ffd90dc")
+	)
+
+	(segment
+		(start 113.04 118.31)
+		(end 113.04 117.58)
+		(width 0.87)
+		(layer "B.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "aabadd8e-11b0-475c-b6e7-d1b2f68abb2b")
+	)
+
+	(segment
+		(start 113.04 117.58)
+		(end 112.89 117.43)
+		(width 0.87)
+		(layer "B.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "7ceb963d-7ea0-4edf-a0f1-e9fea6810ac0")
+	)
+
+	(segment
+		(start 112.89 117.43)
+		(end 112.09 117.43)
+		(width 0.87)
+		(layer "B.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "91721bde-cb55-40e4-80de-a48bf81ae520")
+	)
+
+	(segment
+		(start 115.44 118.03)
+		(end 116.4954 118.03)
+		(width 0.42)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "abb77573-0e80-42ea-8669-a3718efb6963")
+	)
+
+	(segment
+		(start 116.4954 118.03)
+		(end 116.5854 117.94)
+		(width 0.42)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "d9df5f58-47ce-4ff6-9a4e-e92c93b17bc7")
+	)
+
+	(segment
+		(start 115.52 118.03)
+		(end 114.755 118.795)
+		(width 0.31)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "c4dab687-1503-489d-a618-e827773c5874")
+	)
+
+	(segment
+		(start 114.755 118.795)
+		(end 114.755 120.31)
+		(width 0.22)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "d71c67ae-01b2-4e7e-8b0e-5ff8dfc515de")
+	)
+
+	(segment
+		(start 116.1354 116.71)
+		(end 115.4304 117.415)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "e0751739-2429-467e-ba59-63fb80c5ec98")
+	)
+
+	(segment
+		(start 115.4304 117.415)
+		(end 114.88 117.415)
+		(width 0.4)
+		(layer "B.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "00f20999-d840-497e-9c43-e64e10483f1d")
+	)
+
+	(segment
+		(start 114.88 117.415)
+		(end 114.16 117.415)
+		(width 0.4)
+		(layer "B.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "97aa7618-68c3-4b80-8f7a-3e97721ed73e")
+	)
+
+	(via
+		(at 114.88 117.415)
+		(size 0.54)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "9d08ea61-4f2f-4ac2-bfac-80ff15790220")
+	)
+
+	(via
+		(at 114.16 117.415)
+		(size 0.54)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "d543c671-25d5-446b-aad4-312c7c5bb306")
+	)
+
+	(segment
+		(start 114.88 117.415)
+		(end 114.16 117.415)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "d1679440-9d16-4d94-bcdd-8cb601d5e091")
+	)
+
+	(segment
+		(start 114.88 117.415)
+		(end 114.88 117.465)
+		(width 0.41)
+		(layer "F.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "344f8e92-faa3-40f1-8de1-06380940d339")
+	)
+
+	(segment
+		(start 114.88 117.465)
+		(end 114.63 117.715)
+		(width 0.41)
+		(layer "F.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "3a21a5e4-2911-4117-9276-ccf7db7bcfeb")
+	)
+
+	(segment
+		(start 114.63 117.715)
+		(end 114.63 117.91)
+		(width 0.41)
+		(layer "F.Cu")
+		(net "/12V 输出/12V_PRE_SENSE")
+		(uuid "5bacde5c-96d4-41fd-979d-b7ac2294fb76")
+	)
+
+	(segment
+		(start 115.6354 116.33)
+		(end 115.6354 116.58)
+		(width 0.18)
+		(layer "B.Cu")
+		(net "/12V 输出/ISENSE_P")
+		(uuid "1e0493d1-83cf-4dc0-b1d1-078193270d74")
+	)
+
+	(segment
+		(start 115.6354 116.58)
+		(end 115.3754 116.84)
+		(width 0.18)
+		(layer "B.Cu")
+		(net "/12V 输出/ISENSE_P")
+		(uuid "9556ccc8-82af-40d4-a0da-ecf460a5e106")
+	)
+
+	(segment
+		(start 115.3754 116.84)
+		(end 113.84 116.84)
+		(width 0.18)
+		(layer "B.Cu")
+		(net "/12V 输出/ISENSE_P")
+		(uuid "b5e0bc9d-238d-48d2-a7e9-701910fadb8a")
+	)
+
+	(segment
+		(start 113.84 116.84)
+		(end 112.72 115.72)
+		(width 0.18)
+		(layer "B.Cu")
+		(net "/12V 输出/ISENSE_P")
+		(uuid "b4c3ae7c-19c1-4eb9-8d00-38df0e518042")
+	)
+
+	(segment
+		(start 112.72 115.72)
+		(end 110.34 115.72)
+		(width 0.18)
+		(layer "B.Cu")
+		(net "/12V 输出/ISENSE_P")
+		(uuid "8c07d537-c819-4596-9968-f99f8bd089df")
+	)
+
+	(segment
+		(start 110.34 115.72)
+		(end 109.45 116.61)
+		(width 0.18)
+		(layer "B.Cu")
+		(net "/12V 输出/ISENSE_P")
+		(uuid "b747d6e8-f8d1-4954-92d1-c13e9d2e9302")
+	)
+
+	(segment
+		(start 109.45 116.61)
+		(end 109.45 117.75)
+		(width 0.18)
+		(layer "B.Cu")
+		(net "/12V 输出/ISENSE_P")
+		(uuid "d1ef9293-7a93-4ccc-81a9-28b2829b3836")
+	)
+
+	(segment
+		(start 115.1354 116.235)
+		(end 114.9404 116.43)
+		(width 0.18)
+		(layer "B.Cu")
+		(net "/12V 输出/ISENSE_N")
+		(uuid "e783bd2a-85b4-4b38-b8fc-7a9fef4aedd9")
+	)
+
+	(segment
+		(start 114.9404 116.43)
+		(end 114.01 116.43)
+		(width 0.18)
+		(layer "B.Cu")
+		(net "/12V 输出/ISENSE_N")
+		(uuid "6e6d2e56-7709-4ac4-950f-6185e6b9beec")
+	)
+
+	(segment
+		(start 114.01 116.43)
+		(end 112.89 115.31)
+		(width 0.18)
+		(layer "B.Cu")
+		(net "/12V 输出/ISENSE_N")
+		(uuid "58ae7dc5-ddc2-4afb-bf76-5d0c3b90d284")
+	)
+
+	(segment
+		(start 112.89 115.31)
+		(end 112.15 115.31)
+		(width 0.18)
+		(layer "B.Cu")
+		(net "/12V 输出/ISENSE_N")
+		(uuid "a8eb3a23-0bef-4a21-a637-ff446184b5f8")
+	)
+
+	(segment
+		(start 112.15 115.31)
+		(end 111.99 115.15)
+		(width 0.18)
+		(layer "B.Cu")
+		(net "/12V 输出/ISENSE_N")
+		(uuid "c978a6cc-ff80-4739-97e7-ef6b50a5886a")
+	)
+
+	(segment
+		(start 111.99 115.15)
+		(end 111.99 111.18)
+		(width 0.18)
+		(layer "B.Cu")
+		(net "/12V 输出/ISENSE_N")
+		(uuid "7af3b4f2-c8be-4694-bb9f-c2a399c939e5")
+	)
+
+	(segment
+		(start 118.54 111.8041)
+		(end 118.15 111.8041)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/充电与电池/SW2")
+		(uuid "941821e2-209b-439e-90bf-a9214944d3a7")
+	)
+
+	(segment
+		(start 118.15 111.8041)
+		(end 117.86 111.5141)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/充电与电池/SW2")
+		(uuid "2d8e72b9-5565-43b5-aaed-1a38528c2669")
+	)
+
+	(segment
+		(start 117.86 111.5141)
+		(end 117.51 111.1641)
+		(width 0.55)
+		(layer "F.Cu")
+		(net "/充电与电池/SW2")
+		(uuid "cc61e9d7-baac-4cd0-b89a-22b516f85e5c")
+	)
+
+	(segment
+		(start 117.51 111.1641)
+		(end 117.155 110.8091)
+		(width 1.0)
+		(layer "F.Cu")
+		(net "/充电与电池/SW2")
+		(uuid "19a9aec6-a34d-476e-8deb-21c794afcd5f")
+	)
+
+	(segment
+		(start 117.155 110.8091)
+		(end 116.89 110.8091)
+		(width 1.0)
+		(layer "F.Cu")
+		(net "/充电与电池/SW2")
+		(uuid "c1e8455c-fcf9-427c-b6db-a9c0b6aea0a1")
+	)
+
+	(segment
+		(start 118.54 112.7041)
+		(end 118.15 112.7041)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/充电与电池/SW1")
+		(uuid "763c59d2-cb71-4080-9de3-1bcf133b7287")
+	)
+
+	(segment
+		(start 118.15 112.7041)
+		(end 117.86 112.9941)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/充电与电池/SW1")
+		(uuid "926c9ad3-d916-4c36-b453-ef66d8370ac5")
+	)
+
+	(segment
+		(start 117.86 112.9941)
+		(end 117.51 113.3441)
+		(width 0.55)
+		(layer "F.Cu")
+		(net "/充电与电池/SW1")
+		(uuid "30f4ba31-ec09-417f-b0a4-01cf190a7d1e")
+	)
+
+	(segment
+		(start 117.51 113.3441)
+		(end 117.155 113.6991)
+		(width 1.0)
+		(layer "F.Cu")
+		(net "/充电与电池/SW1")
+		(uuid "9d259778-3ff5-4194-a49a-c5cd70a2110f")
+	)
+
+	(segment
+		(start 117.155 113.6991)
+		(end 116.89 113.6991)
+		(width 1.0)
+		(layer "F.Cu")
+		(net "/充电与电池/SW1")
+		(uuid "bb16c79d-9b0a-4e32-a939-4277ad762881")
 	)
 
 )
