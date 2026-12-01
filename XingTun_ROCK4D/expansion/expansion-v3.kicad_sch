@@ -22812,7 +22812,7 @@
 				)
 			)
 		)
-		(property "Description" "电阻类型:厚膜电阻;阻值:49.9kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/°C;"
+		(property "Description" "4.99kΩ，薄膜电阻，±0.1%，100 mW"
 			(at 359.41 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -22867,7 +22867,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "49.9kΩ ±1% 100mW 厚膜电阻"
+		(property "LCSC Part Name" "4.99kΩ，薄膜电阻，±0.1%，100 mW"
 			(at 542.29 473.71 0)
 			(hide yes)
 			(show_name no)
@@ -26801,7 +26801,7 @@
 				)
 			)
 		)
-		(property "Description" "电阻类型:厚膜电阻;阻值:432kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/°C;"
+		(property "Description" "42.2kΩ，薄膜电阻，±0.1%，100 mW"
 			(at 350.52 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -26856,7 +26856,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "厚膜电阻 432kΩ ±1%"
+		(property "LCSC Part Name" "42.2kΩ，薄膜电阻，±0.1%，100 mW"
 			(at 27.94 325.12 0)
 			(hide yes)
 			(show_name no)
@@ -32656,7 +32656,7 @@
 				)
 			)
 		)
-		(property "Description" "容值:5pF;额定电压:50V;温度系数:NP0;"
+		(property "Description" "56pF，C0G，50 V，±5%"
 			(at 350.52 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -32711,7 +32711,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "±0.25pF 5pF 50V"
+		(property "LCSC Part Name" "56pF，C0G，50 V，±5%"
 			(at 673.1 -38.1 0)
 			(hide yes)
 			(show_name no)
