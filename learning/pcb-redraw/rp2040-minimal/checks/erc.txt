@@ -1,0 +1,361 @@
+ERC report (2026-12-01T18:49:41, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[pin_to_pin]: 类型为 电源输出 和 电源输出 的引脚已连接
+    ; error
+    @(85.09 mm, 45.72 mm): Symbol U1 引脚 2 [OUT, 电源输出, 图线]
+    @(85.09 mm, 43.18 mm): Symbol U1 引脚 4 [OUT, 电源输出, 图线]
+[wire_dangling]: Wires not connected to anything
+    ; error
+    @(107.95 mm, 158.75 mm): 垂直线, 长度 0.635 mm
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(22.86 mm, 49.53 mm): 符号 J1 [Connectors | USB/RP-019A1P-1JAX7V]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(22.86 mm, 49.53 mm): 符号 J1 [Connectors | USB/RP-019A1P-1JAX7V]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(22.86 mm, 261.62 mm): 符号 MH1 [Mechanical | Mounting_Holes/RP-01H...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(22.86 mm, 261.62 mm): 符号 MH1 [Mechanical | Mounting_Holes/RP-01H...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(22.86 mm, 266.70 mm): 符号 MH2 [Mechanical | Mounting_Holes/RP-01H...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(22.86 mm, 266.70 mm): 符号 MH2 [Mechanical | Mounting_Holes/RP-01H...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(22.86 mm, 271.78 mm): 符号 MH3 [Mechanical | Mounting_Holes/RP-01H...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(22.86 mm, 271.78 mm): 符号 MH3 [Mechanical | Mounting_Holes/RP-01H...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(22.86 mm, 276.86 mm): 符号 MH4 [Mechanical | Mounting_Holes/RP-01H...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(22.86 mm, 276.86 mm): 符号 MH4 [Mechanical | Mounting_Holes/RP-01H...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(25.40 mm, 127.00 mm): 符号 J2 [Connectors | Pin_Headers/RP-01JV5X...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(25.40 mm, 127.00 mm): 符号 J2 [Connectors | Pin_Headers/RP-01JV5X...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(27.94 mm, 67.31 mm): 符号 #PWR01 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(33.02 mm, 129.54 mm): 符号 #PWR02 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(36.83 mm, 33.02 mm): 符号 #PWR029 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(38.10 mm, 55.88 mm): 符号 #PWR028 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(44.45 mm, 237.49 mm): 符号 #PWR06 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(48.26 mm, 43.18 mm): 符号 #PWR03 [PWR_NET]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(48.26 mm, 125.73 mm): 符号 R1 [Resistors | Chip | M1005/RP-019A1P...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(48.26 mm, 125.73 mm): 符号 R1 [Resistors | Chip | M1005/RP-019A1P...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(52.07 mm, 208.28 mm): 符号 C2 [Capacitors | MLCC | M1005/RP-01C89...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(52.07 mm, 208.28 mm): 符号 C2 [Capacitors | MLCC | M1005/RP-01C89...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(52.07 mm, 231.14 mm): 符号 C3 [Capacitors | MLCC | M1005/RP-01C89...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(52.07 mm, 231.14 mm): 符号 C3 [Capacitors | MLCC | M1005/RP-01C89...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(58.42 mm, 52.07 mm): 符号 C1 [Capacitors | MLCC | M2012/RP-01GYS...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(58.42 mm, 52.07 mm): 符号 C1 [Capacitors | MLCC | M2012/RP-01GYS...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(58.42 mm, 57.15 mm): 符号 #PWR04 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(63.50 mm, 116.84 mm): 符号 R2 [Resistors | Chip | M1005/RP-019A1P...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(63.50 mm, 116.84 mm): 符号 R2 [Resistors | Chip | M1005/RP-019A1P...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(68.58 mm, 219.71 mm): 符号 X1 [Frequency_Timing | Crystals/RP-01G...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(68.58 mm, 219.71 mm): 符号 X1 [Frequency_Timing | Crystals/RP-01G...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(76.20 mm, 44.45 mm): 符号 U1 [Integrated_Circuits | Power | LDO/...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(76.20 mm, 44.45 mm): 符号 U1 [Integrated_Circuits | Power | LDO/...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(76.20 mm, 53.34 mm): 符号 #PWR05 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(83.82 mm, 227.33 mm): 符号 R5 [Resistors | Chip | M1005/RP-019A1P...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(83.82 mm, 227.33 mm): 符号 R5 [Resistors | Chip | M1005/RP-019A1P...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(97.79 mm, 41.91 mm): 符号 #PWR09 [PWR_NET]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(97.79 mm, 50.80 mm): 符号 C4 [Capacitors | MLCC | M2012/RP-01GYS...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(97.79 mm, 50.80 mm): 符号 C4 [Capacitors | MLCC | M2012/RP-01GYS...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(97.79 mm, 55.88 mm): 符号 #PWR010 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(100.33 mm, 133.35 mm): 符号 U2 [Integrated_Circuits | Memory | Ser...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(100.33 mm, 133.35 mm): 符号 U2 [Integrated_Circuits | Memory | Ser...]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(107.95 mm, 158.75 mm): 垂直线, 长度 0.635 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(107.95 mm, 158.75 mm): 垂直线, 长度 0.635 mm
+[unconnected_wire_endpoint]: 未连接的连线端点
+    ; warning
+    @(107.95 mm, 158.75 mm): 垂直线, 长度 0.635 mm
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(111.76 mm, 104.14 mm): 符号 #PWR07 [PWR_NET]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(111.76 mm, 143.51 mm): 符号 #PWR08 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(118.11 mm, 110.49 mm): 符号 C5 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(118.11 mm, 110.49 mm): 符号 C5 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(118.11 mm, 115.57 mm): 符号 #PWR011 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(146.05 mm, 128.27 mm): 符号 #PWR038 [PWR_NET]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(146.05 mm, 151.13 mm): 符号 #PWR039 [PWR_NET]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(166.37 mm, 168.91 mm): 符号 #PWR034 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(191.77 mm, 191.77 mm): 符号 #PWR035 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(194.31 mm, 92.71 mm): 符号 #PWR030 [PWR_NET]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(196.85 mm, 203.20 mm): 符号 #PWR040 [PWR_NET]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(198.12 mm, 144.78 mm): 符号 U3 [Integrated_Circuits | Microcontrol...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(198.12 mm, 144.78 mm): 符号 U3 [Integrated_Circuits | Microcontrol...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(200.66 mm, 92.71 mm): 符号 #PWR031 [PWR_NET]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(204.47 mm, 203.20 mm): 符号 #PWR041 [PWR_NET]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(207.01 mm, 80.01 mm): 符号 #PWR032 [PWR_NET]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(214.63 mm, 80.01 mm): 符号 #PWR033 [PWR_NET]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(226.06 mm, 91.44 mm): 符号 R3 [Resistors | Chip | M1005/RP-01C89V...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(226.06 mm, 91.44 mm): 符号 R3 [Resistors | Chip | M1005/RP-01C89V...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(226.06 mm, 100.33 mm): 符号 R4 [Resistors | Chip | M1005/RP-01C89V...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(226.06 mm, 100.33 mm): 符号 R4 [Resistors | Chip | M1005/RP-01C89V...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(234.95 mm, 43.18 mm): 符号 C6 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(234.95 mm, 43.18 mm): 符号 C6 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(234.95 mm, 52.07 mm): 符号 #PWR012 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(246.38 mm, 35.56 mm): 符号 #PWR014 [PWR_NET]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(246.38 mm, 43.18 mm): 符号 C7 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(246.38 mm, 43.18 mm): 符号 C7 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(246.38 mm, 63.50 mm): 符号 #PWR015 [PWR_NET]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(246.38 mm, 68.58 mm): 符号 C8 [Capacitors | MLCC | M1005/RP-01GYS...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(246.38 mm, 68.58 mm): 符号 C8 [Capacitors | MLCC | M1005/RP-01GYS...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(246.38 mm, 72.39 mm): 符号 #PWR013 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(250.19 mm, 128.27 mm): 符号 #PWR037 [PWR_NET]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(250.19 mm, 151.13 mm): 符号 #PWR036 [PWR_NET]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(265.43 mm, 35.56 mm): 符号 #PWR017 [PWR_NET]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(265.43 mm, 43.18 mm): 符号 C9 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(265.43 mm, 43.18 mm): 符号 C9 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(265.43 mm, 63.50 mm): 符号 #PWR016 [PWR_NET]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(265.43 mm, 68.58 mm): 符号 C10 [Capacitors | MLCC | M1005/RP-01GYS...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(265.43 mm, 68.58 mm): 符号 C10 [Capacitors | MLCC | M1005/RP-01GYS...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(265.43 mm, 73.66 mm): 符号 #PWR018 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - BOM Directives'
+    ; warning
+    @(271.78 mm, 271.78 mm): 符号 SBREV1 [SCH_BOM_REV]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(276.86 mm, 43.18 mm): 符号 C11 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(276.86 mm, 43.18 mm): 符号 C11 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(288.29 mm, 43.18 mm): 符号 C12 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(288.29 mm, 43.18 mm): 符号 C12 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(299.72 mm, 43.18 mm): 符号 C13 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(299.72 mm, 43.18 mm): 符号 C13 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - BOM Directives'
+    ; warning
+    @(300.99 mm, 257.81 mm): 符号 VARIANT1 [VARIANT]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(303.53 mm, 167.64 mm): 符号 #PWR021 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(311.15 mm, 43.18 mm): 符号 C14 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(311.15 mm, 43.18 mm): 符号 C14 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(317.50 mm, 143.51 mm): 符号 J3 [Connectors | Pin_Headers/RP-01JWH2...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(317.50 mm, 143.51 mm): 符号 J3 [Connectors | Pin_Headers/RP-01JWH2...]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(322.58 mm, 43.18 mm): 符号 C15 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(322.58 mm, 43.18 mm): 符号 C15 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - BOM Directives'
+    ; warning
+    @(323.85 mm, 273.05 mm): 符号 PCB1 [PCB_PWB_REV]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(334.01 mm, 43.18 mm): 符号 C16 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(334.01 mm, 43.18 mm): 符号 C16 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(334.01 mm, 52.07 mm): 符号 #PWR023 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(339.09 mm, 120.65 mm): 符号 #PWR019 [PWR_NET]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(339.09 mm, 166.37 mm): 符号 #PWR020 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(351.79 mm, 186.69 mm): 符号 #PWR024 [PWR_NET]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(351.79 mm, 193.04 mm): 符号 C17 [Capacitors | MLCC | M2012/RP-01GYS...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(351.79 mm, 193.04 mm): 符号 C17 [Capacitors | MLCC | M2012/RP-01GYS...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(351.79 mm, 198.12 mm): 符号 #PWR025 [GND]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(354.33 mm, 166.37 mm): 符号 #PWR0101 [GND]
+[footprint_link_issues]: 当前配置中不包含封装库 'RPI_COMPILED'
+    ; warning
+    @(374.65 mm, 143.51 mm): 符号 J4 [Connectors | Pin_Headers/RP-01JWH2...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI_DB'
+    ; warning
+    @(374.65 mm, 143.51 mm): 符号 J4 [Connectors | Pin_Headers/RP-01JWH2...]
+[lib_symbol_issues]: 当前配置不包含符号库 'RPI - Power'
+    ; warning
+    @(389.89 mm, 167.64 mm): 符号 #PWR022 [GND]
+
+ ** ERC messages: 116  Errors 2  Warnings 114
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
