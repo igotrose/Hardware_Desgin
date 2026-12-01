@@ -265,12 +265,12 @@
   "erc": {
     "erc_exclusions": [
       [
-        "pin_to_pin|2070100|1346200|d49f0060-4a74-479c-a726-a5e707053ff6|23aa4367-6499-48aa-bd19-91e2be28d781|/1f3974c9-f53b-45b6-8989-2ac7260b157a|/1f3974c9-f53b-45b6-8989-2ac7260b157a|/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9",
-        ""
+        "pin_to_pin|2019300|1231900|d49f0060-4a74-479c-a726-a5e707053ff6|23aa4367-6499-48aa-bd19-91e2be28d781|/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/1f3974c9-f53b-45b6-8989-2ac7260b157a|/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/1f3974c9-f53b-45b6-8989-2ac7260b157a|/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9",
+        "Unused I2Ct_IRQ (pin 10) tied to GND per TI TPS25751D SLVSH93A pin functions table on page 5; keep disabled as GPIO10 in port configuration."
       ],
       [
-        "power_pin_not_driven|1765300|889000|efab9cc0-cffc-44a3-96af-99ed0f34bb2a|00000000-0000-0000-0000-000000000000|/1f3974c9-f53b-45b6-8989-2ac7260b157a|/1f3974c9-f53b-45b6-8989-2ac7260b157a|",
-        ""
+        "power_pin_not_driven|1714500|774700|efab9cc0-cffc-44a3-96af-99ed0f34bb2a|00000000-0000-0000-0000-000000000000|/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/1f3974c9-f53b-45b6-8989-2ac7260b157a|/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/1f3974c9-f53b-45b6-8989-2ac7260b157a|",
+        "Type-C sink-only: VIN_3V3 external supply omitted per TI TIDUEY1C section 2.4.4; USB VBUS powers dead-battery startup."
       ]
     ],
     "meta": {
@@ -670,24 +670,18 @@
     "top_level_sheets": [
       {
         "filename": "power-v3.kicad_sch",
-        "name": "Type-C 与 PD 输入",
-        "uuid": "1f3974c9-f53b-45b6-8989-2ac7260b157a"
-      },
-      {
-        "filename": "充电与电池.kicad_sch",
-        "name": "充电与电池",
-        "uuid": "4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
-      },
-      {
-        "filename": "12v_output.kicad_sch",
-        "name": "12V 输出",
-        "uuid": "87b6cfce-10d7-4368-ad33-1cf824b440bc"
+        "name": "系统总览",
+        "uuid": "c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-37,C1-47,D1-2,J1-3,L1-2,P1,Q1,R1-22,TP1-4,U1-5",
+    "used_designators": "#FLG1-2,#PWR1-40,C1-49,CN1,D1-2,J1-3,L1-2,LDO1,P1,Q1,R1-25,TP1-5,U1-5",
     "variants": []
   },
   "sheets": [
+    [
+      "c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61",
+      "系统总览"
+    ],
     [
       "1f3974c9-f53b-45b6-8989-2ac7260b157a",
       "Type-C 与 PD 输入"

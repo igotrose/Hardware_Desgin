@@ -1459,7 +1459,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:Q_NMOS_GDS"
+		(symbol "Transistor_FET:Q_NMOS_GSD"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -1480,7 +1480,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Q_NMOS_GDS"
+			(property "Value" "Q_NMOS_GSD"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1513,7 +1513,7 @@
 					)
 				)
 			)
-			(property "Description" "N-MOSFET transistor, gate/drain/source"
+			(property "Description" "N-MOSFET transistor, gate/source/drain"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1535,7 +1535,7 @@
 					)
 				)
 			)
-			(symbol "Q_NMOS_GDS_0_1"
+			(symbol "Q_NMOS_GSD_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -1702,7 +1702,7 @@
 					)
 				)
 			)
-			(symbol "Q_NMOS_GDS_1_1"
+			(symbol "Q_NMOS_GSD_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -1722,9 +1722,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 5.08 270)
+					(at 2.54 -5.08 90)
 					(length 2.54)
-					(name "D"
+					(name "S"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1740,9 +1740,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 -5.08 90)
+					(at 2.54 5.08 270)
 					(length 2.54)
-					(name "S"
+					(name "D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3921,7 +3921,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C4")
 					(unit 1)
 				)
@@ -3999,7 +3999,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#PWR07")
 					(unit 1)
 				)
@@ -4078,7 +4078,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#PWR08")
 					(unit 1)
 				)
@@ -4156,7 +4156,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#FLG02")
 					(unit 1)
 				)
@@ -4271,7 +4271,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "R2")
 					(unit 1)
 				)
@@ -4375,7 +4375,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C2")
 					(unit 1)
 				)
@@ -4479,7 +4479,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C16")
 					(unit 1)
 				)
@@ -4583,7 +4583,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C34")
 					(unit 1)
 				)
@@ -4687,7 +4687,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C18")
 					(unit 1)
 				)
@@ -4791,7 +4791,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C9")
 					(unit 1)
 				)
@@ -4870,7 +4870,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#PWR04")
 					(unit 1)
 				)
@@ -4952,7 +4952,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "R4")
 					(unit 1)
 				)
@@ -5053,7 +5053,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C19")
 					(unit 1)
 				)
@@ -5155,7 +5155,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "R15")
 					(unit 1)
 				)
@@ -5257,7 +5257,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C14")
 					(unit 1)
 				)
@@ -5361,7 +5361,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "R1")
 					(unit 1)
 				)
@@ -5400,7 +5400,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 119.38 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -5441,7 +5441,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "R11")
 					(unit 1)
 				)
@@ -5454,9 +5454,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5bcf9184-a1da-45a9-ade1-9bebbaddaf05")
@@ -5532,7 +5532,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "J1")
 					(unit 1)
 				)
@@ -5611,7 +5611,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#PWR03")
 					(unit 1)
 				)
@@ -5690,7 +5690,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#PWR025")
 					(unit 1)
 				)
@@ -5768,7 +5768,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#PWR02")
 					(unit 1)
 				)
@@ -5872,7 +5872,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C6")
 					(unit 1)
 				)
@@ -5880,7 +5880,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:Q_NMOS_GDS")
+		(lib_id "Transistor_FET:Q_NMOS_GSD")
 		(at 77.47 170.18 0)
 		(unit 1)
 		(body_style 1)
@@ -5902,7 +5902,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Q_NMOS_GDS"
+		(property "Value" "2N7002K"
 			(at 82.55 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5913,7 +5913,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 82.55 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -5924,7 +5924,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/../docs/datasheets/C414015_2N7002K_MDD_SOT-23.pdf"
 			(at 77.47 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -5935,7 +5935,7 @@
 				)
 			)
 		)
-		(property "Description" "N-MOSFET transistor, gate/drain/source"
+		(property "Description" "MDD 2N7002K, charge-enable open drain, candidate"
 			(at 77.47 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -5949,15 +5949,15 @@
 		(pin "1"
 			(uuid "61032134-89e9-4111-90a7-48503ab754c3")
 		)
-		(pin "2"
+		(pin "3"
 			(uuid "78249a38-25b1-4258-bcd2-44d1fff72a3d")
 		)
-		(pin "3"
+		(pin "2"
 			(uuid "edd75f8d-dddf-4b11-bc47-119a05d4a015")
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "Q1")
 					(unit 1)
 				)
@@ -6059,7 +6059,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C12")
 					(unit 1)
 				)
@@ -6138,7 +6138,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#PWR023")
 					(unit 1)
 				)
@@ -6217,7 +6217,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#PWR05")
 					(unit 1)
 				)
@@ -6256,7 +6256,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 104.14 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -6297,7 +6297,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "R12")
 					(unit 1)
 				)
@@ -6401,7 +6401,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "R16")
 					(unit 1)
 				)
@@ -6505,7 +6505,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C17")
 					(unit 1)
 				)
@@ -6609,7 +6609,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C1")
 					(unit 1)
 				)
@@ -6713,7 +6713,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C10")
 					(unit 1)
 				)
@@ -6752,7 +6752,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 175.26 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -6793,7 +6793,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "R13")
 					(unit 1)
 				)
@@ -6894,7 +6894,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C5")
 					(unit 1)
 				)
@@ -6907,9 +6907,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c0a1d9d7-a6b4-41d6-9085-402c0c773f59")
@@ -6985,7 +6985,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "J3")
 					(unit 1)
 				)
@@ -7064,7 +7064,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#PWR026")
 					(unit 1)
 				)
@@ -7155,7 +7155,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "D2")
 					(unit 1)
 				)
@@ -7237,7 +7237,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "R3")
 					(unit 1)
 				)
@@ -7316,7 +7316,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#PWR024")
 					(unit 1)
 				)
@@ -7420,7 +7420,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C11")
 					(unit 1)
 				)
@@ -7524,7 +7524,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C7")
 					(unit 1)
 				)
@@ -7626,7 +7626,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C13")
 					(unit 1)
 				)
@@ -7704,7 +7704,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#PWR06")
 					(unit 1)
 				)
@@ -7782,7 +7782,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#PWR09")
 					(unit 1)
 				)
@@ -7943,7 +7943,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "U1")
 					(unit 1)
 				)
@@ -8045,7 +8045,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C15")
 					(unit 1)
 				)
@@ -8123,7 +8123,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#PWR01")
 					(unit 1)
 				)
@@ -8227,7 +8227,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "L1")
 					(unit 1)
 				)
@@ -8328,7 +8328,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C3")
 					(unit 1)
 				)
@@ -8432,7 +8432,7 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "C8")
 					(unit 1)
 				)
@@ -8510,16 +8510,11 @@
 		)
 		(instances
 			(project "power-v3"
-				(path "/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
+				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/4b6b3c96-8fc5-4d7c-ab54-d28196fff9f9"
 					(reference "#PWR029")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(sheet_instances
-		(path "/"
-			(page "2")
 		)
 	)
 )
