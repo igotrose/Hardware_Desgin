@@ -8164,7 +8164,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "power_audit_fixed:SPM6530T_1R0M120_TDK"
+		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL5030-XXX"
 			(at 149.86 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8175,7 +8175,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal50xx/xal5030-102/"
 			(at 149.86 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8186,7 +8186,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "充电级屏蔽电感，1 µH，±20%，候选 XAL5030-102MEC"
 			(at 149.86 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8197,18 +8197,7 @@
 				)
 			)
 		)
-		(property "Candidate_MPN" "SPM6530T-1R0M120"
-			(at 149.86 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Candidate_LCSC" "C87572"
+		(property "Candidate_MPN" "XAL5030-102MEC"
 			(at 149.86 83.82 0)
 			(hide yes)
 			(show_name no)

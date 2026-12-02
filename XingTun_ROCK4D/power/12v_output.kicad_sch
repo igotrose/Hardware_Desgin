@@ -5,6 +5,204 @@
 	(uuid "223f3af8-fffa-4a73-93da-a3ff88f99a48")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Device:R_Shunt"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at -2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Shunt"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Shunt resistor with Kelvin connections"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res shunt resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*Shunt*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Shunt_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 1.27 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Shunt_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 2.54 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -2.54 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:PWR_FLAG"
 			(power global)
 			(pin_numbers
@@ -1521,12 +1719,6 @@
 		(uuid "5db96dd6-3394-42ce-8cca-f8184bf36329")
 	)
 	(junction
-		(at 208.28 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "68482a54-9793-469a-8d03-426d8e816710")
-	)
-	(junction
 		(at 214.63 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1555,12 +1747,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "983d533a-fa48-4a69-bade-73d8a40d04a6")
-	)
-	(junction
-		(at 189.23 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a12b05ae-ee66-4fed-91ac-0afb30a59877")
 	)
 	(junction
 		(at 57.15 59.69)
@@ -2040,13 +2226,23 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 57.15) (xy 189.23 57.15)
+			(xy 152.4 57.15) (xy 166.37 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "94ce64ce-03d4-49c4-a1b7-97e1ec6ef4a3")
+	)
+	(wire
+		(pts
+			(xy 166.37 57.15) (xy 196.85 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "653d35ef-4163-480a-9b68-c9195a811012")
 	)
 	(wire
 		(pts
@@ -2140,7 +2336,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 54.61) (xy 195.58 54.61)
+			(xy 182.88 54.61) (xy 194.31 54.61)
 		)
 		(stroke
 			(width 0)
@@ -2157,16 +2353,6 @@
 			(type default)
 		)
 		(uuid "af0292f2-8f9a-4c9e-b7b0-de4f2346e6b2")
-	)
-	(wire
-		(pts
-			(xy 189.23 57.15) (xy 189.23 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afe4f36d-5510-4e99-bfde-6efad54cb7b6")
 	)
 	(wire
 		(pts
@@ -2220,13 +2406,23 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 59.69) (xy 208.28 59.69)
+			(xy 152.4 59.69) (xy 166.37 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bfbe8572-30d0-4686-b58a-1f564bd67176")
+	)
+	(wire
+		(pts
+			(xy 166.37 59.69) (xy 201.93 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bab7aa77-50ae-451f-803b-ed63ea005e01")
 	)
 	(wire
 		(pts
@@ -2260,7 +2456,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 59.69) (xy 208.28 54.61)
+			(xy 201.93 59.69) (xy 201.93 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2300,7 +2496,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 54.61) (xy 224.79 54.61)
+			(xy 204.47 54.61) (xy 224.79 54.61)
 		)
 		(stroke
 			(width 0)
@@ -2370,13 +2566,23 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 54.61) (xy 182.88 54.61)
+			(xy 152.4 54.61) (xy 166.37 54.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "eebc002e-8d31-46a6-813b-40c1e3e4b5d2")
+	)
+	(wire
+		(pts
+			(xy 166.37 54.61) (xy 182.88 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ed82332-ea4d-4066-a1eb-e1c0a9599691")
 	)
 	(wire
 		(pts
@@ -2427,6 +2633,37 @@
 			(type default)
 		)
 		(uuid "fa5ba4fc-e66d-4e9b-aaa1-bb3bc1c51768")
+	)
+
+	(label "12V_PRE_SENSE"
+		(at 166.37 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1ec835b5-c048-49e5-8ed5-9be1a73f78aa")
+	)
+	(label "ISENSE_P"
+		(at 166.37 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3d513f35-a624-47f3-9821-3e34710a2edd")
+	)
+	(label "ISENSE_N"
+		(at 166.37 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "be96a465-ef8d-40b1-8eaa-97b660348c38")
 	)
 	(label "12V_EN"
 		(at 85.09 40.64 0)
@@ -2892,7 +3129,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM155R71E104KE14D%22%5D&partnumbers=%5B%22GRM155R71E104KE14%22%5D&rgear=zzo&rgearinfo=eu-en"
 			(at 218.44 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2903,7 +3140,18 @@
 				)
 			)
 		)
-		(property "Description" "高频旁路陶瓷电容，25 V，X7R，候选"
+		(property "Description" "输出高频旁路陶瓷电容，25 V，X7R，±10%，候选 GRM155R71E104KE14D"
+			(at 218.44 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Candidate_MPN" "GRM155R71E104KE14D"
 			(at 218.44 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3349,7 +3597,7 @@
 				)
 			)
 		)
-		(property "Value" "10µF"
+		(property "Value" "22µF"
 			(at 88.138 64.262 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3359,7 +3607,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "power_audit_fixed:C_TDK_C2012_0805_Reflow_1.05mm_Gap"
 			(at 80.01 67.0052 0)
 			(hide yes)
 			(show_name no)
@@ -3370,7 +3618,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1A226M125AC"
 			(at 83.82 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3381,7 +3629,18 @@
 				)
 			)
 		)
-		(property "Description" "VCC 旁路陶瓷电容，16 V，X7R，候选"
+		(property "Description" "U5 VCC 去耦电容，22 µF，10 V，X7S，±20%，0805，候选 C2012X7S1A226M125AC"
+			(at 83.82 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Candidate_MPN" "C2012X7S1A226M125AC"
 			(at 83.82 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3451,7 +3710,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ds.murata.com/simsurfing/mlcc.html?oripartnumbers=%5B%22GRM155R71E104KE14D%22%5D&partnumbers=%5B%22GRM155R71E104KE14%22%5D&rgear=zzo&rgearinfo=eu-en"
 			(at 66.04 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3462,7 +3721,18 @@
 				)
 			)
 		)
-		(property "Description" "输入高频旁路陶瓷电容，25 V，X7R，候选"
+		(property "Description" "输入高频旁路陶瓷电容，25 V，X7R，±10%，候选 GRM155R71E104KE14D"
+			(at 66.04 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Candidate_MPN" "GRM155R71E104KE14D"
 			(at 66.04 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4283,7 +4553,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11.1kΩ"
+		(property "Value" "11.4kΩ"
 			(at 217.17 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4294,7 +4564,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 212.852 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -4305,7 +4575,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 214.63 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4316,7 +4586,18 @@
 				)
 			)
 		)
-		(property "Description" "输出反馈分压电阻，0.1%，候选"
+		(property "Description" "U5 稳压反馈电阻，11.4kΩ，±0.1%，±25 ppm/K，0402"
+			(at 214.63 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Candidate_MPN" "TNPW040211K4BEED"
 			(at 214.63 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4447,7 +4728,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "98.8kΩ"
+		(property "Value" "100kΩ"
 			(at 217.17 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4458,7 +4739,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 212.852 58.42 90)
 			(hide yes)
 			(show_name no)
@@ -4469,7 +4750,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/28758/tnpw_e3.pdf"
 			(at 214.63 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4480,7 +4761,18 @@
 				)
 			)
 		)
-		(property "Description" "输出反馈分压电阻，0.1%，候选"
+		(property "Description" "U5 稳压反馈电阻，100kΩ，±0.1%，±25 ppm/K，0402"
+			(at 214.63 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Candidate_MPN" "TNPW0402100KBEED"
 			(at 214.63 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4777,7 +5069,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL1010-XXX"
+		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL7070-XXX"
 			(at 173.99 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4788,7 +5080,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal7070/xal7070-472/"
 			(at 173.99 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4799,7 +5091,18 @@
 				)
 			)
 		)
-		(property "Description" "功率电感，候选 Coilcraft XAL1010-472MED，装配高度和温升待核"
+		(property "Description" "功率电感，候选 Coilcraft XAL7070-472MEC，装配高度和温升待核"
+			(at 173.99 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Candidate_MPN" "XAL7070-472MEC"
 			(at 173.99 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4987,7 +5290,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:R_Shunt")
 		(at 199.39 54.61 270)
 		(unit 1)
 		(body_style 1)
@@ -4998,7 +5301,7 @@
 		(dnp no)
 		(uuid "ec622f9a-f399-49f7-9cb0-a8825a821dda")
 		(property "Reference" "R20"
-			(at 194.31 52.832 90)
+			(at 195.15 51.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5008,7 +5311,7 @@
 			)
 		)
 		(property "Value" "10mΩ"
-			(at 202.946 52.832 90)
+			(at 202.50 51.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5017,7 +5320,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+		(property "Footprint" "power_audit_fixed:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm"
 			(at 199.39 52.832 90)
 			(hide yes)
 			(show_name no)
@@ -5028,7 +5331,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/30108/wsk2512.pdf"
 			(at 199.39 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5039,7 +5342,7 @@
 				)
 			)
 		)
-		(property "Description" "电流采样电阻，1%，1 W，候选"
+		(property "Description" "四端电流采样电阻，10 mΩ，±1%，1 W，候选 WSK2512R0100FEA"
 			(at 199.39 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5050,12 +5353,25 @@
 				)
 			)
 		)
-		(pin "2"
+		(property "Candidate_MPN" "WSK2512R0100FEA"
+			(at 199.39 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
 			(uuid "06e73222-2f53-4195-9816-bcdc84209da6")
 		)
 		(pin "1"
 			(uuid "33a658d9-6053-4c76-962a-2625d16957ed")
 		)
+		(pin "2" (uuid "e12fb787-bf2e-4162-9639-83fc77b63a27"))
+		(pin "3" (uuid "c00732c3-68de-4e49-bff4-bf36092b1507"))
 		(instances
 			(project "power-v3"
 				(path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc"
@@ -5287,20 +5603,20 @@
 	(label "12V_REG" (at 50.8 124.46 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4a96f5c9-6db9-469d-801f-9328bbfa458a"))
 	(junction (at 68.58 124.46) (diameter 0) (color 0 0 0 0) (uuid "a28c9e17-21fd-485c-984e-8855fb0660ec"))
 	(wire (pts (xy 68.58 124.46) (xy 68.58 130.81)) (stroke (width 0) (type default)) (uuid "a617b222-2af3-42d5-a88a-f9441f4e965d"))
-	(symbol (lib_id "Device:R") (at 68.58 134.62 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6baa90f9-f702-4a42-94c4-5f5429068b4e") (property "Reference" "R25" (at 72.39 133.35 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "80.6kΩ" (at 72.39 135.89 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 68.58 134.62 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "" (at 68.58 134.62 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "0.1% threshold divider" (at 68.58 134.62 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "94d77ead-146b-453b-9511-8ba64cf3e038")) (pin "2" (uuid "afd236ef-7e34-4867-84c5-ec7dc79c89e7")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "R25") (unit 1)))))
+	(symbol (lib_id "Device:R") (at 68.58 134.62 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6baa90f9-f702-4a42-94c4-5f5429068b4e") (property "Reference" "R25" (at 72.39 133.35 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "80.6kΩ" (at 72.39 135.89 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 68.58 134.62 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB8062X" (at 68.58 134.62 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "U6 电压保护分压电阻，80.6 kΩ，±0.1%，±25 ppm/K，0402" (at 68.58 134.62 0) (hide yes) (effects (font (size 1.27 1.27)) )) (property "Candidate_MPN" "ERA2AEB8062X" (at 68.58 134.62 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "94d77ead-146b-453b-9511-8ba64cf3e038")) (pin "2" (uuid "afd236ef-7e34-4867-84c5-ec7dc79c89e7")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "R25") (unit 1)))))
 	(wire (pts (xy 68.58 138.43) (xy 68.58 143.51)) (stroke (width 0) (type default)) (uuid "1545c08f-d0aa-45f9-b1ba-ac183b73259e"))
 	(wire (pts (xy 68.58 143.51) (xy 68.58 148.59)) (stroke (width 0) (type default)) (uuid "3da2e0db-cdea-4c16-85e7-aa91e0515c73"))
-	(symbol (lib_id "Device:R") (at 68.58 152.4 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "dc923173-3266-47ad-8e23-1c667b414089") (property "Reference" "R26" (at 72.39 151.13 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10kΩ" (at 72.39 153.67 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 68.58 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "" (at 68.58 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "0.1% threshold divider" (at 68.58 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "929d4e6f-204f-4491-9fa4-01116a51185f")) (pin "2" (uuid "80269457-adcd-4520-928e-4a861e069319")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "R26") (unit 1)))))
+	(symbol (lib_id "Device:R") (at 68.58 152.4 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "dc923173-3266-47ad-8e23-1c667b414089") (property "Reference" "R26" (at 72.39 151.13 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10kΩ" (at 72.39 153.67 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 68.58 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB103X" (at 68.58 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "U6 电压保护分压电阻，10 kΩ，±0.1%，±25 ppm/K，0402" (at 68.58 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) )) (property "Candidate_MPN" "ERA2AEB103X" (at 68.58 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "929d4e6f-204f-4491-9fa4-01116a51185f")) (pin "2" (uuid "80269457-adcd-4520-928e-4a861e069319")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "R26") (unit 1)))))
 	(symbol (lib_id "power:GND") (at 68.58 156.21 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "8775eadb-6a2d-43cf-9efc-d591e5308b3d") (property "Reference" "#PWR041" (at 68.58 154.94 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Value" "GND" (at 68.58 161.29 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "" (at 68.58 156.21 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "" (at 68.58 156.21 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "Ground" (at 68.58 156.21 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "6c676081-482e-4085-b58c-489c8808b474")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "#PWR041") (unit 1)))))
 	(wire (pts (xy 68.58 143.51) (xy 81.28 143.51)) (stroke (width 0) (type default)) (uuid "209cf6fd-5b56-4bb9-89bc-f877eda4a6e3"))
 	(junction (at 68.58 143.51) (diameter 0) (color 0 0 0 0) (uuid "191036ca-72d9-4b90-8cb6-e30f079e1746"))
 	(label "OUT_UVLO" (at 81.28 143.51 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6edf030e-bd82-4371-a18a-12bd590b1a68"))
 	(junction (at 99.06 124.46) (diameter 0) (color 0 0 0 0) (uuid "1b25ea9f-63d3-44cc-951b-7009f776b87a"))
 	(wire (pts (xy 99.06 124.46) (xy 99.06 130.81)) (stroke (width 0) (type default)) (uuid "d61047f0-e735-458e-89a0-22c0c1ba0c57"))
-	(symbol (lib_id "Device:R") (at 99.06 134.62 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "4d253800-1926-4ffb-b745-654adb3e4008") (property "Reference" "R27" (at 102.87 133.35 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "21.5kΩ" (at 102.87 135.89 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 99.06 134.62 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "" (at 99.06 134.62 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "0.1% threshold divider" (at 99.06 134.62 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "c1bb55f7-37ab-4768-bc4e-82e54ac36d73")) (pin "2" (uuid "5d6e8a32-220c-4e86-aaf0-1c6638a7e73e")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "R27") (unit 1)))))
+	(symbol (lib_id "Device:R") (at 99.06 134.62 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "4d253800-1926-4ffb-b745-654adb3e4008") (property "Reference" "R27" (at 102.87 133.35 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "21.5kΩ" (at 102.87 135.89 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 99.06 134.62 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB2152X" (at 99.06 134.62 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "U6 电压保护分压电阻，21.5 kΩ，±0.1%，±25 ppm/K，0402" (at 99.06 134.62 0) (hide yes) (effects (font (size 1.27 1.27)) )) (property "Candidate_MPN" "ERA2AEB2152X" (at 99.06 134.62 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "c1bb55f7-37ab-4768-bc4e-82e54ac36d73")) (pin "2" (uuid "5d6e8a32-220c-4e86-aaf0-1c6638a7e73e")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "R27") (unit 1)))))
 	(wire (pts (xy 99.06 138.43) (xy 99.06 143.51)) (stroke (width 0) (type default)) (uuid "e4856f94-9513-4f34-9d4b-6205369722f9"))
 	(wire (pts (xy 99.06 143.51) (xy 99.06 148.59)) (stroke (width 0) (type default)) (uuid "17a37f0a-b7bc-40b4-bfb2-3ed31b3fbb95"))
-	(symbol (lib_id "Device:R") (at 99.06 152.4 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6e78f586-836d-4bbc-bb83-400872c05e19") (property "Reference" "R28" (at 102.87 151.13 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "2.32kΩ" (at 102.87 153.67 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 99.06 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "" (at 99.06 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "0.1% threshold divider" (at 99.06 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "058f0d99-74dc-4928-8a42-82260c5a169f")) (pin "2" (uuid "e0d445ec-e805-4b5d-b9b9-1c6aac943292")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "R28") (unit 1)))))
+	(symbol (lib_id "Device:R") (at 99.06 152.4 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6e78f586-836d-4bbc-bb83-400872c05e19") (property "Reference" "R28" (at 102.87 151.13 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "2.32kΩ" (at 102.87 153.67 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 99.06 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB2321X" (at 99.06 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "U6 电压保护分压电阻，2.32 kΩ，±0.1%，±25 ppm/K，0402" (at 99.06 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) )) (property "Candidate_MPN" "ERA2AEB2321X" (at 99.06 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "058f0d99-74dc-4928-8a42-82260c5a169f")) (pin "2" (uuid "e0d445ec-e805-4b5d-b9b9-1c6aac943292")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "R28") (unit 1)))))
 	(symbol (lib_id "power:GND") (at 99.06 156.21 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "75b7296a-7778-42c5-a184-ed525c87334d") (property "Reference" "#PWR042" (at 99.06 154.94 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Value" "GND" (at 99.06 161.29 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "" (at 99.06 156.21 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "" (at 99.06 156.21 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "Ground" (at 99.06 156.21 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "0e2336cb-f965-4b37-b76b-ded452278ae5")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "#PWR042") (unit 1)))))
 	(wire (pts (xy 99.06 143.51) (xy 111.76 143.51)) (stroke (width 0) (type default)) (uuid "b8916731-6f21-40b6-9cd7-88185da263df"))
 	(junction (at 99.06 143.51) (diameter 0) (color 0 0 0 0) (uuid "86b79b05-837e-40e8-8a55-f2d9422c22f6"))
@@ -5311,7 +5627,7 @@
 	(label "OUT_OVLO" (at 128.27 137.16 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "41098a5e-07ef-4dd5-8af6-d89e5fb40ced"))
 	(junction (at 125.73 124.46) (diameter 0) (color 0 0 0 0) (uuid "73728527-22f3-4df6-a932-119c494c8d24"))
 	(wire (pts (xy 125.73 124.46) (xy 125.73 146.05)) (stroke (width 0) (type default)) (uuid "b11c8ef8-c287-4e57-8442-fe20ce3c22f8"))
-	(symbol (lib_id "Device:C") (at 125.73 149.86 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "8ab5ef9c-1999-4e87-8738-89854b7e2a15") (property "Reference" "C50" (at 129.54 148.59 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "1µF" (at 129.54 151.13 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 125.73 149.86 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "" (at 125.73 149.86 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "50 V X7R local input bypass" (at 125.73 149.86 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "2ae1980e-da8f-47f6-b538-d0aacb2ea1f0")) (pin "2" (uuid "b16ad1c2-c758-4109-90be-82edaad42484")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "C50") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 125.73 149.86 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "8ab5ef9c-1999-4e87-8738-89854b7e2a15") (property "Reference" "C50" (at 129.54 148.59 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "4.7µF" (at 129.54 151.13 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "power_audit_fixed:C_TDK_C2012_0805_Reflow_1.05mm_Gap" (at 125.73 149.86 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R1H475K125AE" (at 125.73 149.86 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "U6 局部旁路电容，50 V，X7R，±10%，0805，候选 C2012X7R1H475K125AE" (at 125.73 149.86 0) (hide yes) (effects (font (size 1.27 1.27)) )) (property "Candidate_MPN" "C2012X7R1H475K125AE" (at 125.73 149.86 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "2ae1980e-da8f-47f6-b538-d0aacb2ea1f0")) (pin "2" (uuid "b16ad1c2-c758-4109-90be-82edaad42484")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "C50") (unit 1)))))
 	(symbol (lib_id "power:GND") (at 125.73 153.67 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "e6e13f33-abb7-4506-9c61-05799ba25c7d") (property "Reference" "#PWR043" (at 125.73 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Value" "GND" (at 125.73 158.75 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "" (at 125.73 153.67 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "" (at 125.73 153.67 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "Ground" (at 125.73 153.67 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "8ec71f6c-8d28-40d6-a408-c4cac8fa6ca3")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "#PWR043") (unit 1)))))
 	(wire (pts (xy 139.7 144.78) (xy 135.89 144.78)) (stroke (width 0) (type default)) (uuid "d86ba4ec-8f35-4d43-9600-bf9f157f54f0"))
 	(wire (pts (xy 135.89 144.78) (xy 135.89 160.02)) (stroke (width 0) (type default)) (uuid "1fc8d0d1-7d9d-4fe1-b6e7-ad02a8d0617e"))
@@ -5321,15 +5637,15 @@
 	(junction (at 207.01 124.46) (diameter 0) (color 0 0 0 0) (uuid "63f90543-6256-4f5e-8656-c44d2548c579"))
 	(wire (pts (xy 207.01 124.46) (xy 224.79 124.46)) (stroke (width 0) (type default)) (uuid "97c817da-7aef-41f2-8dac-4beb691094ed"))
 	(wire (pts (xy 207.01 124.46) (xy 207.01 135.89)) (stroke (width 0) (type default)) (uuid "acefdadc-0d03-47ed-8512-8090cf6f1d4d"))
-	(symbol (lib_id "Device:C") (at 207.01 139.7 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ff9c03b4-7718-45b1-af9f-b96d84d68c0d") (property "Reference" "C52" (at 210.82 138.43 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "1µF" (at 210.82 140.97 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 207.01 139.7 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "" (at 207.01 139.7 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "50 V X7R local output bypass" (at 207.01 139.7 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "f62a201c-5eac-41c3-a308-be3b6445d90e")) (pin "2" (uuid "a7c5fab9-98cf-43ca-8dfa-c7048e9f94df")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "C52") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 207.01 139.7 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ff9c03b4-7718-45b1-af9f-b96d84d68c0d") (property "Reference" "C52" (at 210.82 138.43 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "4.7µF" (at 210.82 140.97 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "power_audit_fixed:C_TDK_C2012_0805_Reflow_1.05mm_Gap" (at 207.01 139.7 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R1H475K125AE" (at 207.01 139.7 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "U6 局部旁路电容，50 V，X7R，±10%，0805，候选 C2012X7R1H475K125AE" (at 207.01 139.7 0) (hide yes) (effects (font (size 1.27 1.27)) )) (property "Candidate_MPN" "C2012X7R1H475K125AE" (at 207.01 139.7 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "f62a201c-5eac-41c3-a308-be3b6445d90e")) (pin "2" (uuid "a7c5fab9-98cf-43ca-8dfa-c7048e9f94df")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "C52") (unit 1)))))
 	(symbol (lib_id "power:GND") (at 207.01 143.51 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1f375a69-c8ef-4696-9ffe-c32618309898") (property "Reference" "#PWR046" (at 207.01 142.24 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Value" "GND" (at 207.01 148.59 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "" (at 207.01 143.51 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "" (at 207.01 143.51 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "Ground" (at 207.01 143.51 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "19cefb9a-7ce2-46c8-a646-cbb804fbef90")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "#PWR046") (unit 1)))))
 	(wire (pts (xy 170.18 132.08) (xy 195.58 132.08)) (stroke (width 0) (type default)) (uuid "3665e007-f556-4dd6-a9de-f0cd93ccf999"))
 	(wire (pts (xy 195.58 132.08) (xy 195.58 148.59)) (stroke (width 0) (type default)) (uuid "e2b40673-12f0-45b6-9299-b95bc8818a55"))
-	(symbol (lib_id "Device:C") (at 195.58 152.4 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "dabf1ba2-d1e0-4ef4-909a-95eae8d7fc92") (property "Reference" "C51" (at 199.39 151.13 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "1.5nF" (at 199.39 153.67 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 195.58 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "" (at 195.58 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "50 V C0G output slew rate" (at 195.58 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "aa64433c-98dd-4bb5-8034-cd798cf2c65a")) (pin "2" (uuid "b75caa9e-f77d-492d-ac15-4e174da8d093")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "C51") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 195.58 152.4 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "dabf1ba2-d1e0-4ef4-909a-95eae8d7fc92") (property "Reference" "C51" (at 199.39 151.13 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "1.5nF" (at 199.39 153.67 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 195.58 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM1555C1H152JA01-01A.pdf" (at 195.58 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "U6 输出上升斜率设定，1.5 nF，C0G，50 V，±5%，0402" (at 195.58 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) )) (property "Candidate_MPN" "GRM1555C1H152JA01D" (at 195.58 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "aa64433c-98dd-4bb5-8034-cd798cf2c65a")) (pin "2" (uuid "b75caa9e-f77d-492d-ac15-4e174da8d093")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "C51") (unit 1)))))
 	(symbol (lib_id "power:GND") (at 195.58 156.21 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "02c1156b-dc5f-4928-a372-ed27bd31da3e") (property "Reference" "#PWR047" (at 195.58 154.94 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Value" "GND" (at 195.58 161.29 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "" (at 195.58 156.21 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "" (at 195.58 156.21 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "Ground" (at 195.58 156.21 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "a5531dc7-c4c9-4bdc-8670-90f8e3b9feb9")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "#PWR047") (unit 1)))))
 	(wire (pts (xy 170.18 137.16) (xy 179.07 137.16)) (stroke (width 0) (type default)) (uuid "fc01f8c5-f35b-45b9-9f8d-4f50d199e4c1"))
 	(wire (pts (xy 179.07 137.16) (xy 179.07 148.59)) (stroke (width 0) (type default)) (uuid "79cd7f51-66c7-4c06-9d6e-1dfbba2d4722"))
-	(symbol (lib_id "Device:R") (at 179.07 152.4 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "c2fe3f56-2eb4-48ce-9ac2-f900a54bdd2a") (property "Reference" "R29" (at 182.88 151.13 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "750Ω" (at 182.88 153.67 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 179.07 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "" (at 179.07 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "1% overcurrent threshold" (at 179.07 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "5d9d4f0c-3bb1-4cb6-87c5-8af5f143dff7")) (pin "2" (uuid "261b1f8f-5e45-4eb2-a870-eab5347a7b2c")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "R29") (unit 1)))))
+	(symbol (lib_id "Device:R") (at 179.07 152.4 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "c2fe3f56-2eb4-48ce-9ac2-f900a54bdd2a") (property "Reference" "R29" (at 182.88 151.13 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "750Ω" (at 182.88 153.67 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 179.07 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF7500X" (at 179.07 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "U6 过流跳闸设定，750 Ω，±1%，0402" (at 179.07 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) )) (property "Candidate_MPN" "ERJ2RKF7500X" (at 179.07 152.4 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "5d9d4f0c-3bb1-4cb6-87c5-8af5f143dff7")) (pin "2" (uuid "261b1f8f-5e45-4eb2-a870-eab5347a7b2c")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "R29") (unit 1)))))
 	(symbol (lib_id "power:GND") (at 179.07 156.21 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "8d84aa26-4f77-42ea-95bc-0360b0a46969") (property "Reference" "#PWR048" (at 179.07 154.94 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Value" "GND" (at 179.07 161.29 0) (effects (font (size 1.27 1.27)) ))(property "Footprint" "" (at 179.07 156.21 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Datasheet" "" (at 179.07 156.21 0) (hide yes) (effects (font (size 1.27 1.27)) ))(property "Description" "Ground" (at 179.07 156.21 0) (hide yes) (effects (font (size 1.27 1.27)) )) (pin "1" (uuid "cde16e97-57d5-4abb-b081-43e008d80adb")) (instances (project "power-v3" (path "/c68c3b02-b0cb-4be3-bb13-c7d3b95ceb61/87b6cfce-10d7-4368-ad33-1cf824b440bc" (reference "#PWR048") (unit 1)))))
 	(no_connect (at 170.18 142.24) (uuid "0de15f4a-2969-4108-8d7b-71035e79fc73"))
 	(no_connect (at 170.18 147.32) (uuid "e8cdb6bf-e789-46ec-a40e-820a392bf856"))

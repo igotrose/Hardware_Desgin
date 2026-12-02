@@ -7405,7 +7405,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2µF"
+		(property "Value" "4.7µF"
 			(at 113.284 166.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7416,7 +7416,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 110.1852 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -7427,7 +7427,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c1608x5r1c475k080ac.pdf"
 			(at 109.22 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -7438,7 +7438,18 @@
 				)
 			)
 		)
-		(property "Description" "陶瓷电容，10 V，X7R"
+		(property "Description" "陶瓷电容，16 V，X5R，±10%，0603；候选 C1608X5R1C475K080AC"
+			(at 109.22 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Candidate_MPN" "C1608X5R1C475K080AC"
 			(at 109.22 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -9076,7 +9087,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R1H105K125AB"
 			(at 76.2 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9087,7 +9098,18 @@
 				)
 			)
 		)
-		(property "Description" "陶瓷电容，25 V，X7R"
+		(property "Description" "陶瓷电容，50 V，X7R，±10%，0805；候选 C2012X7R1H105K125AB"
+			(at 76.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Candidate_MPN" "C2012X7R1H105K125AB"
 			(at 76.2 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9225,7 +9247,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc_reference:C0603"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 109.22 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -9236,7 +9258,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R71H103KA88-01A.pdf"
 			(at 109.22 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9258,7 +9280,7 @@
 				)
 			)
 		)
-		(property "Candidate_MPN" "CC0603KRX7R9BB103"
+		(property "Candidate_MPN" "GRM155R71H103KA88J"
 			(at 109.22 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9269,7 +9291,7 @@
 				)
 			)
 		)
-		(property "Candidate_LCSC" "C100042"
+		(property "Candidate_LCSC" "C2840480"
 			(at 109.22 91.44 0)
 			(hide yes)
 			(show_name no)

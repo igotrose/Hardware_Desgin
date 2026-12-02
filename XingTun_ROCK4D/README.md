@@ -2,12 +2,98 @@
 
 独立 KiCad 迁移仓库，主分支 `main`。
 
-## 当前状态
+## 紧凑电源板试排
 
-**已建立两板转换审核草稿；尚未完成核对，不可用于生产。**
+[打开电源板工程](power/power-v3.kicad_pro) · [打开紧凑 PCB](power/power-v3.kicad_pcb) · [四分之一面积的目标轮廓](power/mechanical/power-compact-target.dxf)
 
-- [扩展板 KiCad 工程](expansion/expansion-v3.kicad_pro)
-- [电源板 KiCad 工程](power/power-v3.kicad_pro)
+当前紧凑 PCB 为双面布局草稿，103 个电气器件全部入框，顶面 36 个，底面 67 个。USB-C（J2）封装的推荐板边线中点与整端外凸圆弧的弧顶重合。两版圆弧弓高均为 2.70 mm。面积按外轮廓计算。
+
+| 项目 | 目标轮廓 DXF | 全器件试排 PCB |
+| --- | --- | --- |
+| 最大宽 × 长 | 36.00 × 26.65 mm | 39.00 × 28.20 mm |
+| 面积 | 927.29 mm² | 1064.97 mm² |
+| 占原板面积 | 24.92% | 28.62% |
+| 四个 M2 安装孔的横向 × 纵向中心距 | 30.30 × 18.60 mm | 33.30 × 20.15 mm |
+
+安装孔均为 Ø2.20 mm 非镀铜孔。试排 PCB 的每个安装孔在双面均预留 Ø5.0 mm 铜禁布区。铜柱、螺钉头、USB-C 线缆胶壳、外壳开口和双面器件的装配高度待实物核对。
+
+紧凑 PCB 已连接 USB-C（J2）的正反插数据触点、静电保护器件 U3 和板间数据接口 CN1。U3 位于插座背面，封装中心至 J2 数据触点排中点为 2.65 mm。D+、D− 各换层两次。U3 地脚接到 J2 的屏蔽壳、地触点和 CN1 的 3 脚。实际板文件保留四处 M2 铜禁布区，尚未铺地铜。[TI TPD2E2U06 数据与接地布局说明](https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf#page=11)
+
+KiCad 10.0.8 独立副本检查中，两条数据网络各自的四个焊盘全部连通。分别扣除 U3 的 1、2 脚焊盘，两种插入方向到 CN1 的对应数据铜路均断开。沿走线中心和焊盘内接入点计算平面长度，A 面 D+/D− 至 CN1 分别为 24.14/22.93 mm，B 面分别为 23.62/20.38 mm，未计过孔垂直长度。差分阻抗、最终地平面及板上 USB 信号质量待核。
+
+J2.A5（CC1）经过 C21 的信号焊盘接 U2.28，J2.B5（CC2）经过 C20 的信号焊盘接 U2.29。两只 330 pF 电容与控制器同在顶层，每路的两个过孔均位于插座至电容之间。逐路从铜几何中扣除信号焊盘后，插座到芯片的铜路均断开。C20、C21 的地端已通过实际走线连接 U2 的接地裸露焊盘 39 和 J2 屏蔽壳。U2 转向插座，R12 与 C40 随之移位，C40 位于 U5 一侧的底面。C21 位号保留在装配图层，避免被插座遮挡。
+
+CC 主线宽 0.26 mm。U2 的扇出短段宽 0.20 mm，CC1 长 0.48 mm，CC2 长 0.37 mm。该处满足当前 0.20 mm 电气间距，仍低于 TI 为支持 5 V、0.6 A VCONN 指定的 0.254 mm 最小线宽，VCONN 载流能力列为待审。[TI TPS25751D 布局说明，第 65 页](https://www.ti.com/lit/ds/symlink/tps25751.pdf#page=65)
+
+USB-C 两组电源焊盘 J2.A4/B9、J2.A9/B4 在顶层汇合，经 10 nF 电容 C29 的 1 脚焊盘接到 U2 的 VBUS_IN（23–25 脚）。铜几何检查中，扣除 C29.1 会切断四个触点到三个电源脚的全部路径。C29.2 旁有专用接地过孔，实铜连接至 U2 接地裸露焊盘和插座地。插座定位孔旁每支有一段 0.32 mm 宽、0.69 mm 长的收窄，汇合处至电容前的主段宽 1.10 mm。这段主电流路径全程位于顶层。支路分流、输入电流能力、铜厚和温升待验证。[TI TPS25751D 输入布线说明，第 65 页](https://www.ti.com/lit/ds/symlink/tps25751.pdf#page=65)
+
+USB-C 输入另有一路经过 C28（4.7 µF）的 1 脚焊盘接到 U2 的 VBUS（32、33 脚）。支路从 C29 之前的顶层主线分出，经三个 Ø0.30 mm 钻孔的过孔换到底层，用 0.62 mm 铜线从右侧进入 C28.1，再从左侧经另一组三个过孔回顶层。C28.2 从底层接到 U2 的 39 号接地裸焊盘。独立副本中扣除 C28.1 的铜，只会切断四个 USB-C 电源触点通往 32、33 脚的路径，23–25 脚仍连通。每组过孔分别只保留一个时仍能连通 32、33 脚，移除整组后该支路断开。C20 的地端通过 U2.31 接地，焊盘入口有一段 0.16 mm 宽、约 0.50 mm 长的走线。R5、R19 已移位。
+
+C32（10 nF）位于 J2 触点排内侧的顶层。A4/B9 的共用焊盘经 0.38 mm 宽的直线接 C32.1，A1/B12 的共用地焊盘经 0.44 mm 宽的直线接 C32.2，两条线各长 1.745 mm。C32 改用 0402 封装，候选料为村田 GRM155R71H103KA88J，50 V、X7R、±10%（立创 C2840480）。原理图与 PCB 已同步更新，独立导出的 68 个网络逐一比对一致。C29–C32 四只接口电容的电源端和地端均已连通。[TI 接口去耦布局，第 65 页](https://www.ti.com/lit/ds/symlink/tps25751.pdf#page=65) · [村田器件规格书](https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R71H103KA88-01A.pdf)
+
+3.3 V 辅助稳压器 LDO1 放在 USB-C 插座背面。VBUS 从 C49 的 1 脚焊盘接到 LDO1 的 IN，OUT 从 C48 的 1 脚焊盘接到 CN1 的 4 脚。C48 的地端在底层直接接回 LDO1 的地脚。3.3 V 主线沿 EEPROM U4 一侧走直线。独立副本中分别扣除 C49.1 和 C48.1 焊盘铜，输入和输出各自的路径均随之断开。USB_VBUS 的 19 个焊盘和 USB_3V3_AUX 的 3 个焊盘在各自网络内全部连通。电源板 CN1 与拓展板 JDATA1 的 1 至 4 脚依次为 D+、D−、GND、USB_3V3_AUX。
+
+C49 候选为 TDK 1 µF、50 V、X7R、0805。C48 候选为 TDK 4.7 µF、16 V、X5R、0603，原理图和 PCB 均已写入候选料号。TI 对 3.3 V 输出要求有效电容至少 1.5 µF，实际容量受直流偏压、温度和容差影响。两板联接后的负载阶跃和稳压器温升待测。本次同时移位 R21（12 V 反馈）、C43（12 V 输出）和 C5（充电芯片 REGN），这三个器件的走线仍待完成。[TI TPS709 第 8.1.1 节](https://www.ti.com/lit/ds/symlink/tps709.pdf#page=14) · [TDK C49 规格](https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R1H105K125AB) · [TDK C48 直流偏压曲线](https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c1608x5r1c475k080ac.pdf)
+
+为排入 C32，C41 已从顶层移到 12 V 转换器 U5 同侧。C41 跨接 BOOT1/SW1，C40 跨接 BOOT2/SW2。四条底层连线的中心线长度为 1.33–1.49 mm，均无换层。PD 3.3 V 测试点 TP3 位于 U2 旁，走线待完成。12 V 开关功率回路及实测波形仍待审核。[TI TPS552892 功能框图，第 13 页](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=13)
+
+紧凑版 L2 采用 TI 应用示例中的 4.7 µH 电感系列，候选料号为 Coilcraft XAL7070-472MEC。U5 的 SW1、SW2 从底层接到 L2 的 1、2 脚，电感侧主段宽 1.12 mm，两条线均无过孔。从芯片焊盘内的起线点量到电感焊盘内的收线点，中心线长度分别为 3.99 mm 和 6.40 mm。独立副本分开检查了电感主线和 C41、C40 的自举支线，六个焊盘均接对。C5、C36 分别侧移约 0.24、0.26 mm，为电感留出空间。[TI 推荐电感，表 8-2](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=24) · [Coilcraft XAL7070-472 规格](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal7070/xal7070-472/)
+
+U5 输入由顶层 C47（22 µF）经 C35 的 1 脚焊盘接 VIN（7 脚）。输出由 VOUT（11 脚）经 C45 的 2 脚、C39（22 µF）的 2 脚接到电流采样电阻 R20 的 4 脚。C35 和 C45 同为 100 nF / 25 V / X7R / 0402，候选料号为村田 GRM155R71E104KE14D。两条主线在芯片端均使用两个并联过孔换层。在独立副本中逐一扣除 C35、C45、C39 的电源焊盘铜，对应的两端均随之断开。[TI 推荐电容与布局](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=24) · [村田电容规格](https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/dynamic-model/component-list-d-mlcc-2506.ashx?cvid=20250805040419000000&la=en#page=25)
+
+R20 改用四端采样电阻，候选为 Vishay WSK2512R0100FEA（10 mΩ、±1%、1 W）。4、1 脚承载输出电流，分别位于转换器侧与负载侧。U5 的 ISP（12 脚）、ISN（13 脚）分别以 0.18 mm 底层走线接到 R20 的 3、2 脚，长度分别为 8.52 mm 与 7.73 mm，全程无过孔。独立网表核对了每条采样线的两个端点。差分滤波、输出限流响应与采样精度待核。板级封装引用厂家的 5–200 mΩ 版本 STEP 模型。[Vishay 封装与尺寸](https://www.vishay.com/docs/30108/wsk2512.pdf#page=2) · [Vishay 3D 模型](https://www.vishay.com/docs/30323/_wsk2512_3dmodel.zip) · [TI 采样与布局](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=29)
+
+输出保护开关 U6（TPS259474L）移到 JOUT1 背面。R20.1 经 C50.1 接 U6 的 IN（5 脚），OUT（6 脚）经 C52.1 和三个并联的 Ø0.30 mm 钻孔过孔接到 JOUT1.1。两路分别扣除旁路电容的电源焊盘后，相应的主铜路均断开。三孔中单独保留任一孔均能接到端子。JOUT1.2 新增 1.40 mm 宽的顶层回流线，接回 C39 的地焊盘和 U5 的功率地。
+
+U6 的 IN、OUT 长焊盘均从两端接入。每个网络用三个 Ø0.30 mm 钻孔过孔连接顶底铜路，辅助导热和分流。独立副本分别断开各自的顶层并联走线或底层主线，另一支均能连接芯片与对应的电容。新增过孔的铜环均在贴片焊盘外。按 U6 最大 2.10 mm 方形本体投影计算，壳体到 JOUT1 两个通孔铜焊盘的最近距离约 0.48 mm，端子引脚的实际焊锡外形仍待装配核对。3 A 温升、铜厚和保护动态尚待验证。[TI 输出保护布局要求](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=62) · [TI 封装外形](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=72)
+
+C50、C52 都改为 4.7 µF / 50 V / X7R，候选 TDK C2012X7R1H475K125AE。按厂家的回流焊尺寸采用 0.85 × 1.15 mm 铜焊盘，内间隙 1.05 mm。直流偏压会降低有效电容，厂家典型曲线在 12 V 附近约为 3 µF，实际容量和输出负载瞬变待核。为给 U6 两侧电容和回流线腾出空间，调整了 C6、C8、C9、C22、C42、R7、R9 及 TP2、TP3 的位置，C22 的地端接回 U2。[TDK 器件与回流焊尺寸](https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7R1H475K125AE) · [TDK 直流偏压曲线](https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c2012x7r1h475k125ae.pdf#page=1)
+
+U6 的 ILM（9 脚）接 750 Ω / 1% 的 R29，dV/dt（7 脚）接 1.5 nF / 5% 的 C51。两只器件均改用 0402 并放在底层。两根 0.18 mm 信号线的中心线长度分别为 2.03 mm 和 1.81 mm，全程无过孔。按顶底铜的平面投影计算，两条控制网络的走线及焊盘分别距 U1、U5 的开关节点铜至少 7.69 mm 和 5.44 mm。R29 的地端单独走到 C51 的地端，再经一个局部过孔接回 U6 地脚。在独立副本中扣去 JOUT1.2 地焊盘和端子的大电流回流线，两只器件仍与 U6.4 连通。实际跳闸电流、启动斜率和负载突变时两级保护的动作顺序待验证。[TI 保护控制脚布局](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=63) · [松下 R29 候选料](https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF7500X) · [村田 C51 候选料](https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM1555C1H152JA01-01A.pdf)
+
+U6 欠压分压器 R25/R26 为 80.6 kΩ / 10 kΩ，过压分压器 R27/R28 为 21.5 kΩ / 2.32 kΩ。四只 0402 电阻排在底层，取样线从 R20、C50 之后的 U6 输入铜引出。两组分压中点在底层直接接到 U6.1、U6.2，芯片至最近电阻的走线分别长 1.70 mm、4.03 mm。两组地端经独立过孔接回 C50 地端。在独立副本中断开端子 JOUT1.2 和大电流回流线，两组分压器仍能接回 U6.4。为放下四只电阻，调整了 Q1、R17、R23 的位置。[TI 布局说明](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=63)
+
+| U6 输入电压变化 | 典型门限 | 估算范围（含电阻温漂） |
+| --- | ---: | ---: |
+| 上升，解除欠压 | 10.87 V | 10.64–11.16 V |
+| 下降，欠压关断 | 9.88 V | 9.68–10.18 V |
+| 上升，过压关断 | 12.32 V | 12.07–12.64 V |
+| 下降，解除过压 | 11.19 V | 10.98–11.53 V |
+
+范围计入 TI 的芯片门限及输入漏电，电阻按初始 ±0.1%、温度系数 ±25 ppm/K、相对 25 °C 的温差最多 100 °C 计算。过压门限下界约 12.068 V。紧凑板 U5 的静态上界估算为 11.958 V，两级之间约有 109 mV 的静态余量。舵机动作时的输出纹波、过冲及回生响应仍待验证。[TI 门限，第 6.5 节](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=9) · [松下 R25](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB8062X) · [松下 R26](https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/36034/model/44240) · [松下 R27](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB2152X) · [松下 R28](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB2321X)
+
+紧凑板 U5 的反馈上臂 R21 为 100 kΩ，下臂 R22 为 11.4 kΩ，分别采用 Vishay TNPW0402100KBEED、TNPW040211K4BEED（0402、±0.1%、±25 ppm/K）作为候选。R20.1 负载侧单独引线给 R21，取样点位于 U6 输入之前。两只电阻放在 U5 反馈脚旁的顶层，分压中点至 U5.14 的平面走线长 1.34 mm，经过一个过孔。此网络的铜与两级转换器开关节点的最近投影净距为 0.81 mm。R7、R14 和 C4 的位置相应调整，C4 的充电级自举线待接。[TI 反馈取样，第 17–18 页](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=17) · [Vishay 电阻规格](https://www.vishay.com/docs/28758/tnpw_e3.pdf)
+
+U5 在 R20 负载侧的标称值为 11.726 V。估算采用 FB 基准 1.188–1.212 V、反馈漏电按 ±0.1 µA、两只电阻各自的公差和温漂，并按同上 100 °C 温差计算。另把 CDC 悬空、采样压差 50 mV 时的 0–0.3 µA FB 下拉电流保守叠加，算得 11.526–11.958 V。此范围用于比较两个芯片的静态门限。舵机插座电压还受 U6 导通压降、线束与负载瞬变影响。微雪 ST3215 的 12 V 款工作范围为 6–12.6 V，实装舵机后缀仍待核对。[TI 电气参数，第 6–7 页](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=6) · [微雪 ST3215 型号及规格](https://docs.waveshare.com/ST3215_Servo)
+
+U5 的 VCC（18 脚）经 1.98 mm 底层走线接 C36。C36 候选为 TDK C2012X7S1A226M125AC（22 µF、10 V、X7S），与 C50、C52 共用 TDK 0805 回流焊封装。R22 的地端接 AGND（17 脚），经 C36.2 旁横排的三个 Ø0.30 mm 钻孔连接 PGND（9 脚）。独立副本中扣除 C36.2 铜后，R22 和 AGND 仍互通，两者到 PGND 的铜路均断开。三个过孔分别单独保留时均可接回 PGND。C36 在 5.2 V 偏压、温度及初始容差下的最低有效容量仍需核对，TI 要求大于 4.7 µF。R19、C38 的补偿参数及闭环响应待审核。U5 封装尚无 3D 模型。[TI 去耦及接地布局](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=29) · [TDK C36 规格](https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1A226M125AC)
+
+JOUT1 沿板宽向内移动 0.42 mm，C52 向板边移动 0.54 mm，R4、R7 同步移位。C52 的地端通过两个并联过孔在顶层接回 JOUT1.2。已重新验证 C50、C52 的电源焊盘直通、U6 两个功率焊盘的并联路径，以及 C52 到 JOUT1.1 的三个换层过孔。端子引脚和焊锡所需的装配空间仍待实物核对。
+
+充电电感 L1 的候选料改为较小的 Coilcraft XAL5030-102MEC（1 µH、±20%）。U1 的 SW1、SW2 到 L1 各走 2.06 mm 顶层铜，电感端线宽 1.00 mm，两路均无过孔。按两面铜的投影核对，充电开关节点至背面采样线和采样焊盘的最近距离为 0.24 mm。开关噪声和电感温升待验证。BQ25798 在 1.5 MHz 时推荐 1 µH，在 750 kHz 时推荐 2.2 µH，充电配置需与装配电感对应。[TI 充电级电感选择](https://www.ti.com/lit/ds/symlink/bq25798.pdf#page=133) · [Coilcraft XAL5030-102 规格](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal50xx/xal5030-102/)
+
+两只 100 nF 电容的地端经 U5 旁的一枚 Ø0.30 mm 钻孔过孔接回 PGND。C39、C47 的地端另外从底层功率地引出两个并联过孔回顶层。为给这条回流留出空间，L2 沿板长方向移动 1.46 mm。C26 位于 C25 的背面，两只 PD 输入电容的正端和地端各经三个并联过孔连接，两只电容并接在 PD_PPHV 与 GND 之间。C15、C18、C37 和 R21 已移位。走线连接检查覆盖上版全部已接焊盘，并确认新增过孔均在贴片焊盘铜之外。电感装配高度、有效电容量、铜厚、回路阻抗以及 12 V / 3 A 工况下的温升仍待核。[TI 功率级布局说明](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=29)
+
+U2 向左移动 1.58 mm，为 C29 的顶层位置留出空间。R7、R12 移到底层，C33 置于 EEPROM U4 旁。已复核 CC1、CC2 的焊盘直通路径、D+/D− 保护路径以及 U2 至插座的接地回路。C29 的位号可在顶面装配图层查看。USB-C 仍位于板端弧顶，四个 M2 安装孔的双面禁布区均保留。
+
+TVS2200（D1）位于 USB-C 触点排背面。两组 VBUS 触点在通往 C29 与 U2 之前汇入 D1 支路。VBUS 汇合处和右侧支路的五处顶层转角使用圆弧，三个 Ø0.30 mm 钻孔的过孔并联接到底层 D1 的 4–6 脚。1–3 脚和中央 7 号裸焊盘接地，底层铜路连通插座两侧地触点及屏蔽壳。C31 的 10 nF 电容接在 D1 输入旁，右侧 C30（10 nF）另有三个并联输入过孔。独立副本分别只保留每组中的一个过孔，各自都能连通对应器件；整组移除后对应支路断开。主电流经过 C29 焊盘的铜路已再次核对。实际浪涌钳位与瞬态回路阻抗仍待验证。[TI TVS2200 引脚及布局说明](https://www.ti.com/lit/ds/symlink/tvs2200.pdf#page=11)
+
+为让 D1 贴近插座，调整了 C30、C31、TP3、R24 的位置，以及周围的 C4、C9、C27 和 R5。C27 的接地端转向左侧回流。所有器件仍在原板框内，安装孔区域继续禁布铜。
+
+KiCad 10.0.8 独立副本中，原理图 ERC 为 0 错误、11 项警告。PCB 有 468 段直线、5 段圆弧和 63 个过孔，144 项未连接，原理图一致性差异、封装庭院冲突和铜到板边违规均为 0。沿用封装的 33 项铜间距和钻孔错误仍待处理，丝印间距警告为 8 项。紧凑版的充电、12 V 输出和整板制造审核尚待完成。
+
+## 拓展板走线审阅
+
+[打开拓展板 PCB](expansion/expansion-v3.kicad_pcb)。CN4、CN5 由 F1 后的高压舵机支路供电，CN6、CN7 由 L2 后的 6 V 支路供电。已调整 CN6、CN7 的位置，将每对插座之间的电源、地和数据线拉直。四个 JST PH 插座的 12 个通孔按厂家尺寸改为标称 Ø0.75 mm。CN1 保留原安装位置，CN10 和 L2 各自向外移 0.55 mm，CN1 两侧的庭院净距约为 0.21 mm 和 0.23 mm。[舵机接口检查记录](expansion/migration_review/README.md#四个舵机接口的安装间距与回流) · [JST PH 通孔与额定值](https://www.jst-mfg.com/product/pdf/eng/ePH.pdf#page=1)
+
+L2 至两个 6 V 舵机座的供电线依次经过 C26、C27 的正端焊盘。ROCK 5 V 稳压器的输入支路经过 C29、C3、C11 的正端焊盘。逐个扣除这些焊盘的铜，分别验证了两路供电的走线。[电容与信号线检查记录](expansion/migration_review/README.md#cn1-周围的装配间距与供电走线)
+
+工作板保存为未铺铜状态，保留原有铜区边界。此状态下 DRC 有 122 项未连接，全部在 GND 网络。独立副本回填后保存并重新打开，按当前工程规则检查，DRC 为 0 错误、0 警告、0 未连接，原理图与 PCB 一致性差异为 0。原理图 ERC 为 0 错误、6 警告。
+
+## 布线基线与拓展板
+
+以下记录对应 `design/rock4d-board-layout` 上的 72 × 51.675 mm 已布线电源板和[拓展板工程](expansion/expansion-v3.kicad_pro)。紧凑电源板的状态见上表。
+
 - 电源板由系统总览进入 Type-C 与 PD 输入、充电与电池、12 V 输出三张功能图。103 个器件均已放置到 PCB，导出网表含 326 个器件引脚与网络的对应关系。按 USB-C 封装的板边线暂定 72 × 51.675 mm 板框。安装孔、外壳及线束插拔空间待机械确认。
 - 紧凑版的[目标机械轮廓](power/mechanical/power-compact-target.dxf)以毫米绘制，最大外形 36.00 × 26.65 mm，外轮廓面积 927.29 mm²。USB-C 在整端外凸圆弧的弧顶，半径 61.35 mm、弓高 2.70 mm。四个 M2 铜柱暂用 Ø2.20 mm 非镀铜孔，横向中心距 30.30 mm，纵向中心距 18.60 mm。DXF 的 OUTLINE 层为板边，M2_NPTH 层为安装孔。紧凑版另在分支 `design/rock4d-compact-power` 试排，机壳尺寸和螺钉头净空待实物核对。
 - 电源板现有 944 段走线、182 个过孔、底层地铜和 PD 区顶层地铜。已布通 USB-C 的 CC1、CC2，以及 TPS25751D、EEPROM 和 BQ25798 之间的 I²C、充电中断和充电使能信号。EEPROM 旁路电容 C33 至 U4.8 的顶层连线约 2.01 mm。板间输出保护级和 U5 周边已有局部走线。KiCad 10.0.8 独立副本检查得到原理图与 PCB 一致性差异 0 项，未连接 0 项，DRC 错误 33 项（21 项铜间距、8 项钻径、4 项孔铜间距）。U2、U5 和 USB-C 封装需逐项核对板厂工艺。上一版 12 个封装和 126 段走线或过孔可从 Git 提交 `abe06df5` 的同名 PCB 找回。
@@ -25,7 +111,7 @@
 - U1 的 SW2（26 脚）和 SW1（28 脚）分别接到 L1 的 1、2 脚。两条电感主线全程在顶层，靠近电感处宽 1.22 mm。两只自举电容 C3、C4 移到底层，分别接 SW1/BTST1 和 SW2/BTST2。在审核副本中断开两条开关网络的底层走线及过孔后，U1 两个开关引脚仍分别连通正确的电感焊盘。C6 旁的系统电源过孔已移出贴片焊盘。自举回路的寄生参数、开关振铃、热表现及底面装配空间待核。
 - C12 和 C13–C15 已移至 U1 的 PMID 脚旁。U1.29 经 C12 正端接至三只储能电容，电容排正端的顶层铜线宽 1.42 mm。C12 的地端通过邻近过孔及底层铜线接回 U1.27。已沿走线和过孔核对 PMID 的全部 5 个焊盘、C12 的回流及 STAT 指示灯线路。
 - 电池温度输入 J3.1 已接至 R11、R12 的分压节点和 U1 的 TS 引脚。C5 移到 U1 的 REGN 旁，REGN 至 C5 的直接顶层连线约 2.5 mm；C5 地端另接两个过孔。KiCad 实际铜连接核对覆盖 TS 的 4 个焊盘、REGN 的 6 个焊盘，以及充电使能的 3 个焊盘。电池热敏电阻的实际阻值曲线和充电温度门限仍待验证。
-- R21/R22 取 98.8 kΩ / 11.1 kΩ，使 U5 稳态标称输出为 11.881 V。按两只电阻各 ±0.1%、手册 FB 基准和漏电界限，计算范围为 11.731–12.032 V。U6 输入过压切断使用 21.5 kΩ / 2.32 kΩ，按相同电阻精度及 OVLO 规格计算，上升门限为 12.122–12.582 V。CDC 悬空、采样压差 50 mV 时，手册另列最高 0.3 µA 的 FB 下拉电流。保守叠加约 30 mV 后，稳压静态上界升至约 12.061 V，距最早过压切断只余约 61 mV。还需计入温漂、纹波、过冲和关断延时。过压消除后，下降到典型约 11.19 V 才能解除 OVLO。欠压开启典型为 10.87 V。[U5 数据手册](https://www.ti.com/lit/ds/symlink/tps552892.pdf) · [U6 数据手册，第 6.5 节](https://www.ti.com/lit/ds/symlink/tps25947.pdf)
+- 先前大板基线的 R21/R22 取 98.8 kΩ / 11.1 kΩ，U5 稳态标称输出为 11.881 V。紧凑板的现用值和门限见页首。按两只电阻各 ±0.1%、手册 FB 基准和漏电界限，计算范围为 11.731–12.032 V。U6 输入过压切断使用 21.5 kΩ / 2.32 kΩ，按相同电阻精度及 OVLO 规格计算，上升门限为 12.122–12.582 V。CDC 悬空、采样压差 50 mV 时，手册另列最高 0.3 µA 的 FB 下拉电流。保守叠加约 30 mV 后，稳压静态上界升至约 12.061 V，距最早过压切断只余约 61 mV。还需计入温漂、纹波、过冲和关断延时。过压消除后，下降到典型约 11.19 V 才能解除 OVLO。欠压开启典型为 10.87 V。[U5 数据手册](https://www.ti.com/lit/ds/symlink/tps552892.pdf) · [U6 数据手册，第 6.5 节](https://www.ti.com/lit/ds/symlink/tps25947.pdf)
 - U6 的 R29 暂取 750 Ω / 1%。手册在 750 Ω 条件下列出 3.960–4.840 A 过流门限，外部电阻公差另计。C51 为 1.5 nF，典型输出上升速率约 1.33 V/ms。ITIMER 留空选择最快响应。两级保护的动作顺序、三个舵机并发时的峰值及回生电压仍待确认。板间电源不能直接保证 ST3215 支路满足 12.0 V 上限，也未验证整板连续 5 A 能力。U6 的 RPW0010A 铜焊盘及分窗钢网按 TI 封装图绘制，尚待板厂工艺审核。[TI 封装及应用资料](https://www.ti.com/lit/ds/symlink/tps25947.pdf)
 - 电源板 ERC 有 11 个活动警告，含未用 GPIO 接地和单引脚标签。两条已有豁免已补写依据并迁移到新图纸路径。U2 的 38 脚在只受电模式下省略外部 3.3 V，10 脚作为未用的目标端中断接地。EEPROM 的端口角色与 GPIO 配置仍需与硬件核对。[TI 参考设计第 2.4.4 节](https://www.ti.com/lit/ug/tiduey1c/tiduey1c.pdf#page=7) · [TPS25751D 引脚定义](https://www.ti.com/lit/ds/symlink/tps25751.pdf#page=5)
 - 拓展板的 ROCK 5 V 稳压器 U1 输入走线依次经过 C3（22 µF）和 C11（100 nF）的电源焊盘。分别扣去这两个焊盘区域时，F1 到 U1 的输入铜路均断开。拓展板已区分 ROCK 5 V 和舵机 6 V 的电源符号，核对 CH342F 串口控制脚，并修复电源输入端、40 针排座和 CN1 的地回流。独立副本在 KiCad 10.0.8 中重填地铜后，PCB 未连接项和原理图一致性差异均为 0。ERC 有 6 个活动警告和 2 项自举电源引脚豁免。C3、C10、C16、R16、R17、R28、R41、R42 的位置已调整，CN10 位号已移出接口轮廓。C23 已移到底层并接回 U10 的 VREG5，U9 周边的 R23、R30、C18 已错开。C11 与 U1 错开，C24 移到底层避开 L2。U1 的反馈电阻 R1、R2 与前馈电容 C6 已错开，DRC 余 4 个封装庭院冲突，丝印告警为 0。接口方向和修改依据见 [拓展板审核记录](expansion/migration_review/README.md)。
