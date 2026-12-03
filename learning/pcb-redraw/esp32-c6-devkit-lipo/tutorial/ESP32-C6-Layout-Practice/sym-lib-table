@@ -1,0 +1,13 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "OLIMEX_Buttons")(type "KiCad")(uri "${KIPRJMOD}/OLIMEX-library/symbols/OLIMEX_Buttons.kicad_sym")(options "")(descr "OLIMEX"))
+  (lib (name "OLIMEX_Cases")(type "KiCad")(uri "${KIPRJMOD}/OLIMEX-library/symbols/OLIMEX_Cases.kicad_sym")(options "")(descr "OLIMEX"))
+  (lib (name "OLIMEX_Connectors")(type "KiCad")(uri "${KIPRJMOD}/OLIMEX-library/symbols/OLIMEX_Connectors.kicad_sym")(options "")(descr "OLIMEX"))
+  (lib (name "OLIMEX_Diodes")(type "KiCad")(uri "${KIPRJMOD}/OLIMEX-library/symbols/OLIMEX_Diodes.kicad_sym")(options "")(descr "OLIMEX"))
+  (lib (name "OLIMEX_IC")(type "KiCad")(uri "${KIPRJMOD}/OLIMEX-library/symbols/OLIMEX_IC.kicad_sym")(options "")(descr "OLIMEX"))
+  (lib (name "OLIMEX_Jumpers")(type "KiCad")(uri "${KIPRJMOD}/OLIMEX-library/symbols/OLIMEX_Jumpers.kicad_sym")(options "")(descr "OLIMEX"))
+  (lib (name "OLIMEX_OTHER")(type "KiCad")(uri "${KIPRJMOD}/OLIMEX-library/symbols/OLIMEX_OTHER.kicad_sym")(options "")(descr "OLIMEX"))
+  (lib (name "OLIMEX_Power")(type "KiCad")(uri "${KIPRJMOD}/OLIMEX-library/symbols/OLIMEX_Power.kicad_sym")(options "")(descr "OLIMEX"))
+  (lib (name "OLIMEX_RCL")(type "KiCad")(uri "${KIPRJMOD}/OLIMEX-library/symbols/OLIMEX_RCL.kicad_sym")(options "")(descr "OLIMEX"))
+  (lib (name "OLIMEX_Transistors")(type "KiCad")(uri "${KIPRJMOD}/OLIMEX-library/symbols/OLIMEX_Transistors.kicad_sym")(options "")(descr "OLIMEX"))
+)
