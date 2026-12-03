@@ -136,6 +136,8 @@ R16（100 kΩ、0402）移到底层 Q1 漏极旁。两端各用一段直线连�
 
 EEPROM 地址线 A0 的一处折线由五段减至三段，I²C 数据线 SDA 上的两处折线分别由五段减至三段、四段减至两段。SDA 分支接到主线中心。已复核这两条网络的各焊盘连通关系。
 
+紧凑版的安装偏好是两颗电感均在正面，给底部安装面留出净空。[可编辑的 KiCad 机械试排](power/power-v3-top-inductors-placement.kicad_pcb)保留原板框、USB-C 和四个安装孔，将 L2、U5 移至正面，另调整了六颗电容和 R14。试排板只用于器件摆放，已有布线仍以 `power-v3.kicad_pcb` 为准。独立 DRC 检查中封装庭院重叠为 0。按 STEP 实体测量，背面最高器件从 L2（7.00 mm）变为 C26（2.90 mm），最低点抬高 4.10 mm。模型高度未计焊点、公差和安装余量。[试排正面](docs/power-3d/top-inductors-top.png) · [试排背面](docs/power-3d/top-inductors-bottom.png)
+
 电源板的 STEP 装配已按位号核对，107 个封装中有 96 个带器件模型。J1、J3 是直接焊线孔，H1–H4 是安装孔，TP1–TP5 是裸铜测试点，这 11 处由板体与焊盘呈现。[正面预览](docs/power-3d/top.png) · [背面预览](docs/power-3d/bottom.png)
 
 U1 复用项目中的 BQ25798 STEP。U2、U5、U6 采用项目自建的简化壳体，各带 1 脚标记。三者分别取标称长宽 6 × 4、5 × 3、2 × 2 mm 和图纸最大高度 0.8、1.0、1.0 mm，用于摆放与高度预览，底部金属端子细节省略。[TI REF0038A 封装图](https://www.ti.com/lit/ds/symlink/tps25751.pdf#page=80) · [TI RYQ0021A 封装图](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=32) · [TI RPW0010A 封装图](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=72)
