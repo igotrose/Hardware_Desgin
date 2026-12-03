@@ -7461,7 +7461,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc_reference:C1206"
+		(property "Footprint" "power_audit_fixed:C_Samsung_CL31_Reflow_1.80mm_Gap"
 			(at 196.85 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7472,7 +7472,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL31B106KAHNNN.do"
 			(at 195.58 115.57 0)
 			(hide yes)
 			(show_name no)
