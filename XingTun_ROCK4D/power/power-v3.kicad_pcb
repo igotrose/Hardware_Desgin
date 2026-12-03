@@ -31154,4 +31154,373 @@
 		(uuid "418da8c2-a374-46c6-a678-11ecfeb20d14")
 	)
 
+
+	(segment
+		(start 120.1 123.7)
+		(end 120.5 124.1)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/充电与电池/REGN")
+		(uuid "8ab1f322-f6b2-452f-a5b7-a9ae141b27b7")
+	)
+
+	(segment
+		(start 120.5 124.1)
+		(end 120.5 127.0)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/充电与电池/REGN")
+		(uuid "4d9cd8ba-f31a-4578-9c4a-83aabe8b8930")
+	)
+
+
+	(segment
+		(start 121.7 110.8)
+		(end 121.7 111.5)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/12V 输出/12V_EN")
+		(uuid "c33a1791-a81a-4917-acf9-23ba816f6939")
+	)
+
+	(via
+		(at 121.7 111.5)
+		(size 0.56)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/12V 输出/12V_EN")
+		(uuid "97fac0d7-57e6-41b2-8064-c5173c12fea9")
+	)
+
+	(segment
+		(start 121.7 111.5)
+		(end 119.9 113.3)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/12V 输出/12V_EN")
+		(uuid "31f01da9-7678-4fe0-a081-6e5ad4b028df")
+	)
+
+	(via
+		(at 119.9 113.3)
+		(size 0.56)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/12V 输出/12V_EN")
+		(uuid "da87435b-e4ab-432a-9ff5-86d7d1b39587")
+	)
+
+	(segment
+		(start 119.9 113.3)
+		(end 119.9 113.8)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/12V 输出/12V_EN")
+		(uuid "bcbaf2f7-44e5-4235-b5db-dba99bc99586")
+	)
+
+	(segment
+		(start 119.9 113.8)
+		(end 119.6 114.1)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/12V 输出/12V_EN")
+		(uuid "e90ba0df-d433-4abd-a4f2-63da01d1be83")
+	)
+
+
+	(segment
+		(start 134.9 117.1)
+		(end 134.9 114.2)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/充电与电池/REGN")
+		(uuid "f7fe21a9-316b-4dfb-be0f-a6cda0a69b0f")
+	)
+
+	(segment
+		(start 134.9 114.2)
+		(end 136.0 113.1)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/充电与电池/REGN")
+		(uuid "dbea2190-bb10-487f-b424-fcccab12c318")
+	)
+
+	(segment
+		(start 136.0 113.1)
+		(end 137.2 113.1)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/充电与电池/REGN")
+		(uuid "a11109e3-f897-4517-9f26-a1068f5ef721")
+	)
+
+	(segment
+		(start 137.2 113.1)
+		(end 138.0 113.9)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/充电与电池/REGN")
+		(uuid "6d26c833-7774-416b-958f-dbf0934415bd")
+	)
+
+
+	(segment
+		(start 127.1 110.1)
+		(end 127.1 110.4)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U4-A1)")
+		(uuid "2743f685-babb-4911-92c2-128adec42ed5")
+	)
+
+	(segment
+		(start 127.1 110.4)
+		(end 128.1 111.4)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U4-A1)")
+		(uuid "08ef29c9-f1ff-4202-92c6-a3680a27a7bc")
+	)
+
+	(segment
+		(start 128.1 111.4)
+		(end 128.6 111.4)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U4-A1)")
+		(uuid "9c1c77f7-e969-42ea-b852-a4e2f0ef6a91")
+	)
+
+	(segment
+		(start 128.6 111.4)
+		(end 129.0 111.0)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U4-A1)")
+		(uuid "2e93412e-957c-470f-8b15-cc03e3a8c05c")
+	)
+
+	(segment
+		(start 129.0 111.0)
+		(end 129.0 109.2)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U4-A1)")
+		(uuid "492f9602-6a36-4ccc-bc86-c13366e012da")
+	)
+
+	(segment
+		(start 129.0 109.2)
+		(end 130.4 107.8)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U4-A1)")
+		(uuid "1ef86664-1b67-46a2-99ef-deaf4f122e17")
+	)
+
+	(segment
+		(start 130.4 107.8)
+		(end 130.6 107.8)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U4-A1)")
+		(uuid "e2bb0d22-c1cc-4d22-bd16-f6b1b4a2ad3e")
+	)
+
+	(segment
+		(start 130.6 107.8)
+		(end 130.9 107.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U4-A1)")
+		(uuid "7e5b1d20-e737-47c2-9c64-f708cd1f0b8f")
+	)
+
+	(segment
+		(start 130.9 107.5)
+		(end 132.3 107.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U4-A1)")
+		(uuid "e812f3d6-f77f-41c8-9935-95beb1491ca7")
+	)
+
+	(via
+		(at 132.3 107.5)
+		(size 0.56)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "Net-(U4-A1)")
+		(uuid "7b599527-a95a-4228-aba5-fb4bcaf7aa9a")
+	)
+
+	(segment
+		(start 132.3 107.5)
+		(end 132.4 107.6)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(U4-A1)")
+		(uuid "be92f995-cd60-4237-beaa-dc3b2622438d")
+	)
+
+	(segment
+		(start 132.4 107.6)
+		(end 132.4 113.8)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(U4-A1)")
+		(uuid "33cec6b0-29b8-4b9d-a796-1e427482c4a7")
+	)
+
+	(segment
+		(start 132.4 113.8)
+		(end 132.2 114.0)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(U4-A1)")
+		(uuid "f2d7f2ab-4254-44c4-b274-0ae5a9506b29")
+	)
+
+
+	(segment
+		(start 127.1 119.7)
+		(end 129.1 121.7)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/充电与电池/TS")
+		(uuid "19de486c-4023-41ca-9e5b-94a73071f4fa")
+	)
+
+	(segment
+		(start 129.1 121.7)
+		(end 133.0 121.7)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/充电与电池/TS")
+		(uuid "54219318-4edf-4515-a9a2-ed93bab0e5cb")
+	)
+
+	(segment
+		(start 133.0 121.7)
+		(end 133.6 121.1)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/充电与电池/TS")
+		(uuid "1179b2c2-a925-474f-b90b-4f40a4f1bd99")
+	)
+
+	(segment
+		(start 133.6 121.1)
+		(end 133.6 117.6)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/充电与电池/TS")
+		(uuid "f9b20251-b1dd-4451-90a7-8c0ac449a444")
+	)
+
+	(segment
+		(start 133.6 117.6)
+		(end 133.8 117.4)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/充电与电池/TS")
+		(uuid "25e1f540-eb7e-462c-af07-f08bc1547d2a")
+	)
+
+	(segment
+		(start 133.8 117.4)
+		(end 135.1 117.4)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/充电与电池/TS")
+		(uuid "4d753a04-ec3d-410d-9332-d3876ab4c539")
+	)
+
+	(segment
+		(start 135.1 117.4)
+		(end 135.8 116.7)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/充电与电池/TS")
+		(uuid "02f137cb-268e-465d-8140-8691dc16accc")
+	)
+
+	(via
+		(at 135.8 116.7)
+		(size 0.56)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/充电与电池/TS")
+		(uuid "9c4284bb-e544-48b2-bd38-270d4f063a73")
+	)
+
+	(segment
+		(start 135.8 116.7)
+		(end 136.2 117.1)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/充电与电池/TS")
+		(uuid "72cb49b4-8cbe-4b5b-98db-f9cfe0dfeb8e")
+	)
+
+	(segment
+		(start 136.2 117.1)
+		(end 136.6 117.1)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/充电与电池/TS")
+		(uuid "86cd8cf9-bf19-4313-b71a-52a6a6ab7a06")
+	)
+
+
+	(segment
+		(start 119.4359 114.1541)
+		(end 119.8359 114.1541)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "PD_PPHV")
+		(uuid "3641cad8-a1e1-4660-ad24-49fe780b69b8")
+	)
+
+
+	(segment
+		(start 121.8359 114.1541)
+		(end 122.3359 114.1541)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "PD_PPHV")
+		(uuid "11f178ea-6742-483b-823a-70ae4f811946")
+	)
+
+
+	(segment
+		(start 119.4359 110.3541)
+		(end 119.8359 110.3541)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/充电与电池/BAT_P")
+		(uuid "e6f4b368-c20a-4524-9b22-18de8e84b5ad")
+	)
+
+
+	(segment
+		(start 109.76 107.08)
+		(end 109.76 106.64)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U2-DRAIN_EP)")
+		(uuid "842cfcda-aa9e-4562-8270-a804cea5e25e")
+	)
+
+	(segment
+		(start 109.76 106.64)
+		(end 110.13 106.27)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U2-DRAIN_EP)")
+		(uuid "2d19dec2-cfca-4121-b533-de6bf8a418d4")
+	)
+
 )
