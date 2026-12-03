@@ -1855,7 +1855,7 @@
 	(footprint "lcsc_reference:R0603"
 		(layer "F.Cu")
 		(uuid "1f167d04-31c9-46c5-abf7-9a64b7eb7080")
-		(at 124.315 113.225 90)
+		(at 124.12 110.03 90)
 		(property "Reference" "R16"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -12056,9 +12056,9 @@
 	(footprint "lcsc_reference:C0603"
 		(layer "F.Cu")
 		(uuid "1048c987-5176-4832-8bec-e2a69ce8646c")
-		(at 124.0059 110.105 -90)
+		(at 124.17 113.025 90)
 		(property "Reference" "C16"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "79ae5dfe-275a-4e68-90aa-9f4f51a66c35")
@@ -12070,7 +12070,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 4 90)
+			(at 0 4 270)
 			(layer "F.Fab")
 			(uuid "e298ee69-c956-4eee-aaeb-628887e56c08")
 			(effects
@@ -12081,7 +12081,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4220381a-1ddf-4352-989e-ea0b1f9638fc")
@@ -12092,7 +12092,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "010f92e3-d822-4e33-a59f-b6842591232a")
@@ -12103,7 +12103,7 @@
 			)
 		)
 		(property "Candidate_MPN" "C0603X104K050T"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "57491aef-1c62-49c1-bf9c-588fe7bbf5f2")
@@ -12115,7 +12115,7 @@
 			)
 		)
 		(property "Candidate_LCSC" "C187860"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3a4d7bcd-fc1d-4d78-96f7-06c4cb1841a5")
@@ -12132,44 +12132,14 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.28 0.71)
-			(end -1.08 0.71)
+			(start 0.28 -0.71)
+			(end 1.08 -0.71)
 			(stroke
 				(width 0.25)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "48cb3cc1-cf0f-4bdd-a594-16f9e291ad13")
-		)
-		(fp_line
-			(start 0.28 0.71)
-			(end 1.08 0.71)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "6611956f-51b9-4855-bf92-0128b454dafc")
-		)
-		(fp_line
-			(start -1.39 0.4)
-			(end -1.39 -0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "606173e8-95ea-4a17-9e4b-8e02a6ce4658")
-		)
-		(fp_line
-			(start 1.39 -0.4)
-			(end 1.39 0.4)
-			(stroke
-				(width 0.25)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "4cb68f35-76a8-4db6-a1d4-acd9481c0fd8")
+			(uuid "ddfb5a4d-5aea-46ae-b936-112ac8ceb015")
 		)
 		(fp_line
 			(start -0.28 -0.71)
@@ -12182,36 +12152,55 @@
 			(uuid "577e99e6-abcc-4d64-b81c-2309d6957464")
 		)
 		(fp_line
-			(start 0.28 -0.71)
-			(end 1.08 -0.71)
+			(start 1.39 -0.4)
+			(end 1.39 0.4)
 			(stroke
 				(width 0.25)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "ddfb5a4d-5aea-46ae-b936-112ac8ceb015")
+			(uuid "4cb68f35-76a8-4db6-a1d4-acd9481c0fd8")
 		)
-		(fp_arc
-			(start -1.08 0.71)
-			(mid -1.299203 0.619203)
-			(end -1.39 0.4)
+		(fp_line
+			(start -1.39 0.4)
+			(end -1.39 -0.4)
 			(stroke
 				(width 0.25)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "72bccc0d-b904-4d05-9def-f7fe6191d05b")
+			(uuid "606173e8-95ea-4a17-9e4b-8e02a6ce4658")
 		)
-		(fp_arc
-			(start 1.39 0.4)
-			(mid 1.299203 0.619203)
+		(fp_line
+			(start 0.28 0.71)
 			(end 1.08 0.71)
 			(stroke
 				(width 0.25)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "2061019d-be52-4d03-8aec-35218fed867e")
+			(uuid "6611956f-51b9-4855-bf92-0128b454dafc")
+		)
+		(fp_line
+			(start -0.28 0.71)
+			(end -1.08 0.71)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "48cb3cc1-cf0f-4bdd-a594-16f9e291ad13")
+		)
+		(fp_arc
+			(start 1.08 -0.71)
+			(mid 1.299203 -0.619203)
+			(end 1.39 -0.4)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7a6e0980-c615-496e-8925-a60db18a05e2")
 		)
 		(fp_arc
 			(start -1.39 -0.4)
@@ -12225,15 +12214,26 @@
 			(uuid "065873f4-ffb9-4174-9e1e-3ade78628c0c")
 		)
 		(fp_arc
-			(start 1.08 -0.71)
-			(mid 1.299203 -0.619203)
-			(end 1.39 -0.4)
+			(start 1.39 0.4)
+			(mid 1.299203 0.619203)
+			(end 1.08 0.71)
 			(stroke
 				(width 0.25)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "7a6e0980-c615-496e-8925-a60db18a05e2")
+			(uuid "2061019d-be52-4d03-8aec-35218fed867e")
+		)
+		(fp_arc
+			(start -1.08 0.71)
+			(mid -1.299203 0.619203)
+			(end -1.39 0.4)
+			(stroke
+				(width 0.25)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "72bccc0d-b904-4d05-9def-f7fe6191d05b")
 		)
 		(fp_circle
 			(center -0.8 0.4)
@@ -12258,7 +12258,7 @@
 			(uuid "ec24307c-5edc-4c2c-84ed-983d6ae17e25")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "5f2f0acb-4152-437d-bb0e-40ba94858fd4")
 			(effects
@@ -12269,7 +12269,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.7 0 270)
+			(at -0.7 0 90)
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "PD_PPHV")
@@ -12277,7 +12277,7 @@
 			(uuid "6656f55d-89ff-47a1-bdf8-0c4deb998c98")
 		)
 		(pad "2" smd rect
-			(at 0.7 0 270)
+			(at 0.7 0 90)
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -27320,43 +27320,11 @@
 		(uuid "125fc1f2-f75b-41cd-a260-514b8a5a0c66")
 	)
 
-	(segment
-		(start 124.85 105.8)
-		(end 125.1 106.05)
-		(width 0.34)
-		(layer "F.Cu")
-		(net "/Type-C 与 PD 输入/USB_3V3_AUX")
-		(uuid "cce2fc16-e865-4603-99f0-867be7c4d5b3")
-	)
-
-	(segment
-		(start 125.1 106.05)
-		(end 125.1 111.35)
-		(width 0.34)
-		(layer "F.Cu")
-		(net "/Type-C 与 PD 输入/USB_3V3_AUX")
-		(uuid "a57fafdf-181a-4545-90ef-052aa8aa901b")
-	)
-
-	(segment
-		(start 125.1 111.35)
-		(end 125.1 114.75)
-		(width 0.28)
-		(layer "F.Cu")
-		(net "/Type-C 与 PD 输入/USB_3V3_AUX")
-		(uuid "9bc36cc3-327b-4c17-8e07-8c868790e57b")
-	)
 
 
 
-	(via
-		(at 124.26 114.93)
-		(size 0.55)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/Type-C 与 PD 输入/USB_3V3_AUX")
-		(uuid "950752ec-e1d4-4a6f-99ef-9cd8fa02eb52")
-	)
+
+
 
 
 
@@ -27794,23 +27762,7 @@
 		(uuid "387ebb7a-2d16-4766-8dea-8cb4c71e18d3")
 	)
 
-	(segment
-		(start 125.1 114.75)
-		(end 124.92 114.93)
-		(width 0.34)
-		(layer "F.Cu")
-		(net "/Type-C 与 PD 输入/USB_3V3_AUX")
-		(uuid "aa608b6e-b1cc-4b4f-965a-03a8a39cf687")
-	)
 
-	(segment
-		(start 124.92 114.93)
-		(end 124.26 114.93)
-		(width 0.34)
-		(layer "F.Cu")
-		(net "/Type-C 与 PD 输入/USB_3V3_AUX")
-		(uuid "5699ced8-a529-4cda-a511-22922c86d456")
-	)
 
 	(segment
 		(start 124.26 114.93)
@@ -31836,41 +31788,9 @@
 	)
 
 
-	(segment
-		(start 122.75 112.05)
-		(end 122.95 112.05)
-		(width 0.16)
-		(layer "F.Cu")
-		(net "/充电与电池/~{CE}")
-		(uuid "2853cde5-eeaf-4d5f-b3f9-0711078da93d")
-	)
 
-	(segment
-		(start 122.95 112.05)
-		(end 123.55 112.65)
-		(width 0.16)
-		(layer "F.Cu")
-		(net "/充电与电池/~{CE}")
-		(uuid "02aa1e24-3c93-4d8c-9704-14ce468dfba6")
-	)
 
-	(segment
-		(start 123.55 112.65)
-		(end 123.55 113.25)
-		(width 0.16)
-		(layer "F.Cu")
-		(net "/充电与电池/~{CE}")
-		(uuid "a3745dbb-d840-445b-a578-f4878c07aaa1")
-	)
 
-	(segment
-		(start 123.55 113.25)
-		(end 123.95 113.65)
-		(width 0.16)
-		(layer "F.Cu")
-		(net "/充电与电池/~{CE}")
-		(uuid "62b3c437-eef6-4d97-bdbf-f46c2f46dbbf")
-	)
 
 
 	(segment
@@ -32595,14 +32515,6 @@
 		(uuid "89de51d4-09d9-439c-a9d6-d55e92b365e1")
 	)
 
-	(segment
-		(start 121.45 110.9)
-		(end 123.3 110.9)
-		(width 0.2)
-		(layer "In2.Cu")
-		(net "Net-(U1-BATP)")
-		(uuid "0c780d90-d8e3-480b-8fd1-f90f44c3c600")
-	)
 
 
 
@@ -33158,32 +33070,8 @@
 	)
 
 
-	(segment
-		(start 123.3 110.9)
-		(end 129.3 116.9)
-		(width 0.2)
-		(layer "In2.Cu")
-		(net "Net-(U1-BATP)")
-		(uuid "bc04cf09-63cf-4ad0-91ec-fffc3c86deef")
-	)
 
-	(segment
-		(start 129.3 116.9)
-		(end 129.8 116.9)
-		(width 0.2)
-		(layer "In2.Cu")
-		(net "Net-(U1-BATP)")
-		(uuid "7f0fcad5-ef67-4045-a790-252c286a9ca5")
-	)
 
-	(segment
-		(start 129.8 116.9)
-		(end 130.1 116.6)
-		(width 0.2)
-		(layer "In2.Cu")
-		(net "Net-(U1-BATP)")
-		(uuid "231ca7a8-b53d-4bef-a0d7-1f2cc16c21cb")
-	)
 
 	(via
 		(at 130.1 116.6)
@@ -33640,6 +33528,182 @@
 		(layer "F.Cu")
 		(net "CHG_INT_N")
 		(uuid "4170d77a-f32a-41de-b2b7-cc2dd44321de")
+	)
+
+
+	(segment
+		(start 121.45 110.9)
+		(end 123.65 110.9)
+		(width 0.2)
+		(layer "In2.Cu")
+		(net "Net-(U1-BATP)")
+		(uuid "0e913408-2bd0-4ae4-a4ed-e13d4d615f9e")
+	)
+
+	(segment
+		(start 123.65 110.9)
+		(end 125.7 112.95)
+		(width 0.2)
+		(layer "In2.Cu")
+		(net "Net-(U1-BATP)")
+		(uuid "5593ccb2-b551-4b67-ae7b-d9c127d71905")
+	)
+
+	(segment
+		(start 125.7 112.95)
+		(end 125.7 113.3)
+		(width 0.2)
+		(layer "In2.Cu")
+		(net "Net-(U1-BATP)")
+		(uuid "ed8fac00-13c2-436b-ac85-26bf98022301")
+	)
+
+	(segment
+		(start 125.7 113.3)
+		(end 129.3 116.9)
+		(width 0.2)
+		(layer "In2.Cu")
+		(net "Net-(U1-BATP)")
+		(uuid "e5f8eb38-7c96-45bf-ac5e-1d3ef4ac97ea")
+	)
+
+	(segment
+		(start 129.3 116.9)
+		(end 129.8 116.9)
+		(width 0.2)
+		(layer "In2.Cu")
+		(net "Net-(U1-BATP)")
+		(uuid "84494071-fe13-49e6-b669-f2e04fe400ae")
+	)
+
+	(segment
+		(start 129.8 116.9)
+		(end 130.1 116.6)
+		(width 0.2)
+		(layer "In2.Cu")
+		(net "Net-(U1-BATP)")
+		(uuid "e5fa363b-84a4-43d0-8e1b-8c3a4eb6f0be")
+	)
+
+
+	(segment
+		(start 122.72 112.0541)
+		(end 123.0759 112.0541)
+		(width 0.16)
+		(layer "F.Cu")
+		(net "/充电与电池/~{CE}")
+		(uuid "90414c22-95c8-4a6a-a7e1-c1a2a5caad31")
+	)
+
+	(segment
+		(start 123.0759 112.0541)
+		(end 124.12 111.01)
+		(width 0.16)
+		(layer "F.Cu")
+		(net "/充电与电池/~{CE}")
+		(uuid "1d0ec46e-3b04-4944-b886-9fc083725386")
+	)
+
+	(segment
+		(start 124.12 111.01)
+		(end 124.12 110.78)
+		(width 0.16)
+		(layer "F.Cu")
+		(net "/充电与电池/~{CE}")
+		(uuid "1f8b834a-a833-442e-aeed-b756b7e1899b")
+	)
+
+
+	(segment
+		(start 122.6 113.7)
+		(end 122.98 113.7)
+		(width 0.23)
+		(layer "F.Cu")
+		(net "PD_PPHV")
+		(uuid "45f29a07-d061-415b-a600-d99061f0677a")
+	)
+
+	(segment
+		(start 122.98 113.7)
+		(end 123.61 113.7)
+		(width 0.36)
+		(layer "F.Cu")
+		(net "PD_PPHV")
+		(uuid "b42032fe-af4c-43e0-b745-f8139e0bf9d9")
+	)
+
+	(segment
+		(start 123.61 113.7)
+		(end 123.88 113.7)
+		(width 0.51)
+		(layer "F.Cu")
+		(net "PD_PPHV")
+		(uuid "ca5b272f-0f76-4512-a200-3a11eae4c33d")
+	)
+
+	(segment
+		(start 124.57 113.995)
+		(end 125.95 113.995)
+		(width 0.75)
+		(layer "F.Cu")
+		(net "PD_PPHV")
+		(uuid "897f44c1-1e7e-4551-b027-da0a8896e8e4")
+	)
+
+
+	(segment
+		(start 124.85 105.8)
+		(end 125.1 106.05)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_3V3_AUX")
+		(uuid "bf03abca-d8e2-47d3-8296-8cdcf8d425bd")
+	)
+
+	(segment
+		(start 125.1 106.05)
+		(end 125.1 112.9)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_3V3_AUX")
+		(uuid "e569e5f3-24e7-4f96-91b1-648619fb27a5")
+	)
+
+	(segment
+		(start 125.1 112.9)
+		(end 124.98 113.02)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/Type-C 与 PD 输入/USB_3V3_AUX")
+		(uuid "395b3fc3-35d2-4f41-a732-ef355ce083c3")
+	)
+
+	(via
+		(at 124.98 113.02)
+		(size 0.5)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_3V3_AUX")
+		(uuid "4533e7d1-4645-4ddf-a08e-04b3eb48aacc")
+	)
+
+
+	(segment
+		(start 124.98 113.02)
+		(end 124.98 114.21)
+		(width 0.32)
+		(layer "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_3V3_AUX")
+		(uuid "ed457594-04db-45d4-9a94-262816340392")
+	)
+
+	(segment
+		(start 124.98 114.21)
+		(end 124.26 114.93)
+		(width 0.32)
+		(layer "B.Cu")
+		(net "/Type-C 与 PD 输入/USB_3V3_AUX")
+		(uuid "1f8e8b13-34b9-4ef4-b8a1-a9568d76123e")
 	)
 
 )
