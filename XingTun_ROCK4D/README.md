@@ -144,7 +144,7 @@ python3 tools/coach.py
 ## Git 工作流
 
 修改前运行 `git status`；按电路功能拆分提交，提交前检查 `git diff`。
-使用 `git switch -c design/<主题>` 建立设计分支。发布制造版本前创建明确版本标签。
+设计变更默认直接提交到 `main`。发布制造版本前创建明确版本标签。
 
 ## GitHub
 
