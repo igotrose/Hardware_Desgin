@@ -2794,7 +2794,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 83.82 58.928 90)
 			(hide yes)
 			(show_name no)
@@ -2805,7 +2805,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25897.html"
 			(at 83.82 57.15 0)
 			(hide yes)
 			(show_name no)
