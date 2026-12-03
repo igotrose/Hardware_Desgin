@@ -8729,7 +8729,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc_reference:C0603"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 248.92 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -8740,7 +8740,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C77020.html"
 			(at 248.92 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8762,7 +8762,7 @@
 				)
 			)
 		)
-		(property "Candidate_MPN" "C0603X104K050T"
+		(property "Candidate_MPN" "GRM155R71H104KE14D"
 			(at 248.92 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8773,7 +8773,7 @@
 				)
 			)
 		)
-		(property "Candidate_LCSC" "C187860"
+		(property "Candidate_LCSC" "C77020"
 			(at 248.92 83.82 0)
 			(hide yes)
 			(show_name no)
