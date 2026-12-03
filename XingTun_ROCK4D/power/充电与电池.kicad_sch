@@ -6338,7 +6338,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "lcsc_reference:R0603"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 81.28 158.75 90)
 			(hide yes)
 			(show_name no)
@@ -6349,7 +6349,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810111814_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741.pdf"
 			(at 80.01 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -6371,7 +6371,7 @@
 				)
 			)
 		)
-		(property "Candidate_MPN" "RC0603FR-07100RL"
+		(property "Candidate_MPN" "0402WGF1003TCE"
 			(at 80.01 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -6382,7 +6382,7 @@
 				)
 			)
 		)
-		(property "Candidate_LCSC" "C105588"
+		(property "Candidate_LCSC" "C25741"
 			(at 80.01 158.75 0)
 			(hide yes)
 			(show_name no)
