@@ -10253,7 +10253,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc_reference:C1206"
+		(property "Footprint" "power_audit_fixed:C_Samsung_CL31_Reflow_1.80mm_Gap"
 			(at 62.23 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -10822,7 +10822,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "lcsc_reference:C1206"
+		(property "Footprint" "power_audit_fixed:C_TDK_C1608_Reflow_0.80mm_Gap"
 			(at 163.83 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -10833,7 +10833,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X5R1A106K080AC"
 			(at 165.1 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -10855,7 +10855,7 @@
 				)
 			)
 		)
-		(property "Candidate_MPN" "CL31B106KAHNNNE"
+		(property "Candidate_MPN" "C1608X5R1A106K080AC"
 			(at 165.1 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -10866,7 +10866,7 @@
 				)
 			)
 		)
-		(property "Candidate_LCSC" "C14860"
+		(property "Candidate_LCSC" "C2167467"
 			(at 165.1 149.86 0)
 			(hide yes)
 			(show_name no)
