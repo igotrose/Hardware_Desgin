@@ -1,8 +1,8 @@
 # ESP32-C6 双层板 Layout 练习
 
-[下载完整练习包（KiCad 工程和中文 PDF）](tutorial/ESP32-C6-Layout-Practice.zip)
+**继续练习**。用 KiCad 10 打开[仓库中的完整工程](tutorial/ESP32-C6-Layout-Practice/ESP32-C6-DevKit-Lipo_Rev_B.kicad_pro)。同目录有[学习手册](tutorial/ESP32-C6-Layout-Practice/学习手册.pdf)、原理图、PCB、项目库和 3D 模型。当前 PCB 已画板框并导入 76 个封装，摆位仍在调整，布线待完成。练习时保存到这个目录即可随 Git 同步。
 
-将整个 ZIP 解压到一个新目录，打开唯一的 `ESP32-C6-DevKit-Lipo_Rev_B.kicad_pro`，照同目录《学习手册.pdf》第 2 页操作。在工程管理器中打开原理图和 PCB，按 F8 执行「从原理图更新 PCB」，把封装放到画布空处并保存。往后一直在这份板上练习。
+**从空板开始**。[下载空板练习包](tutorial/ESP32-C6-Layout-Practice.zip)，解压到新目录，按包内手册第 2 页从原理图更新 PCB，再绘制板框。
 
 板卡选用 Olimex ESP32-C6-DevKit-Lipo Rev.B（板图日期 2025-10-17）。U1 为乐鑫 ESP32-C6-MINI-1-N4 模组。载板是 1.6 mm 双层板，板框为 25.40 × 44.45 mm。当前状态为学习参考，制造审核待完成。
 
@@ -14,10 +14,6 @@
 | 13–16 | 建立地铜，检查回流、丝印、ERC、DRC 和一致性，预览 Gerber 与钻孔 |
 | 17–23 | 查全板网络与端点，对照正反面实际走线和器件位号 |
 | A1–A6 | 逐组了解器件怎么摆、为什么靠近相应焊盘，并查 76 个封装的坐标、面别和角度 |
-
-## 器件摆位练习进度
-
-当前留有一份[摆位练习 PCB](tutorial/placement/ESP32-C6-DevKit-Lipo_Rev_B.kicad_pcb)，包含板框和 76 个已导入的封装，布线待完成。若要接着练习，另解压一份练习包，把此 PCB 放到新解压目录并替换同名空板，再用其中的 `.kicad_pro` 打开工程。放在同目录的库和模型可继续使用。
 
 ## 维护与验证
 
