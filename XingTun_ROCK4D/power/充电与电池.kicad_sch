@@ -3858,7 +3858,7 @@
 				)
 			)
 		)
-		(property "Footprint" "lcsc_reference:C0603"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 151.13 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3869,7 +3869,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C272875.html"
 			(at 154.94 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3891,7 +3891,7 @@
 				)
 			)
 		)
-		(property "Candidate_MPN" "CC0603KRX7R9BB473"
+		(property "Candidate_MPN" "CC0402KRX7R9BB473"
 			(at 154.94 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3902,7 +3902,7 @@
 				)
 			)
 		)
-		(property "Candidate_LCSC" "C107093"
+		(property "Candidate_LCSC" "C272875"
 			(at 154.94 93.98 0)
 			(hide yes)
 			(show_name no)
