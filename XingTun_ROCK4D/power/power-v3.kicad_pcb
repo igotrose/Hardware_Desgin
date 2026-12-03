@@ -15966,10 +15966,10 @@
 			)
 		)
 	)
-	(footprint "lcsc_reference:R0603"
+	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "6da2d60e-3e39-4061-adac-57c0579d7085")
-		(at 131.505 103.796176)
+		(at 134.4 112)
 		(property "Reference" "R15"
 			(at 0 0 90)
 			(layer "B.SilkS")
@@ -15995,7 +15995,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810111814_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -16019,7 +16019,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Candidate_MPN" "RC0603FR-07100RL"
+		(property "Candidate_MPN" "0402WGF1003TCE"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -16032,7 +16032,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Candidate_LCSC" "C105588"
+		(property "Candidate_LCSC" "C25741"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -16051,117 +16051,79 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.39 -0.66)
-			(end -1.39 0.66)
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
 			(stroke
-				(width 0.15)
+				(width 0.12)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "28c15fd6-1701-45c3-8dbf-1bb134485ac2")
+			(uuid "64c20ddf-46e3-49c7-b024-8bfa4a80048e")
 		)
 		(fp_line
-			(start -1.39 0.66)
-			(end -0.43 0.66)
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
 			(stroke
-				(width 0.15)
+				(width 0.12)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "f138bd70-68a0-42e9-b589-fa388a4bfd5f")
-		)
-		(fp_line
-			(start -0.43 -0.66)
-			(end -1.39 -0.66)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "1ad5184f-1c06-4cde-a9ae-1208efaf6285")
-		)
-		(fp_line
-			(start 0.43 -0.66)
-			(end 1.39 -0.66)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "7de75c6e-c583-448f-951b-d0a421cbf7f4")
-		)
-		(fp_line
-			(start 1.39 -0.66)
-			(end 1.39 0.66)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "144b3ebe-fa51-4c99-8d3d-de374c004bf5")
-		)
-		(fp_line
-			(start 1.39 0.66)
-			(end 0.43 0.66)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e464b0bf-a43e-45ab-9ab5-d094aa7df299")
-		)
-		(fp_circle
-			(center -0.8 -0.4)
-			(end -0.77 -0.4)
-			(stroke
-				(width 0.06)
-				(type solid)
-			)
-			(fill no)
-			(layer "B.SilkS")
-			(uuid "46bdb006-5e0f-4d34-aeba-2538b6640bfa")
+			(uuid "f78edfd9-a840-4863-ab1d-db79e91620ba")
 		)
 		(fp_rect
-			(start -1.45 0.7)
-			(end 1.45 -0.7)
+			(start -0.93 0.47)
+			(end 0.93 -0.47)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(fill no)
 			(layer "B.CrtYd")
-			(uuid "fe9a3b58-d10e-4420-8391-09507b0a7a10")
+			(uuid "9487e3d4-e944-4e4f-afd2-2f1c058e0335")
+		)
+		(fp_rect
+			(start -0.525 0.27)
+			(end 0.525 -0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "3e806171-ae15-48fe-97a9-f83a695e02ef")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
 			(layer "B.Fab")
-			(uuid "1abc7698-b5a3-4f9e-aaee-a7c3e38ab82c")
+			(uuid "8c5583b2-43f2-4147-8e49-98df9811986d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.26 0.26)
+					(thickness 0.04)
 				)
 				(justify mirror)
 			)
 		)
-		(pad "1" smd rect
-			(at -0.75 0)
-			(size 0.806 0.864)
+		(pad "1" smd roundrect
+			(at -0.51 0)
+			(size 0.54 0.64)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net "CHG_ALLOW")
 			(pintype "passive")
 			(uuid "cd04a7aa-9300-44e9-b60a-f1fab6172305")
 		)
-		(pad "2" smd rect
-			(at 0.75 0)
-			(size 0.806 0.864)
+		(pad "2" smd roundrect
+			(at 0.51 0)
+			(size 0.54 0.64)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net "GND")
 			(pintype "passive")
 			(uuid "bd188d3a-d7e9-4062-aa7a-b0b5920f62e9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16169,7 +16131,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 270)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -31149,68 +31111,12 @@
 
 
 
-	(segment
-		(start 131.1 104.15)
-		(end 131.7 104.75)
-		(width 0.16)
-		(layer "B.Cu")
-		(net "CHG_ALLOW")
-		(uuid "d7c378ed-19db-4259-a885-b8d0136771cd")
-	)
 
-	(segment
-		(start 131.7 104.75)
-		(end 133.15 104.75)
-		(width 0.16)
-		(layer "B.Cu")
-		(net "CHG_ALLOW")
-		(uuid "3b0ecde2-401b-45de-afee-aa6a780eb678")
-	)
 
-	(via
-		(at 133.15 104.75)
-		(size 0.5)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "CHG_ALLOW")
-		(uuid "49ab43d0-2415-4069-8d3b-046517a13696")
-	)
 
-	(segment
-		(start 133.15 104.75)
-		(end 133.15 110.8)
-		(width 0.16)
-		(layer "In2.Cu")
-		(net "CHG_ALLOW")
-		(uuid "5f6b421b-5407-40c0-aeb3-36263adc2fda")
-	)
 
-	(segment
-		(start 133.15 110.8)
-		(end 133.65 111.3)
-		(width 0.16)
-		(layer "In2.Cu")
-		(net "CHG_ALLOW")
-		(uuid "b981d7eb-3e6b-491d-9e58-344143cc74d1")
-	)
 
-	(via
-		(at 133.65 111.3)
-		(size 0.5)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "CHG_ALLOW")
-		(uuid "b622a29e-4f7e-4f8a-a891-096310f0ad31")
-	)
 
-	(segment
-		(start 133.65 111.3)
-		(end 133.65 110.95)
-		(width 0.16)
-		(layer "B.Cu")
-		(net "CHG_ALLOW")
-		(uuid "722b53d0-892f-4b0a-bc66-22064a13d0cf")
-	)
 
 
 	(segment
@@ -32075,7 +31981,7 @@
 		(start 133.1 111.85)
 		(end 135.15 111.85)
 		(width 0.14)
-		(layer "B.Cu")
+		(layer "In2.Cu")
 		(net "PD_I2C_SDA")
 		(uuid "6cfca14e-ee75-4988-944e-2a437c1b9697")
 	)
@@ -32084,7 +31990,7 @@
 		(start 135.15 111.85)
 		(end 136.3 110.7)
 		(width 0.14)
-		(layer "B.Cu")
+		(layer "In2.Cu")
 		(net "PD_I2C_SDA")
 		(uuid "913d7d2a-f40e-4355-958a-3f206d8d4e08")
 	)
@@ -34147,6 +34053,16 @@
 		(layer "F.Cu")
 		(net "PD_PPHV")
 		(uuid "b717ca26-9b9b-4be5-9830-45398e37bf79")
+	)
+
+
+	(segment
+		(start 133.89 110.7)
+		(end 133.89 112.0)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "CHG_ALLOW")
+		(uuid "fb8ccbc4-d93a-41a2-908f-4dac47491925")
 	)
 
 )
