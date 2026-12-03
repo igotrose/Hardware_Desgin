@@ -64,19 +64,19 @@ U6 欠压分压器 R25/R26 为 80.6 kΩ / 10 kΩ，过压分压器 R27/R28 为 2
 
 范围计入 TI 的芯片门限及输入漏电，电阻按初始 ±0.1%、温度系数 ±25 ppm/K、相对 25 °C 的温差最多 100 °C 计算。过压门限下界约 12.068 V。紧凑板 U5 的静态上界估算为 11.958 V，两级之间约有 109 mV 的静态余量。舵机动作时的输出纹波、过冲及回生响应仍待验证。[TI 门限，第 6.5 节](https://www.ti.com/lit/ds/symlink/tps25947.pdf#page=9) · [松下 R25](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB8062X) · [松下 R26](https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/36034/model/44240) · [松下 R27](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB2152X) · [松下 R28](https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2AEB2321X)
 
-紧凑板 U5 的反馈上臂 R21 为 100 kΩ，下臂 R22 为 11.4 kΩ，分别采用 Vishay TNPW0402100KBEED、TNPW040211K4BEED（0402、±0.1%、±25 ppm/K）作为候选。R20.1 负载侧单独引线给 R21，取样点位于 U6 输入之前。两只电阻放在 U5 反馈脚旁的顶层，分压中点至 U5.14 的平面走线长 1.34 mm，经过一个过孔。此网络的铜与两级转换器开关节点的最近投影净距为 0.81 mm。R7、R14 和 C4 的位置相应调整，C4 的充电级自举线待接。[TI 反馈取样，第 17–18 页](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=17) · [Vishay 电阻规格](https://www.vishay.com/docs/28758/tnpw_e3.pdf)
+紧凑板 U5 的反馈上臂 R21 为 100 kΩ，下臂 R22 为 11.4 kΩ，分别采用 Vishay TNPW0402100KBEED、TNPW040211K4BEED（0402、±0.1%、±25 ppm/K）作为候选。R20.1 负载侧单独引线给 R21，取样点位于 U6 输入之前。两只电阻放在 U5 反馈脚旁的顶层，U5.14 经一个过孔接回分压中点。反馈中点的平面走线总长 2.12 mm，与两级转换器开关节点的最近投影净距为 1.09 mm。R7、R14 和 C4 的位置相应调整，C4 的充电级自举线待接。[TI 反馈取样，第 17–18 页](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=17) · [Vishay 电阻规格](https://www.vishay.com/docs/28758/tnpw_e3.pdf)
 
 U5 在 R20 负载侧的标称值为 11.726 V。估算采用 FB 基准 1.188–1.212 V、反馈漏电按 ±0.1 µA、两只电阻各自的公差和温漂，并按同上 100 °C 温差计算。另把 CDC 悬空、采样压差 50 mV 时的 0–0.3 µA FB 下拉电流保守叠加，算得 11.526–11.958 V。此范围用于比较两个芯片的静态门限。舵机插座电压还受 U6 导通压降、线束与负载瞬变影响。微雪 ST3215 的 12 V 款工作范围为 6–12.6 V，实装舵机后缀仍待核对。[TI 电气参数，第 6–7 页](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=6) · [微雪 ST3215 型号及规格](https://docs.waveshare.com/ST3215_Servo)
 
-U5 的 VCC（18 脚）经 1.98 mm 底层走线接 C36。C36 候选为 TDK C2012X7S1A226M125AC（22 µF、10 V、X7S），与 C50、C52 共用 TDK 0805 回流焊封装。R22 的地端接 AGND（17 脚），经 C36.2 旁横排的三个 Ø0.30 mm 钻孔连接 PGND（9 脚）。独立副本中扣除 C36.2 铜后，R22 和 AGND 仍互通，两者到 PGND 的铜路均断开。三个过孔分别单独保留时均可接回 PGND。C36 在 5.2 V 偏压、温度及初始容差下的最低有效容量仍需核对，TI 要求大于 4.7 µF。R19、C38 的补偿参数及闭环响应待审核。U5 封装尚无 3D 模型。[TI 去耦及接地布局](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=29) · [TDK C36 规格](https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1A226M125AC)
+U5 的 VCC（18 脚）经 2.56 mm 底层走线接 C36。C36 候选为 TDK C2012X7S1A226M125AC（22 µF、10 V、X7S），与 C50、C52 共用 TDK 0805 回流焊封装。R22 的地端接 AGND（17 脚），经 C36.2 旁横排的三个 Ø0.30 mm 钻孔连接 PGND（9 脚）。独立副本中扣除 C36.2 铜后，R22 和 AGND 仍互通，两者到 PGND 的铜路均断开。三个过孔分别单独保留时均可接回 PGND。C36 在 5.2 V 偏压、温度及初始容差下的最低有效容量仍需核对，TI 要求大于 4.7 µF。R19、C38 的补偿参数及闭环响应待审核。U5 封装尚无 3D 模型。[TI 去耦及接地布局](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=29) · [TDK C36 规格](https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1A226M125AC)
 
 U5 外环补偿试配 R19 = 6.8 kΩ、C38 = 18 nF，均为 0402。按 TI 第 8.2.2.7 节公式 22、24–26，取输入 9 V、输出 11.726 V / 3 A、理想升压占空比和 60 µF 假设有效输出电容，交越频率估算约 4.9 kHz，补偿电容计算值为 17.2 nF。电感取上偏差 5.64 µH 时，右半平面零点的五分之一约 13 kHz。有效电容改取 40 / 100 µF 时，交越频率估算分别为 7.3 / 2.9 kHz。实际负载、有效电容和等效串联电阻待核，后者还决定是否需要并联高频补偿电容。接入拓展板后的升降压工况、相位裕度及负载阶跃响应待验证。[TI 环路设计公式](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=26)
 
-本轮分段布线将 U5.15 在底层接到 R19.1，将 C38.2 在顶层接回 R22 的模拟地。R19.2 至 C38.1 保留飞线，需一起复核充电电感 L1 下方的开关节点投影，再确定两件的最终相对位置。独立副本复核了模拟地经 C36.2 汇入功率地的路径，并确认 C39 出线调整后，输出主路仍依次经过 C45 和 C39 的电源焊盘。
+R19、C38 现并排放在顶层。U5.15 至 R19.1 的走线长 1.99 mm，经过一个过孔。R19.2 与 C38.1 对齐，以 1.035 mm 顶层直线连接。C38.2 和 R22.2 接回 U5 的模拟地。独立副本扣除 C36.2 的焊盘铜后，两者仍连接 U5.17，到 U5.9 的铜路均断开。补偿输入和两件之间的铜与两级转换器开关节点的最近投影净距分别为 0.85 mm、1.17 mm。输出主路仍经过 C45 和 C39 的电源焊盘。
 
 JOUT1 沿板宽向内移动 0.42 mm，C52 向板边移动 0.54 mm，R4、R7 同步移位。C52 的地端通过两个并联过孔在顶层接回 JOUT1.2。已重新验证 C50、C52 的电源焊盘直通、U6 两个功率焊盘的并联路径，以及 C52 到 JOUT1.1 的三个换层过孔。端子引脚和焊锡所需的装配空间仍待实物核对。
 
-充电电感 L1 的候选料改为较小的 Coilcraft XAL5030-102MEC（1 µH、±20%）。U1 的 SW1、SW2 到 L1 各走 2.06 mm 顶层铜，电感端线宽 1.00 mm，两路均无过孔。按两面铜的投影核对，充电开关节点至背面采样线和采样焊盘的最近距离为 0.24 mm。开关噪声和电感温升待验证。BQ25798 在 1.5 MHz 时推荐 1 µH，在 750 kHz 时推荐 2.2 µH，充电配置需与装配电感对应。[TI 充电级电感选择](https://www.ti.com/lit/ds/symlink/bq25798.pdf#page=133) · [Coilcraft XAL5030-102 规格](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal50xx/xal5030-102/)
+充电电感 L1 的候选料改为较小的 Coilcraft XAL5030-102MEC（1 µH、±20%）。L1 向 USB-C 端移动 0.54 mm，C36 同向移动 0.58 mm。U1 的 SW1、SW2 到 L1 分别走 1.87 mm、2.45 mm 顶层铜，电感端线宽 1.00 mm，两路均无过孔。按两面铜的投影核对，充电开关节点至背面采样线和采样焊盘的最近距离为 0.24 mm。开关噪声和电感温升待验证。BQ25798 在 1.5 MHz 时推荐 1 µH，在 750 kHz 时推荐 2.2 µH，充电配置需与装配电感对应。[TI 充电级电感选择](https://www.ti.com/lit/ds/symlink/bq25798.pdf#page=133) · [Coilcraft XAL5030-102 规格](https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal50xx/xal5030-102/)
 
 两只 100 nF 电容的地端经 U5 旁的一枚 Ø0.30 mm 钻孔过孔接回 PGND。C39、C47 的地端另外从底层功率地引出两个并联过孔回顶层。为给这条回流留出空间，L2 沿板长方向移动 1.46 mm。C26 位于 C25 的背面，两只 PD 输入电容的正端和地端各经三个并联过孔连接，两只电容并接在 PD_PPHV 与 GND 之间。C15、C18、C37 和 R21 已移位。走线连接检查覆盖上版全部已接焊盘，并确认新增过孔均在贴片焊盘铜之外。电感装配高度、有效电容量、铜厚、回路阻抗以及 12 V / 3 A 工况下的温升仍待核。[TI 功率级布局说明](https://www.ti.com/lit/ds/symlink/tps552892.pdf#page=29)
 
@@ -86,7 +86,7 @@ TVS2200（D1）位于 USB-C 触点排背面。两组 VBUS 触点在通往 C29 �
 
 为让 D1 贴近插座，调整了 C30、C31、TP3、R24 的位置，以及周围的 C4、C9、C27 和 R5。C27 的接地端转向左侧回流。所有器件仍在原板框内，安装孔区域继续禁布铜。
 
-KiCad 10.0.8 独立副本中，原理图 ERC 为 0 错误、11 项警告。PCB 有 504 段直线、5 段圆弧和 69 个过孔，134 项未连接，原理图一致性差异、封装庭院冲突和铜到板边违规均为 0。33 项错误全部位于封装内部。U2 有 17 项铜间距和 8 项钻径错误，U5 有 4 项铜间距错误，J2 有 4 项孔铜间距错误。另有 8 项丝印间距警告。紧凑版的充电、12 V 输出和整板制造审核尚待完成。
+KiCad 10.0.8 独立副本中，原理图 ERC 为 0 错误、11 项警告。PCB 有 512 段直线、5 段圆弧和 70 个过孔，133 项未连接，原理图一致性差异、封装庭院冲突和铜到板边违规均为 0。33 项错误全部位于封装内部。U2 有 17 项铜间距和 8 项钻径错误，U5 有 4 项铜间距错误，J2 有 4 项孔铜间距错误。另有 8 项丝印间距警告。紧凑版的充电、12 V 输出和整板制造审核尚待完成。
 
 ## 拓展板走线审阅
 
