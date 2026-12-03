@@ -33862,41 +33862,9 @@
 
 
 
-	(segment
-		(start 124.35 104.6)
-		(end 127.45 104.6)
-		(width 0.14)
-		(layer "In2.Cu")
-		(net "PD_I2C_SDA")
-		(uuid "97b6f88c-716a-4855-93a0-f5d2e11a0f87")
-	)
 
-	(segment
-		(start 127.45 104.6)
-		(end 128.2 103.85)
-		(width 0.14)
-		(layer "In2.Cu")
-		(net "PD_I2C_SDA")
-		(uuid "9b234501-2314-4864-aa22-8487904b3a04")
-	)
 
-	(segment
-		(start 128.2 103.85)
-		(end 128.2 103.75)
-		(width 0.14)
-		(layer "In2.Cu")
-		(net "PD_I2C_SDA")
-		(uuid "7d8d38be-abf8-41fb-9143-c3cf9a12fc6b")
-	)
 
-	(segment
-		(start 128.2 103.75)
-		(end 129.95 102.0)
-		(width 0.14)
-		(layer "In2.Cu")
-		(net "PD_I2C_SDA")
-		(uuid "c522e4fc-e562-4e3d-b5fe-bca63a475929")
-	)
 
 
 	(segment
@@ -33908,50 +33876,10 @@
 		(uuid "687662bd-cf3d-42ef-a5b0-19e95d29f7b7")
 	)
 
-	(segment
-		(start 126.7 111.4)
-		(end 127.6 111.4)
-		(width 0.14)
-		(layer "F.Cu")
-		(net "Net-(U4-A0)")
-		(uuid "c54799b9-8843-4985-844e-c3b7838b19dc")
-	)
 
-	(segment
-		(start 127.6 111.4)
-		(end 127.75 111.55)
-		(width 0.14)
-		(layer "F.Cu")
-		(net "Net-(U4-A0)")
-		(uuid "e8188d89-e1be-4bd8-973f-5e86d3cc7315")
-	)
 
-	(segment
-		(start 127.75 111.55)
-		(end 127.75 111.6)
-		(width 0.14)
-		(layer "F.Cu")
-		(net "Net-(U4-A0)")
-		(uuid "401a8fa3-69c1-4645-9223-fcb0d0b624bc")
-	)
 
-	(segment
-		(start 127.75 111.6)
-		(end 127.95 111.8)
-		(width 0.14)
-		(layer "F.Cu")
-		(net "Net-(U4-A0)")
-		(uuid "dd739dde-9824-483f-bd9d-d67ddcea9056")
-	)
 
-	(segment
-		(start 127.95 111.8)
-		(end 130.1 111.8)
-		(width 0.14)
-		(layer "F.Cu")
-		(net "Net-(U4-A0)")
-		(uuid "bd27dd05-5d40-44d1-adb8-7fb1f5d0a72a")
-	)
 
 	(segment
 		(start 130.1 111.8)
@@ -34081,50 +34009,10 @@
 		(uuid "80ef532c-55a5-4c21-83de-3dc5fa9042ee")
 	)
 
-	(segment
-		(start 122.95 108.65)
-		(end 122.95 107.6)
-		(width 0.14)
-		(layer "In2.Cu")
-		(net "PD_I2C_SDA")
-		(uuid "8a59220d-9338-4860-9436-2be0ff20eaf9")
-	)
 
-	(segment
-		(start 122.95 107.6)
-		(end 123.0 107.55)
-		(width 0.14)
-		(layer "In2.Cu")
-		(net "PD_I2C_SDA")
-		(uuid "3f829d2a-d229-4f91-8fe2-b48aaf9c4518")
-	)
 
-	(segment
-		(start 123.0 107.55)
-		(end 123.0 107.2)
-		(width 0.14)
-		(layer "In2.Cu")
-		(net "PD_I2C_SDA")
-		(uuid "541ec2fb-8bb1-4331-a14c-cf1849432ac7")
-	)
 
-	(segment
-		(start 123.0 107.2)
-		(end 123.045 107.155)
-		(width 0.14)
-		(layer "In2.Cu")
-		(net "PD_I2C_SDA")
-		(uuid "9d0ddaf7-ea5e-40e9-80ba-638a8e9da5c0")
-	)
 
-	(segment
-		(start 123.045 107.155)
-		(end 123.045 105.905)
-		(width 0.14)
-		(layer "In2.Cu")
-		(net "PD_I2C_SDA")
-		(uuid "7118d71a-2c79-495e-a1ed-da2d73edbfdf")
-	)
 
 	(segment
 		(start 123.045 105.905)
@@ -34133,6 +34021,81 @@
 		(layer "In2.Cu")
 		(net "PD_I2C_SDA")
 		(uuid "49f2e00d-ac35-46be-9e76-5f14c64f7790")
+	)
+
+
+	(segment
+		(start 126.7 111.4)
+		(end 127.6 111.4)
+		(width 0.14)
+		(layer "F.Cu")
+		(net "Net-(U4-A0)")
+		(uuid "6648796d-39f9-4b10-a978-314cdf1436c7")
+	)
+
+	(segment
+		(start 127.6 111.4)
+		(end 128.0 111.8)
+		(width 0.14)
+		(layer "F.Cu")
+		(net "Net-(U4-A0)")
+		(uuid "665280ff-e0f5-4f3e-8e52-18ff4fe77397")
+	)
+
+	(segment
+		(start 128.0 111.8)
+		(end 130.1 111.8)
+		(width 0.14)
+		(layer "F.Cu")
+		(net "Net-(U4-A0)")
+		(uuid "0c4ef00d-9912-4700-a041-61deae383b74")
+	)
+
+
+	(segment
+		(start 122.95 108.65)
+		(end 122.95 107.4)
+		(width 0.14)
+		(layer "In2.Cu")
+		(net "PD_I2C_SDA")
+		(uuid "cb884001-8406-450e-b815-f15e998b7cfb")
+	)
+
+	(segment
+		(start 122.95 107.4)
+		(end 123.045 107.305)
+		(width 0.14)
+		(layer "In2.Cu")
+		(net "PD_I2C_SDA")
+		(uuid "ea788f63-56ba-4ed5-9de5-85d1422675d5")
+	)
+
+	(segment
+		(start 123.045 107.305)
+		(end 123.045 105.905)
+		(width 0.14)
+		(layer "In2.Cu")
+		(net "PD_I2C_SDA")
+		(uuid "ee7da4b0-4b7f-4711-a792-c9be89c096ff")
+	)
+
+
+	(segment
+		(start 124.35 104.6)
+		(end 127.4 104.6)
+		(width 0.14)
+		(layer "In2.Cu")
+		(net "PD_I2C_SDA")
+		(uuid "38dc4175-da02-4bba-82d0-feacb5e1bad1")
+	)
+
+	(segment
+		(start 127.4 104.6)
+		(end 130.0 102.0)
+		(width 0.14)
+		(layer "In2.Cu")
+		(net "PD_I2C_SDA")
+		(uuid "8dea68af-abfd-4114-9949-ef39a0327ca3")
 	)
 
 )
