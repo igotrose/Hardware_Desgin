@@ -5480,7 +5480,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm"
+		(property "Footprint" "power_audit_fixed:SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm"
 			(at 24.13 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -6933,7 +6933,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm"
+		(property "Footprint" "power_audit_fixed:SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm"
 			(at 24.13 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -7821,7 +7821,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:Texas_RQM0029A_VQFN-29_4x4mm_P0.4mm"
+		(property "Footprint" "power_audit_fixed:Texas_RQM0029A_VQFN-29_4x4mm_P0.4mm"
 			(at 127 158.75 0)
 			(hide yes)
 			(show_name no)

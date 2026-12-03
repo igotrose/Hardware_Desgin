@@ -896,7 +896,7 @@
 			)
 		)
 	)
-	(footprint "Package_DFN_QFN:Texas_RQM0029A_VQFN-29_4x4mm_P0.4mm"
+	(footprint "power_audit_fixed:Texas_RQM0029A_VQFN-29_4x4mm_P0.4mm"
 		(layer "F.Cu")
 		(uuid "0d48e367-988c-49d4-9274-8e55d0c4e29b")
 		(at 120.6359 112.2541 90)
@@ -1595,7 +1595,7 @@
 			(uuid "cae73c40-6b9b-4aca-8ed8-4508799c84a9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RQM0029A_VQFN-29_4x4mm_P0.4mm.step"
+		(model "${KIPRJMOD}/models/QFN-29_BQ25798.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2407,7 +2407,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Connector_Wire:SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm"
+	(footprint "power_audit_fixed:SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm"
 		(layer "F.Cu")
 		(uuid "366c0c67-b80e-4556-9fab-671036548202")
 		(at 131.44 119.725 -90)
@@ -2566,17 +2566,6 @@
 			(uuid "60fd152f-390a-4b66-ab0f-2f9418372cf5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint "power_audit_fixed:TPS25751D_REF0038A_pinmap_candidate"
 		(layer "F.Cu")
@@ -3524,7 +3513,7 @@
 			(uuid "b2cf583c-282f-446b-874d-52bf0c4accde")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_REF0038A_WQFN-38-2EP_6x4mm_P0.4.step"
+		(model "${KIPRJMOD}/models/REF0038A_Body.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3892,6 +3881,11 @@
 			(uuid "abcc596e-6b61-4cae-ba31-6a853b88f7a8")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/RPW0010A_Body.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
@@ -7470,7 +7464,7 @@
 			)
 		)
 	)
-	(footprint "Connector_Wire:SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm"
+	(footprint "power_audit_fixed:SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm"
 		(layer "F.Cu")
 		(uuid "906fc715-436a-4852-99a5-2fb8c8590c1c")
 		(at 127.09 119.725 -90)
@@ -7629,17 +7623,6 @@
 			(uuid "c85e969b-92f9-4a7b-b7d3-c77eeec75cb0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "B.Cu")
@@ -23380,6 +23363,11 @@
 			(uuid "276f2122-8d6d-4a32-9b70-fb64bf1daaed")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/RYQ0021A_Body.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "lcsc_reference:R0603"
 		(layer "B.Cu")

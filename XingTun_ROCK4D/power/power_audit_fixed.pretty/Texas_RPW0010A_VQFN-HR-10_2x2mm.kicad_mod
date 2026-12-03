@@ -36,4 +36,9 @@
  (fp_line (start -1 -0.6) (end -0.6 -1) (stroke (width 0.1) (type solid)) (layer "F.Fab") (uuid "3e2c1c18-3751-4830-89f0-584dad3ca7e6"))
  (fp_rect (start -1.45 -1.45) (end 1.45 1.45) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd") (uuid "88efbca6-e589-4016-8a18-9e04de7b56d8"))
  (fp_circle (center -1.28 -1.28) (end -1.18 -1.28) (stroke (width 0.1) (type solid)) (fill solid) (layer "F.SilkS") (uuid "a5cb8861-d700-45f9-82f7-f28f0cba95b2"))
+	(model "${KIPRJMOD}/models/RPW0010A_Body.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )
