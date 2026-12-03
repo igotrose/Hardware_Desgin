@@ -4197,7 +4197,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc_reference:R0603"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 88.9 125.73 90)
 			(hide yes)
 			(show_name no)
@@ -4208,7 +4208,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25850.html"
 			(at 90.17 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -4230,7 +4230,7 @@
 				)
 			)
 		)
-		(property "Candidate_MPN" "0603WAF1052T5E"
+		(property "Candidate_MPN" "0402WGF1052TCE"
 			(at 90.17 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -4241,7 +4241,7 @@
 				)
 			)
 		)
-		(property "Candidate_LCSC" "C22855"
+		(property "Candidate_LCSC" "C25850"
 			(at 90.17 125.73 0)
 			(hide yes)
 			(show_name no)
