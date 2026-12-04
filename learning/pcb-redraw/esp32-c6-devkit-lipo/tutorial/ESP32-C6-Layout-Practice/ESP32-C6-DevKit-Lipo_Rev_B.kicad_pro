@@ -286,7 +286,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "B"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -1064,7 +1064,7 @@
       {
         "filename": "ESP32-C6-DevKit-Lipo_Rev_B.kicad_sch",
         "name": "ESP32-C6-DevKit-Lipo_Rev_B",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "b6e78519-db97-4aa5-add4-3fb30f4e05dd"
       }
     ],
     "used_designators": "",
@@ -1073,7 +1073,7 @@
   "sheets": [
     [
       "b6e78519-db97-4aa5-add4-3fb30f4e05dd",
-      ""
+      "ESP32-C6-DevKit-Lipo_Rev_B"
     ]
   ],
   "text_variables": {},
