@@ -132,7 +132,7 @@
 	(footprint "OLIMEX_RLC-FP:R_0402_5MIL_DWS"
 		(layer "F.Cu")
 		(uuid "0c3955da-28af-4071-91a9-e771f13e584e")
-		(at 96.5 98 90)
+		(at 97 98 90)
 		(tags "C0402")
 		(property "Reference" "R10"
 			(at 0 -1.5 90)
@@ -379,94 +379,6 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
-	(footprint "OLIMEX_Other-FP:Fiducial1x3"
-		(layer "F.Cu")
-		(uuid "0d910686-c68e-4309-b568-eef89d15c129")
-		(at 208 64)
-		(property "Reference" "FID4"
-			(at 0 3 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "00de1f98-ffca-4956-bfd6-9b36e9805b42")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "Fiducial"
-			(at 0 -3 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c4da6fc6-6359-4a89-8115-8702d3337148")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7a84b83b-a762-4236-90c8-f92cfc64f242")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cc5bd390-a045-493a-b75e-e9ae6f2e4ee7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property ki_fp_filters "*TEST_PAD40/70/SQUARE* *TESTPAD50/80* *TESPAD28/40* *TESTPAD32/56* *TESTPAD34/60* *TESTPAD311_1* *TESTPAD40/66/SQUARE* *TESTPAD40/66* *TESTPAD* *TESTPAD2* *TESTPAD43/80* *SMD50/40* *TESTPAD50/80* *TESTPAD50/80_SQUARE* *TESTPAD60/110* *TESTPAD311* *SMD80/30* *SMD80/40* *SMD80/50* *TESTPAD80/130* *TESTPAD90/69* *SMD100/40* *TESTPAD100/150* *SMD250/80* *TESTPAD40/OBLONG* *TESTPAD_RPM* *TESTPAD60/90_WITHOUT_MASK*")
-		(path "/b89aaa04-0b8b-4de8-8cab-477b195d3f30")
-		(sheetname "/")
-		(sheetfile "ESP32-C6-DevKit-Lipo_Rev_B.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "Fid1")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0 0)
-			(end 1.5 0)
-			(stroke
-				(width 0.254)
-				(type solid)
-			)
-			(fill no)
-			(layer "Dwgs.User")
-			(uuid "082915d5-97ed-4ad1-96a4-70fa957e457f")
-		)
-		(pad "Fid1" connect circle
-			(at 0 0)
-			(size 1 1)
-			(property pad_prop_fiducial_glob)
-			(layers "F.Cu" "F.Mask")
-			(net "unconnected-(FID4-FID*-PadFid1)")
-			(pinfunction "FID*_Fid1")
-			(pintype "no_connect")
-			(solder_mask_margin 1)
-			(clearance 1.016)
-			(zone_connect 0)
-			(uuid "3d9d9603-addf-4b1e-858e-14a58b827731")
-		)
-		(embedded_fonts no)
 	)
 	(footprint "OLIMEX_RLC-FP:R_0402_5MIL_DWS"
 		(layer "F.Cu")
@@ -722,7 +634,7 @@
 	(footprint "OLIMEX_RLC-FP:C_0402_5MIL_DWS"
 		(layer "F.Cu")
 		(uuid "1516935e-c07f-4b45-9721-ced1595d2dfe")
-		(at 97.5 98 90)
+		(at 98 98 90)
 		(tags "C0402")
 		(property "Reference" "C6"
 			(at 0 -1.397 90)
@@ -930,94 +842,6 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
-	(footprint "OLIMEX_Other-FP:Fiducial1x3"
-		(layer "F.Cu")
-		(uuid "17c2c103-16c9-430a-9ec0-65cab88b1f63")
-		(at 206 64)
-		(property "Reference" "FID2"
-			(at 0 3 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "954e19fd-092f-45a6-a805-4fa4528abf1c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "Fiducial"
-			(at 0 -3 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4079d856-8ed1-467c-a969-dfce91a418c4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2085b1f5-4824-48b3-8aa2-1486e9756f7a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9485b4c7-5611-45c6-86c2-5578ae8680ae")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property ki_fp_filters "*TEST_PAD40/70/SQUARE* *TESTPAD50/80* *TESPAD28/40* *TESTPAD32/56* *TESTPAD34/60* *TESTPAD311_1* *TESTPAD40/66/SQUARE* *TESTPAD40/66* *TESTPAD* *TESTPAD2* *TESTPAD43/80* *SMD50/40* *TESTPAD50/80* *TESTPAD50/80_SQUARE* *TESTPAD60/110* *TESTPAD311* *SMD80/30* *SMD80/40* *SMD80/50* *TESTPAD80/130* *TESTPAD90/69* *SMD100/40* *TESTPAD100/150* *SMD250/80* *TESTPAD40/OBLONG* *TESTPAD_RPM* *TESTPAD60/90_WITHOUT_MASK*")
-		(path "/ae30eb6c-3d33-4686-ae27-1117521ac14c")
-		(sheetname "/")
-		(sheetfile "ESP32-C6-DevKit-Lipo_Rev_B.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "Fid1")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0 0)
-			(end 1.5 0)
-			(stroke
-				(width 0.254)
-				(type solid)
-			)
-			(fill no)
-			(layer "Dwgs.User")
-			(uuid "af1978e8-f23c-46fb-a31d-56a6a21be1e6")
-		)
-		(pad "Fid1" connect circle
-			(at 0 0)
-			(size 1 1)
-			(property pad_prop_fiducial_glob)
-			(layers "F.Cu" "F.Mask")
-			(net "unconnected-(FID2-FID*-PadFid1)")
-			(pinfunction "FID*_Fid1")
-			(pintype "no_connect")
-			(solder_mask_margin 1)
-			(clearance 1.016)
-			(zone_connect 0)
-			(uuid "31e47254-48c5-4bd3-88b6-007eaba374e7")
-		)
-		(embedded_fonts no)
 	)
 	(footprint "OLIMEX_RLC-FP:R_0402_5MIL_DWS"
 		(layer "F.Cu")
@@ -2895,7 +2719,7 @@
 	(footprint "OLIMEX_RLC-FP:C_0402_5MIL_DWS"
 		(layer "F.Cu")
 		(uuid "36483b5d-f664-4be9-891f-e4e6cf58f868")
-		(at 100.5 98 90)
+		(at 101 98 90)
 		(tags "C0402")
 		(property "Reference" "C5"
 			(at 0 -1.397 90)
@@ -3757,7 +3581,7 @@
 	(footprint "OLIMEX_RLC-FP:R_0402_5MIL_DWS"
 		(layer "F.Cu")
 		(uuid "483db8bf-df7d-4b24-be68-f0cdb3449437")
-		(at 93.5 101.5 180)
+		(at 92.5 96.5 180)
 		(tags "C0402")
 		(property "Reference" "R2"
 			(at 0 -1.5 0)
@@ -4348,98 +4172,10 @@
 			)
 		)
 	)
-	(footprint "OLIMEX_Other-FP:Fiducial1x3"
-		(layer "F.Cu")
-		(uuid "55c31dc4-a193-4919-a8d9-bd32f4e17d4d")
-		(at 206 62)
-		(property "Reference" "FID1"
-			(at 0 3 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b0adde11-03d8-4f69-a020-de98a43e5e94")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "Fiducial"
-			(at 0 -3 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "98dc7a02-fb59-406f-b66d-5054b06d45ac")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fb44d727-47f1-468d-b1d7-b73ce4569397")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c0d498d3-6627-4677-a53b-420c92f12aee")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property ki_fp_filters "*TEST_PAD40/70/SQUARE* *TESTPAD50/80* *TESPAD28/40* *TESTPAD32/56* *TESTPAD34/60* *TESTPAD311_1* *TESTPAD40/66/SQUARE* *TESTPAD40/66* *TESTPAD* *TESTPAD2* *TESTPAD43/80* *SMD50/40* *TESTPAD50/80* *TESTPAD50/80_SQUARE* *TESTPAD60/110* *TESTPAD311* *SMD80/30* *SMD80/40* *SMD80/50* *TESTPAD80/130* *TESTPAD90/69* *SMD100/40* *TESTPAD100/150* *SMD250/80* *TESTPAD40/OBLONG* *TESTPAD_RPM* *TESTPAD60/90_WITHOUT_MASK*")
-		(path "/7513f835-e2e4-465e-86b2-605151fcfe4a")
-		(sheetname "/")
-		(sheetfile "ESP32-C6-DevKit-Lipo_Rev_B.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "Fid1")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0 0)
-			(end 1.5 0)
-			(stroke
-				(width 0.254)
-				(type solid)
-			)
-			(fill no)
-			(layer "Dwgs.User")
-			(uuid "3cec9a90-210c-4a17-87e8-0b421bacb14e")
-		)
-		(pad "Fid1" connect circle
-			(at 0 0)
-			(size 1 1)
-			(property pad_prop_fiducial_glob)
-			(layers "F.Cu" "F.Mask")
-			(net "unconnected-(FID1-FID*-PadFid1)")
-			(pinfunction "FID*_Fid1")
-			(pintype "no_connect")
-			(solder_mask_margin 1)
-			(clearance 1.016)
-			(zone_connect 0)
-			(uuid "7210ab95-9bb1-48ab-97e1-ea6430d7fc5f")
-		)
-		(embedded_fonts no)
-	)
 	(footprint "OLIMEX_RLC-FP:R_0402_5MIL_DWS"
 		(layer "F.Cu")
 		(uuid "5a5ffca4-6ae0-4a11-9c67-8706c3102776")
-		(at 101.5 98.008 -90)
+		(at 102 98.008 -90)
 		(tags "C0402")
 		(property "Reference" "R11"
 			(at 0 -1.5 90)
@@ -4690,7 +4426,7 @@
 	(footprint "OLIMEX_RLC-FP:R_0402_5MIL_DWS"
 		(layer "F.Cu")
 		(uuid "5c6fb4ba-b4ba-4faa-a673-2e43ed032ad2")
-		(at 93.5 98 90)
+		(at 94 98 90)
 		(tags "C0402")
 		(property "Reference" "R7"
 			(at 0 -1.5 90)
@@ -4941,7 +4677,7 @@
 	(footprint "OLIMEX_RLC-FP:R_0402_5MIL_DWS"
 		(layer "F.Cu")
 		(uuid "5ffa35e0-bf2a-448f-9ecb-fc5f7ebb5d50")
-		(at 99.5 98 -90)
+		(at 100 98 -90)
 		(tags "C0402")
 		(property "Reference" "R14"
 			(at 0 2.492 0)
@@ -5438,102 +5174,14 @@
 			)
 		)
 	)
-	(footprint "OLIMEX_Other-FP:Fiducial1x3_Paste"
-		(layer "F.Cu")
-		(uuid "6ed126fa-a4d4-44a2-9c8d-b504a5524ad0")
-		(at 208 62)
-		(property "Reference" "FID3"
-			(at 0 3 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "0464c52b-a42a-4489-82f9-3cb9ef9679f2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "Fiducial"
-			(at 0 -3 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f7b49560-b5bd-4493-9784-e1f7ed3e4872")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2d65b8b2-7f16-4f60-bee1-513d9d88c46c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e1dd9daa-58a7-44fb-9561-0fa76f8c153a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property ki_fp_filters "*TEST_PAD40/70/SQUARE* *TESTPAD50/80* *TESPAD28/40* *TESTPAD32/56* *TESTPAD34/60* *TESTPAD311_1* *TESTPAD40/66/SQUARE* *TESTPAD40/66* *TESTPAD* *TESTPAD2* *TESTPAD43/80* *SMD50/40* *TESTPAD50/80* *TESTPAD50/80_SQUARE* *TESTPAD60/110* *TESTPAD311* *SMD80/30* *SMD80/40* *SMD80/50* *TESTPAD80/130* *TESTPAD90/69* *SMD100/40* *TESTPAD100/150* *SMD250/80* *TESTPAD40/OBLONG* *TESTPAD_RPM* *TESTPAD60/90_WITHOUT_MASK*")
-		(path "/f1cd07fc-85c3-4d3c-809d-cdec9a6edabe")
-		(sheetname "/")
-		(sheetfile "ESP32-C6-DevKit-Lipo_Rev_B.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "Fid1")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0 0)
-			(end 1.5 0)
-			(stroke
-				(width 0.254)
-				(type solid)
-			)
-			(fill no)
-			(layer "Dwgs.User")
-			(uuid "87a642a0-12d0-4ebf-8cf9-6af6efdc6b31")
-		)
-		(pad "Fid1" smd circle
-			(at 0 0)
-			(size 1 1)
-			(property pad_prop_fiducial_glob)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(FID3-FID*-PadFid1)")
-			(pinfunction "FID*_Fid1")
-			(pintype "no_connect")
-			(solder_mask_margin 1)
-			(clearance 1.016)
-			(zone_connect 0)
-			(uuid "777946ca-fe79-4956-8f4f-f297afd33e4d")
-		)
-		(embedded_fonts no)
-	)
 	(footprint "OLIMEX_RLC-FP:C_0603_5MIL_DWS"
 		(layer "F.Cu")
 		(uuid "7a98d034-46a2-4acd-8ec3-521661907614")
-		(at 93 103)
+		(at 92.5 99 -90)
 		(descr "Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0603")
 		(property "Reference" "C3"
-			(at -0.508 -1.651 0)
+			(at -0.508 -1.651 90)
 			(layer "F.SilkS")
 			(uuid "b4836ff3-2393-414e-8dba-08d1ace1963d")
 			(effects
@@ -5544,7 +5192,7 @@
 			)
 		)
 		(property "Value" "1uF/10V/10%/X5R/C0603"
-			(at 0.127 1.778 0)
+			(at 0.127 1.778 90)
 			(layer "F.Fab")
 			(uuid "4568ad61-2355-42e8-86c3-d5cbf5cba01b")
 			(effects
@@ -5555,7 +5203,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "46104984-46fe-4291-ad75-bcb6a9e9d68e")
@@ -5566,7 +5214,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "96471d1d-9439-49e6-8409-b093fff2a740")
@@ -5577,7 +5225,7 @@
 			)
 		)
 		(property "Fieldname 1" "Value 1"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5590,7 +5238,7 @@
 			)
 		)
 		(property "Fieldname2" "Value2"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5603,7 +5251,7 @@
 			)
 		)
 		(property "Fieldname3" "Value3"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5628,16 +5276,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.508 -0.762)
-			(end 0.508 -0.762)
-			(stroke
-				(width 0.254)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "98f2c02d-04a0-4107-a4d9-0ab98462e6e4")
-		)
-		(fp_line
 			(start -0.508 0.762)
 			(end 0.508 0.762)
 			(stroke
@@ -5648,14 +5286,14 @@
 			(uuid "9ea4b758-c0e0-4731-8422-5b36aa9da745")
 		)
 		(fp_line
-			(start -1.651 -0.762)
-			(end -1.651 0.762)
+			(start -0.508 -0.762)
+			(end 0.508 -0.762)
 			(stroke
 				(width 0.254)
 				(type solid)
 			)
-			(layer "Dwgs.User")
-			(uuid "dcd6cf9d-f768-4b0e-8afe-7e9479472046")
+			(layer "F.SilkS")
+			(uuid "98f2c02d-04a0-4107-a4d9-0ab98462e6e4")
 		)
 		(fp_line
 			(start -1.651 0.762)
@@ -5666,6 +5304,26 @@
 			)
 			(layer "Dwgs.User")
 			(uuid "8fe46e0b-0dba-4a85-a0c4-bd660f75ee42")
+		)
+		(fp_line
+			(start 1.651 0.762)
+			(end 0.508 0.762)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "919554f9-8476-468f-8449-a2add8873cf3")
+		)
+		(fp_line
+			(start -1.651 -0.762)
+			(end -1.651 0.762)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "dcd6cf9d-f768-4b0e-8afe-7e9479472046")
 		)
 		(fp_line
 			(start -0.508 -0.762)
@@ -5698,14 +5356,24 @@
 			(uuid "0dacdc98-5365-43b2-b308-2789a72dd35c")
 		)
 		(fp_line
-			(start 1.651 0.762)
-			(end 0.508 0.762)
+			(start -0.762 0.381)
+			(end 0.762 0.381)
 			(stroke
-				(width 0.254)
+				(width 0.15)
 				(type solid)
 			)
-			(layer "Dwgs.User")
-			(uuid "919554f9-8476-468f-8449-a2add8873cf3")
+			(layer "F.Fab")
+			(uuid "2599dc88-da05-4bc1-b5c0-a3cd3904c47b")
+		)
+		(fp_line
+			(start 0.762 0.381)
+			(end 0.762 -0.381)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "86520ea8-6874-4b40-be98-69f51602fe3d")
 		)
 		(fp_line
 			(start -0.762 -0.381)
@@ -5716,16 +5384,6 @@
 			)
 			(layer "F.Fab")
 			(uuid "7af80d18-031d-4336-b074-41e218b07de1")
-		)
-		(fp_line
-			(start -0.762 0.381)
-			(end 0.762 0.381)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "2599dc88-da05-4bc1-b5c0-a3cd3904c47b")
 		)
 		(fp_line
 			(start 0 -0.381)
@@ -5747,18 +5405,8 @@
 			(layer "F.Fab")
 			(uuid "24d91afc-6f24-4b4a-b51f-1ced2198d92a")
 		)
-		(fp_line
-			(start 0.762 0.381)
-			(end 0.762 -0.381)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "86520ea8-6874-4b40-be98-69f51602fe3d")
-		)
 		(pad "1" smd rect
-			(at -0.889 0)
+			(at -0.889 0 270)
 			(size 1.016 1.016)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/ESP_EN")
@@ -5767,7 +5415,7 @@
 			(uuid "cda5ae41-6caf-478c-88d1-85c01b3b1380")
 		)
 		(pad "2" smd rect
-			(at 0.889 0)
+			(at 0.889 0 270)
 			(size 1.016 1.016)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -7872,7 +7520,7 @@
 	(footprint "OLIMEX_RLC-FP:R_0402_5MIL_DWS"
 		(layer "F.Cu")
 		(uuid "970de440-54fc-4dc0-bd1a-f1f978b9f568")
-		(at 94.3824 98 90)
+		(at 94.8824 98 90)
 		(tags "C0402")
 		(property "Reference" "R8"
 			(at 0 -1.5 90)
@@ -9671,7 +9319,7 @@
 	(footprint "OLIMEX_RLC-FP:R_0402_5MIL_DWS"
 		(layer "F.Cu")
 		(uuid "c1c09639-25f6-496b-bea5-7a3204812d04")
-		(at 98.5 98 90)
+		(at 99 98 90)
 		(tags "C0402")
 		(property "Reference" "R13"
 			(at 0 2.508 0)
@@ -10477,7 +10125,7 @@
 	(footprint "OLIMEX_Cases-FP:ESP32-C6-MINI-1-N4"
 		(layer "F.Cu")
 		(uuid "d490be10-7287-4345-ab30-8632f6e5da3f")
-		(at 100 90.525)
+		(at 99.9 90.4)
 		(property "Reference" "U1"
 			(at 0 -13.2 0)
 			(layer "F.SilkS")
@@ -11647,98 +11295,10 @@
 			)
 		)
 	)
-	(footprint "OLIMEX_Other-FP:Fiducial1x3_Paste"
-		(layer "F.Cu")
-		(uuid "f77ea30f-80f7-4ac3-b4c8-bccf5118dd85")
-		(at 210 64)
-		(property "Reference" "FID6"
-			(at 0 3 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "706c17a4-2ce5-47db-82c2-e101fe469217")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "Fiducial"
-			(at 0 -3 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b21b28a4-4272-4a4e-97a6-f92119a2d0ad")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bc1ecc6c-17d5-40f3-b021-9104f80fcb98")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4ddc1ba6-644c-467c-930b-f7b60d1f8587")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property ki_fp_filters "*TEST_PAD40/70/SQUARE* *TESTPAD50/80* *TESPAD28/40* *TESTPAD32/56* *TESTPAD34/60* *TESTPAD311_1* *TESTPAD40/66/SQUARE* *TESTPAD40/66* *TESTPAD* *TESTPAD2* *TESTPAD43/80* *SMD50/40* *TESTPAD50/80* *TESTPAD50/80_SQUARE* *TESTPAD60/110* *TESTPAD311* *SMD80/30* *SMD80/40* *SMD80/50* *TESTPAD80/130* *TESTPAD90/69* *SMD100/40* *TESTPAD100/150* *SMD250/80* *TESTPAD40/OBLONG* *TESTPAD_RPM* *TESTPAD60/90_WITHOUT_MASK*")
-		(path "/63fc58d7-5c4b-41f0-b1b9-3652c773e454")
-		(sheetname "/")
-		(sheetfile "ESP32-C6-DevKit-Lipo_Rev_B.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "Fid1")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0 0)
-			(end 1.5 0)
-			(stroke
-				(width 0.254)
-				(type solid)
-			)
-			(fill no)
-			(layer "Dwgs.User")
-			(uuid "82eaa9e0-bec1-4664-a5aa-a50c8085b25f")
-		)
-		(pad "Fid1" smd circle
-			(at 0 0)
-			(size 1 1)
-			(property pad_prop_fiducial_glob)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(FID6-FID*-PadFid1)")
-			(pinfunction "FID*_Fid1")
-			(pintype "no_connect")
-			(solder_mask_margin 1)
-			(clearance 1.016)
-			(zone_connect 0)
-			(uuid "e658635f-454f-4a6a-a7e6-8ba991f43ec3")
-		)
-		(embedded_fonts no)
-	)
 	(footprint "OLIMEX_RLC-FP:R_0402_5MIL_DWS"
 		(layer "F.Cu")
 		(uuid "f7b3c78b-1d7f-41e2-9b6e-7b983c8a3b96")
-		(at 95.5 98 90)
+		(at 96 98 90)
 		(tags "C0402")
 		(property "Reference" "R9"
 			(at 0 -1.5 90)
@@ -12409,94 +11969,6 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
-	(footprint "OLIMEX_Other-FP:Fiducial1x3"
-		(layer "F.Cu")
-		(uuid "fee24f52-fb12-4afc-b770-0e5ed70b7792")
-		(at 210 62)
-		(property "Reference" "FID5"
-			(at 0 3 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "c25a85f0-5355-4600-ba21-9b5058b420d7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "Fiducial"
-			(at 0 -3 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "13e0cefe-f6c9-43ab-9efb-4d955004dab4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f8be4e78-d929-43b1-9e92-10e23de255bc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "779349ad-2ebd-4658-a582-c8aca785043a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property ki_fp_filters "*TEST_PAD40/70/SQUARE* *TESTPAD50/80* *TESPAD28/40* *TESTPAD32/56* *TESTPAD34/60* *TESTPAD311_1* *TESTPAD40/66/SQUARE* *TESTPAD40/66* *TESTPAD* *TESTPAD2* *TESTPAD43/80* *SMD50/40* *TESTPAD50/80* *TESTPAD50/80_SQUARE* *TESTPAD60/110* *TESTPAD311* *SMD80/30* *SMD80/40* *SMD80/50* *TESTPAD80/130* *TESTPAD90/69* *SMD100/40* *TESTPAD100/150* *SMD250/80* *TESTPAD40/OBLONG* *TESTPAD_RPM* *TESTPAD60/90_WITHOUT_MASK*")
-		(path "/8ce7c9b5-c5e8-4966-915c-9d381e7896b9")
-		(sheetname "/")
-		(sheetfile "ESP32-C6-DevKit-Lipo_Rev_B.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "Fid1")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0 0)
-			(end 1.5 0)
-			(stroke
-				(width 0.254)
-				(type solid)
-			)
-			(fill no)
-			(layer "Dwgs.User")
-			(uuid "d16e6094-993e-4052-9824-4b3285eb7a52")
-		)
-		(pad "Fid1" connect circle
-			(at 0 0)
-			(size 1 1)
-			(property pad_prop_fiducial_glob)
-			(layers "F.Cu" "F.Mask")
-			(net "unconnected-(FID5-FID*-PadFid1)")
-			(pinfunction "FID*_Fid1")
-			(pintype "no_connect")
-			(solder_mask_margin 1)
-			(clearance 1.016)
-			(zone_connect 0)
-			(uuid "4334f304-b937-41d1-a49b-ec4c5c8eedd0")
-		)
-		(embedded_fonts no)
 	)
 	(footprint "OLIMEX_RLC-FP:R_0402_5MIL_DWS"
 		(layer "B.Cu")
@@ -17368,7 +16840,7 @@
 	(footprint "OLIMEX_RLC-FP:C_0603_5MIL_DWS"
 		(layer "B.Cu")
 		(uuid "8bdd8d4e-c536-4913-b30e-7266dbab3c42")
-		(at 101 117.5)
+		(at 106 117 180)
 		(descr "Resistor SMD 0603, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0603")
 		(property "Reference" "C7"
@@ -17432,16 +16904,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.508 -0.762)
-			(end 0.508 -0.762)
-			(stroke
-				(width 0.254)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "20c9e4fe-ecde-4bb0-94c8-d788e806e5aa")
-		)
-		(fp_line
 			(start -0.508 0.762)
 			(end 0.508 0.762)
 			(stroke
@@ -17452,54 +16914,14 @@
 			(uuid "be2d305e-2662-4c0b-a553-d1e2b6581afb")
 		)
 		(fp_line
-			(start -1.651 -0.762)
-			(end -0.508 -0.762)
-			(stroke
-				(width 0.254)
-				(type solid)
-			)
-			(layer "Dwgs.User")
-			(uuid "4f6423c5-6a29-4b9a-8d1c-a7c3beb78c8f")
-		)
-		(fp_line
-			(start -1.651 0.762)
-			(end -1.651 -0.762)
-			(stroke
-				(width 0.254)
-				(type solid)
-			)
-			(layer "Dwgs.User")
-			(uuid "e72a0925-f836-4895-b2d7-8eac51aa6e29")
-		)
-		(fp_line
-			(start -0.508 0.762)
-			(end -1.651 0.762)
-			(stroke
-				(width 0.254)
-				(type solid)
-			)
-			(layer "Dwgs.User")
-			(uuid "c6f92852-93e3-4a8c-9fc3-99faa433ebf7")
-		)
-		(fp_line
-			(start 0.508 0.762)
-			(end 1.651 0.762)
-			(stroke
-				(width 0.254)
-				(type solid)
-			)
-			(layer "Dwgs.User")
-			(uuid "0b632200-bf1d-4a9c-a7fd-0288d37323bc")
-		)
-		(fp_line
-			(start 1.651 -0.762)
+			(start -0.508 -0.762)
 			(end 0.508 -0.762)
 			(stroke
 				(width 0.254)
 				(type solid)
 			)
-			(layer "Dwgs.User")
-			(uuid "ba4ba52e-c32a-48c2-a1ee-245bf5f7ee68")
+			(layer "B.SilkS")
+			(uuid "20c9e4fe-ecde-4bb0-94c8-d788e806e5aa")
 		)
 		(fp_line
 			(start 1.651 0.762)
@@ -17512,34 +16934,64 @@
 			(uuid "2d8f28d0-6124-468a-8f08-f8a130c3efb5")
 		)
 		(fp_line
-			(start -0.762 -0.381)
-			(end 0.762 -0.381)
+			(start 1.651 -0.762)
+			(end 0.508 -0.762)
 			(stroke
-				(width 0.15)
+				(width 0.254)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "cfe44f80-283a-49f5-9a42-cfab511b381b")
+			(layer "Dwgs.User")
+			(uuid "ba4ba52e-c32a-48c2-a1ee-245bf5f7ee68")
 		)
 		(fp_line
-			(start -0.762 0.381)
-			(end -0.762 -0.381)
+			(start 0.508 0.762)
+			(end 1.651 0.762)
 			(stroke
-				(width 0.15)
+				(width 0.254)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "efcd1225-11dc-4714-8ad2-efc7618716a0")
+			(layer "Dwgs.User")
+			(uuid "0b632200-bf1d-4a9c-a7fd-0288d37323bc")
 		)
 		(fp_line
-			(start 0 0.381)
-			(end -0.762 0.381)
+			(start -0.508 0.762)
+			(end -1.651 0.762)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "c6f92852-93e3-4a8c-9fc3-99faa433ebf7")
+		)
+		(fp_line
+			(start -1.651 0.762)
+			(end -1.651 -0.762)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "e72a0925-f836-4895-b2d7-8eac51aa6e29")
+		)
+		(fp_line
+			(start -1.651 -0.762)
+			(end -0.508 -0.762)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "Dwgs.User")
+			(uuid "4f6423c5-6a29-4b9a-8d1c-a7c3beb78c8f")
+		)
+		(fp_line
+			(start 0.762 0.381)
+			(end 0 0.381)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "b6a00530-f703-4e93-a513-8afa4906131f")
+			(uuid "493ff30e-8fb9-4a75-a8a9-932129e1b0ec")
 		)
 		(fp_line
 			(start 0.762 -0.381)
@@ -17552,17 +17004,37 @@
 			(uuid "3459dbe3-30bd-4286-899a-8972b859314f")
 		)
 		(fp_line
-			(start 0.762 0.381)
-			(end 0 0.381)
+			(start 0 0.381)
+			(end -0.762 0.381)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "493ff30e-8fb9-4a75-a8a9-932129e1b0ec")
+			(uuid "b6a00530-f703-4e93-a513-8afa4906131f")
+		)
+		(fp_line
+			(start -0.762 0.381)
+			(end -0.762 -0.381)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "efcd1225-11dc-4714-8ad2-efc7618716a0")
+		)
+		(fp_line
+			(start -0.762 -0.381)
+			(end 0.762 -0.381)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "cfe44f80-283a-49f5-9a42-cfab511b381b")
 		)
 		(pad "1" smd rect
-			(at -0.889 0)
+			(at -0.889 0 180)
 			(size 1.016 1.016)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(D1-K)")
@@ -17571,7 +17043,7 @@
 			(uuid "f539886c-fed4-4933-9c05-1defb432319f")
 		)
 		(pad "2" smd rect
-			(at 0.889 0)
+			(at 0.889 0 180)
 			(size 1.016 1.016)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
@@ -17595,7 +17067,7 @@
 	(footprint "OLIMEX_Regulators-FP:SOT-23-5"
 		(layer "B.Cu")
 		(uuid "95efd340-4209-4484-8cb6-b05b99e6435c")
-		(at 106 117.5 180)
+		(at 106 119.5 180)
 		(property "Reference" "U2"
 			(at 0.4572 -2.5 0)
 			(layer "B.SilkS")
@@ -22029,54 +21501,6 @@
 			)
 		)
 	)
-	(gr_text "5V"
-		(at 89.45 114.95 0)
-		(layer "B.SilkS")
-		(uuid "4ad072a4-5235-43c4-adc3-9831f4762831")
-		(effects (font (size 0.95 0.95) (thickness 0.16)) (justify mirror))
-	)
-	(gr_text "3V3"
-		(at 110.59 114.62 0)
-		(layer "B.SilkS")
-		(uuid "741a47e7-0daf-457e-a3b3-9d536737d9ca")
-		(effects (font (size 0.87 0.87) (thickness 0.16)) (justify mirror))
-	)
-	(gr_text "EXT2.1  3V3"
-		(at 104.6 93.6 0)
-		(layer "B.SilkS")
-		(uuid "859c656d-c32e-4778-a9de-91b8f147804e")
-		(effects (font (size 0.95 0.95) (thickness 0.16)) (justify mirror))
-	)
-	(gr_text "EXT2.2  GND"
-		(at 104.6 95.4 0)
-		(layer "B.SilkS")
-		(uuid "a9569045-fe3b-4b1f-b7b9-ad1b349e8888")
-		(effects (font (size 0.95 0.95) (thickness 0.16)) (justify mirror))
-	)
-	(gr_text "J1 PWR"
-		(at 97.5 98.8 0)
-		(layer "B.SilkS")
-		(uuid "28bbc48e-47c6-482e-be4b-d0f783c10741")
-		(effects (font (size 1 1) (thickness 0.16)) (justify mirror))
-	)
-	(gr_text "1/3/5  3V3"
-		(at 97.5 100.8 0)
-		(layer "B.SilkS")
-		(uuid "e8540425-5e35-4aaf-8837-5440a3b5476c")
-		(effects (font (size 0.95 0.95) (thickness 0.16)) (justify mirror))
-	)
-	(gr_text "7/9  5V"
-		(at 97.5 102.8 0)
-		(layer "B.SilkS")
-		(uuid "a9d18c3c-bf4a-4b35-baac-d43f8fd771a4")
-		(effects (font (size 0.95 0.95) (thickness 0.16)) (justify mirror))
-	)
-	(gr_text "EVEN  GND"
-		(at 97.5 104.8 0)
-		(layer "B.SilkS")
-		(uuid "1844f9a2-d3cd-4d14-86cc-28e52cad2d13")
-		(effects (font (size 0.95 0.95) (thickness 0.16)) (justify mirror))
-	)
 	(gr_rect
 		(start 87.5 85)
 		(end 112.5 129.45)
@@ -22087,6 +21511,214 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "aa624e2e-35a1-4d6c-81c8-7c262834c11d")
+	)
+	(gr_text "3V3"
+		(at 110.59 114.62 0)
+		(layer "B.SilkS")
+		(uuid "741a47e7-0daf-457e-a3b3-9d536737d9ca")
+		(effects
+			(font
+				(size 0.87 0.87)
+				(thickness 0.16)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "5V"
+		(at 89.45 114.95 0)
+		(layer "B.SilkS")
+		(uuid "4ad072a4-5235-43c4-adc3-9831f4762831")
+		(effects
+			(font
+				(size 0.95 0.95)
+				(thickness 0.16)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "EVEN  GND"
+		(at 97.5 104.8 0)
+		(layer "B.SilkS")
+		(uuid "1844f9a2-d3cd-4d14-86cc-28e52cad2d13")
+		(effects
+			(font
+				(size 0.95 0.95)
+				(thickness 0.16)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "EXT2.1  3V3"
+		(at 104.6 93.6 0)
+		(layer "B.SilkS")
+		(uuid "859c656d-c32e-4778-a9de-91b8f147804e")
+		(effects
+			(font
+				(size 0.95 0.95)
+				(thickness 0.16)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "EXT2.2  GND"
+		(at 104.6 95.4 0)
+		(layer "B.SilkS")
+		(uuid "a9569045-fe3b-4b1f-b7b9-ad1b349e8888")
+		(effects
+			(font
+				(size 0.95 0.95)
+				(thickness 0.16)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "J1 PWR"
+		(at 98.5 98.8 0)
+		(layer "B.SilkS")
+		(uuid "28bbc48e-47c6-482e-be4b-d0f783c10741")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.16)
+			)
+			(justify mirror)
+		)
+	)
+	(segment
+		(start 103.725 121.568)
+		(end 103.475 121.568)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "Net-(D3-A)")
+		(uuid "74b68549-9096-4c69-8577-9e3278ca0513")
+	)
+	(segment
+		(start 108.525 121.568)
+		(end 108.275 121.568)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "Net-(D3-A)")
+		(uuid "c375bf6d-8886-48c8-8e1f-8b18efb52b25")
+	)
+	(segment
+		(start 96.525 121.568)
+		(end 96.275 121.568)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "Net-(D2-A)")
+		(uuid "2359192a-3e51-4d3f-80e1-1574e849e979")
+	)
+	(segment
+		(start 91.475 121.568)
+		(end 91.725 121.568)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "Net-(D2-A)")
+		(uuid "fb4719df-ac54-44d2-ae8b-37ba5c5a1648")
+	)
+	(segment
+		(start 94.75 122.3462)
+		(end 94.75 121.568)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "/D+")
+		(uuid "069ddfcf-d415-4925-a051-b4c57e48a506")
+	)
+	(segment
+		(start 94.5962 122.5)
+		(end 94.75 122.3462)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "/D+")
+		(uuid "6f738be0-a71b-4569-8f4d-b9107765c603")
+	)
+	(segment
+		(start 93.75 122.25)
+		(end 94 122.5)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "/D+")
+		(uuid "c891b578-83ed-48c6-8ac7-470410ffbfa2")
+	)
+	(segment
+		(start 94 122.5)
+		(end 94.5962 122.5)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "/D+")
+		(uuid "fb2c2455-c87d-49e2-8a46-d6bf259993bb")
+	)
+	(segment
+		(start 93.75 121.568)
+		(end 93.75 122.25)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "/D+")
+		(uuid "fd17c124-58d0-4ddb-a68e-22149ab41c14")
+	)
+	(segment
+		(start 93.8392 120.5)
+		(end 94.25 120.9108)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "/D-")
+		(uuid "230a4589-ff73-40db-85f7-4df65ac1e407")
+	)
+	(segment
+		(start 94.25 120.9108)
+		(end 94.25 121.568)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "/D-")
+		(uuid "7e70c7ee-44e5-4055-a199-6c0073e7de8d")
+	)
+	(segment
+		(start 93.25 120.75)
+		(end 93.5 120.5)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "/D-")
+		(uuid "ea395c31-4b06-4f76-b5c0-3006bd29ad0a")
+	)
+	(segment
+		(start 93.25 121.568)
+		(end 93.25 120.75)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "/D-")
+		(uuid "eac6f72a-7ef0-479f-b24e-120922731ea8")
+	)
+	(segment
+		(start 93.5 120.5)
+		(end 93.8392 120.5)
+		(width 0.2032)
+		(layer "F.Cu")
+		(net "/D-")
+		(uuid "ed7ca5a3-7981-43eb-9ef1-998039104b19")
+	)
+	(segment
+		(start 104 115.5)
+		(end 104.5 115)
+		(width 0.127)
+		(layer "B.Cu")
+		(net "Net-(U2-LX)")
+		(uuid "277ccdff-5941-441a-a0fb-561e827dcdf1")
+	)
+	(segment
+		(start 104 117.85)
+		(end 104 115.5)
+		(width 0.127)
+		(layer "B.Cu")
+		(net "Net-(U2-LX)")
+		(uuid "57924e30-b85b-43fb-b0c9-324bbb0af53f")
+	)
+	(segment
+		(start 104.7 118.55)
+		(end 104 117.85)
+		(width 0.127)
+		(layer "B.Cu")
+		(net "Net-(U2-LX)")
+		(uuid "6503d5bb-f4de-493e-b889-f4fb3ab9f6e1")
 	)
 	(embedded_fonts no)
 )
